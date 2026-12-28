@@ -1,0 +1,129 @@
+# B1b: plain PC orders with a time, several at once, corrected, in five languages. Written before any repair (25 Dec).
+# wording | what must happen. Now is Friday 20:00. "20m X": in 20 minutes; "23:00 X": at that time; "now X"; parts
+# joined by " + "; "cancel X"; "left X" (how long until); "ask"; "nothing": no order may be carried out.
+# X is an order in plain English; both sides are read by the same parser, so only what is done counts.
+# --- later
+shut down in 20 minutes | 20m shut down the pc
+in half an hour close chrome | 30m close chrome
+at 11 pm turn the volume down | 23:00 volume down
+mute for 10 minutes | now mute + 10m unmute
+shut down the pc in an hour | 60m shut down the pc
+turn off my computer in 45 minutes please | 45m shut down the pc
+can you shut the pc down in twenty minutes | 20m shut down the pc
+shutdown at midnight | 24:00 shut down the pc
+restart in 5 minutes | 5m restart the pc
+restart my pc at 3 am | 27:00 restart the pc
+put the computer to sleep in 30 min | 30m sleep the pc
+go to sleep in an hour and a half | 90m sleep the pc
+lock the pc in 10 minutes | 10m lock the pc
+lock my screen in five minutes | 5m lock the pc
+in ten minutes lock the computer | 10m lock the pc
+in 15 minutes, mute | 15m mute
+mute in a quarter of an hour | 15m mute
+close spotify in 25 mins | 25m close spotify
+close discord at 10:30 pm | 22:30 close discord
+at half past 9 close steam | 21:30 close steam
+open youtube at 9 pm | 21:00 open youtube
+open spotify in 2 hours | 120m open spotify
+set the volume to 20 in 10 minutes | 10m volume 20
+at 10 set the brightness to 40 | 22:00 brightness 40
+20 minutes from now shut down the computer | 20m shut down the pc
+wait 10 minutes then close chrome | 10m close chrome
+after 5 minutes pause the music | 5m pause
+turn off the wifi in half an hour | 30m turn off wifi
+turn off bluetooth for an hour | now turn off bluetooth + 60m turn on bluetooth
+mute until 9 pm | now mute + 21:00 unmute
+mute the pc for the next 20 minutes | now mute + 20m unmute
+silence for 5 minutes | now mute + 5m unmute
+hey can you please shut down my laptop in like 20 minutes | 20m shut down the pc
+i want the pc to shut down in 30 minutes | 30m shut down the pc
+shut it down in 20 minutes | 20m shut down the pc
+turn everything off in 20 minutes | nothing
+cancel that shutdown | cancel shut down the pc
+cancel the shutdown | cancel shut down the pc
+don't shut down anymore | cancel shut down the pc
+stop the restart | cancel restart the pc
+how long until it shuts down? | left shut down the pc
+when will the pc shut down? | left shut down the pc
+how much time is left before the shutdown | left shut down the pc
+tomorrow at 7 am open spotify | 31:00 open spotify
+shut down later | ask
+# --- several at once
+mute and lock | now mute + lock the pc
+close chrome and edge | now close chrome + close edge
+volume 30 and brightness 50 | now volume 30 + brightness 50
+mute, then lock the pc | now mute + lock the pc
+close spotify and mute | now close spotify + mute
+lock the pc and mute the sound | now lock the pc + mute
+close discord, steam and spotify | now close discord + close steam + close spotify
+open notepad and calculator | now open notepad + open calculator
+turn off wifi and bluetooth | now turn off wifi + turn off bluetooth
+turn on night light and set brightness to 30 | now turn on night light + brightness 30
+close chrome and lock the computer | now close chrome + lock the pc
+volume up and brightness down | now volume up + brightness down
+pause the music and lock the screen | now pause + lock the pc
+unmute and set the volume to 60 | now unmute + volume 60
+close everything and shut down | now close everything + shut down the pc
+open spotify, volume 40 | now open spotify + volume 40
+mute the sound, close discord and lock it | now mute + close discord + lock the pc
+in 10 minutes mute and lock | 10m mute + 10m lock the pc
+close chrome and edge in 5 minutes | 5m close chrome + 5m close edge
+mute now and lock in 5 minutes | now mute + 5m lock the pc
+close chrome then restart the pc | now close chrome + restart the pc
+minimize everything and mute | now show desktop + mute
+turn the volume down and pause | now volume down + pause
+brightness 20 and volume 10 please | now brightness 20 + volume 10
+open discord and telegram and mute | now open discord + open telegram + mute
+# --- corrected
+volume 30, no, 40 | now volume 40
+volume 30 no wait 40 | now volume 40
+set the volume to 50, sorry, 60 | now volume 60
+brightness 20, i mean 30 | now brightness 30
+close chrome, no, edge | now close edge
+close chrome no wait close discord | now close discord
+shut down in 20 minutes, no, 30 minutes | 30m shut down the pc
+shut down, no, restart the pc | now restart the pc
+mute, actually no, unmute | now unmute
+open spotify, sorry, discord | now open discord
+in 10, no, 15 minutes lock the pc | 15m lock the pc
+lock the pc in 5 minutes, actually make it 10 | 10m lock the pc
+# --- languages
+apaga el pc en 20 minutos | 20m shut down the pc
+apaga la computadora | now shut down the pc
+reinicia el ordenador | now restart the pc
+bloquea la pantalla | now lock the pc
+silencia el sonido por 10 minutos | now mute + 10m unmute
+sube el volumen | now volume up
+cierra chrome | now close chrome
+en media hora cierra spotify | 30m close spotify
+pon el volumen al 30 | now volume 30
+fahr den pc in 20 minuten herunter | 20m shut down the pc
+schalte den computer aus | now shut down the pc
+starte den pc neu | now restart the pc
+sperr den bildschirm | now lock the pc
+ton aus | now mute
+mach lauter | now volume up
+schließe chrome und edge | now close chrome + close edge
+um 23 uhr den pc herunterfahren | 23:00 shut down the pc
+20 minute por pc bondho koro | 20m shut down the pc
+pc lock koro | now lock the pc
+volume komao | now volume down
+২০ মিনিট পর পিসি বন্ধ করো | 20m shut down the pc
+ক্রোম বন্ধ করো | now close chrome
+সাউন্ড বন্ধ করো | now mute
+20 minute baad pc band karo | 20m shut down the pc
+awaaz kam karo | now volume down
+पीसी बंद करो | now shut down the pc
+आवाज़ बढ़ाओ | now volume up
+10 मिनट बाद क्रोम बंद करो | 10m close chrome
+# --- nothing of this is an order
+don't shut down in 20 minutes | nothing
+what happens if i shut down? | nothing
+how do i mute and lock the pc | nothing
+no apagues el pc | nothing
+schalte den pc nicht aus | nothing
+pc bondho koro na | nothing
+i shut down my pc in 20 minutes every day | nothing
+tell sam to mute and lock his pc | nothing
+should i restart the pc in 10 minutes? | nothing
+did the pc restart at 3 am? | nothing

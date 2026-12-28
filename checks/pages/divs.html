@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>Divs</title>
+<style>body{font:15px system-ui;margin:20px}.b{display:inline-block;padding:8px 14px;background:#06c;color:#fff;border-radius:6px;cursor:pointer;margin:4px}</style>
+<h1>Only divs</h1>
+<div class="b" id="a">Open settings</div><div class="b" id="b">Delete item</div><div class="b" id="c">Next page</div>
+<script>for (const d of document.querySelectorAll('.b')) d.onclick = () => document.title = 'Divs | clicked ' + d.textContent;</script>

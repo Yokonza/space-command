@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>Canvas</title>
+<style>body{margin:20px;font:15px system-ui}</style>
+<canvas id="c" width="600" height="200" aria-label="Drawn buttons"></canvas>
+<script>
+const c = document.getElementById('c'), g = c.getContext('2d');
+const buttons = [['Play', 20], ['Pause', 220], ['Stop', 420]];
+function draw(on) { g.clearRect(0, 0, 600, 200); for (const [t, x] of buttons) { g.fillStyle = t === on ? '#c30' : '#06c'; g.fillRect(x, 60, 160, 70); g.fillStyle = '#fff'; g.font = '28px system-ui'; g.fillText(t, x + 40, 105); } }
+draw();
+c.onclick = e => { const r = c.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+  for (const [t, bx] of buttons) if (x >= bx && x < bx + 160 && y >= 60 && y < 130) { draw(t); document.title = 'Canvas | pressed ' + t; } };
+</script>

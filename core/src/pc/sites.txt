@@ -1,0 +1,159 @@
+# Known sites: the name a person says = the address = its search address (%s: the words). Any other "open <name>.com" is an address.
+YouTube = youtube.com = https://www.youtube.com/results?search_query=%s
+YouTube Music = music.youtube.com = https://music.youtube.com/search?q=%s
+YouTube Studio = studio.youtube.com
+Google = google.com = https://www.google.com/search?q=%s
+Gmail = mail.google.com = https://mail.google.com/mail/u/0/#search/%s
+Google Drive = drive.google.com = https://drive.google.com/drive/search?q=%s
+Google Docs = docs.google.com
+Google Sheets = sheets.google.com
+Google Slides = slides.google.com
+Google Maps = maps.google.com = https://www.google.com/maps/search/%s
+Maps = maps.google.com = https://www.google.com/maps/search/%s
+Google Calendar = calendar.google.com
+Google Photos = photos.google.com = https://photos.google.com/search/%s
+Google Translate = translate.google.com
+Google Meet = meet.google.com
+Google Keep = keep.google.com
+Google News = news.google.com = https://news.google.com/search?q=%s
+Gemini = gemini.google.com
+Facebook = facebook.com = https://www.facebook.com/search/top?q=%s
+Messenger = messenger.com
+Instagram = instagram.com = https://www.instagram.com/explore/tags/%s/
+Insta = instagram.com
+IG = instagram.com
+YT = youtube.com
+FB = facebook.com
+Threads = threads.net
+WhatsApp = web.whatsapp.com
+X = x.com = https://x.com/search?q=%s
+Twitter = x.com = https://x.com/search?q=%s
+TikTok = tiktok.com = https://www.tiktok.com/search?q=%s
+Snapchat = snapchat.com
+Pinterest = pinterest.com = https://www.pinterest.com/search/pins/?q=%s
+LinkedIn = linkedin.com = https://www.linkedin.com/search/results/all/?keywords=%s
+Reddit = reddit.com = https://www.reddit.com/search/?q=%s
+Tumblr = tumblr.com
+Quora = quora.com = https://www.quora.com/search?q=%s
+Medium = medium.com = https://medium.com/search?q=%s
+Substack = substack.com
+Discord = discord.com/app
+Telegram = web.telegram.org
+Twitch = twitch.tv = https://www.twitch.tv/search?term=%s
+Netflix = netflix.com = https://www.netflix.com/search?q=%s
+Prime Video = primevideo.com = https://www.primevideo.com/search?phrase=%s
+Disney Plus = disneyplus.com
+Hulu = hulu.com
+Crunchyroll = crunchyroll.com
+Spotify = open.spotify.com = https://open.spotify.com/search/%s
+SoundCloud = soundcloud.com = https://soundcloud.com/search?q=%s
+Apple Music = music.apple.com
+Deezer = deezer.com
+Vimeo = vimeo.com = https://vimeo.com/search?q=%s
+Dailymotion = dailymotion.com
+ChatGPT = chatgpt.com = https://chatgpt.com/?q=%s
+OpenAI = openai.com
+Claude = claude.ai
+Anthropic = anthropic.com
+Perplexity = perplexity.ai = https://www.perplexity.ai/search?q=%s
+Copilot = copilot.microsoft.com
+Grok = grok.com
+DeepSeek = chat.deepseek.com
+Mistral = chat.mistral.ai
+Hugging Face = huggingface.co
+Poe = poe.com
+Midjourney = midjourney.com
+Character AI = character.ai
+GitHub = github.com = https://github.com/search?q=%s
+GitLab = gitlab.com
+Bitbucket = bitbucket.org
+Stack Overflow = stackoverflow.com = https://stackoverflow.com/search?q=%s
+npm = npmjs.com = https://www.npmjs.com/search?q=%s
+crates = crates.io = https://crates.io/search?q=%s
+PyPI = pypi.org = https://pypi.org/search/?q=%s
+Docker Hub = hub.docker.com = https://hub.docker.com/search?q=%s
+Vercel = vercel.com
+Netlify = netlify.com
+Cloudflare = dash.cloudflare.com
+AWS = console.aws.amazon.com
+Azure = portal.azure.com
+Firebase = console.firebase.google.com
+Replit = replit.com
+CodePen = codepen.io
+LeetCode = leetcode.com
+Kaggle = kaggle.com
+Codeforces = codeforces.com
+W3Schools = w3schools.com
+MDN = developer.mozilla.org
+Figma = figma.com
+Canva = canva.com
+Notion = notion.so
+Trello = trello.com
+Asana = asana.com
+Jira = atlassian.net
+Slack = app.slack.com
+Zoom = zoom.us
+Microsoft Teams = teams.microsoft.com
+Outlook = outlook.live.com
+Office = office.com
+OneDrive = onedrive.live.com
+Dropbox = dropbox.com
+WeTransfer = wetransfer.com
+Yahoo = yahoo.com = https://search.yahoo.com/search?p=%s
+Yahoo Mail = mail.yahoo.com
+Proton Mail = mail.proton.me
+Bing = bing.com = https://www.bing.com/search?q=%s
+DuckDuckGo = duckduckgo.com = https://duckduckgo.com/?q=%s
+Wikipedia = wikipedia.org = https://en.wikipedia.org/w/index.php?search=%s
+Amazon = amazon.com = https://www.amazon.com/s?k=%s
+eBay = ebay.com = https://www.ebay.com/sch/i.html?_nkw=%s
+AliExpress = aliexpress.com = https://www.aliexpress.com/wholesale?SearchText=%s
+Alibaba = alibaba.com
+Etsy = etsy.com = https://www.etsy.com/search?q=%s
+Walmart = walmart.com = https://www.walmart.com/search?q=%s
+Temu = temu.com
+Shein = shein.com
+Daraz = daraz.com.bd = https://www.daraz.com.bd/catalog/?q=%s
+Best Buy = bestbuy.com
+PayPal = paypal.com
+Stripe = dashboard.stripe.com
+bKash = bkash.com
+Coinbase = coinbase.com
+Binance = binance.com
+TradingView = tradingview.com
+Airbnb = airbnb.com
+Expedia = expedia.com
+Tripadvisor = tripadvisor.com
+Uber = uber.com
+Foodpanda = foodpanda.com.bd
+Pathao = pathao.com
+BBC = bbc.com
+CNN = cnn.com
+The Guardian = theguardian.com
+New York Times = nytimes.com
+Reuters = reuters.com
+Al Jazeera = aljazeera.com
+Prothom Alo = prothomalo.com
+The Daily Star = thedailystar.net
+ESPN = espn.com
+Cricbuzz = cricbuzz.com
+ESPNcricinfo = espncricinfo.com
+IMDb = imdb.com = https://www.imdb.com/find/?q=%s
+Rotten Tomatoes = rottentomatoes.com
+Goodreads = goodreads.com = https://www.goodreads.com/search?q=%s
+Duolingo = duolingo.com
+Coursera = coursera.org = https://www.coursera.org/search?query=%s
+Udemy = udemy.com = https://www.udemy.com/courses/search/?q=%s
+Khan Academy = khanacademy.org
+Steam = store.steampowered.com = https://store.steampowered.com/search/?term=%s
+Epic Games = store.epicgames.com
+Roblox = roblox.com
+Lichess = lichess.org
+Speedtest = speedtest.net
+Grammarly = grammarly.com
+Upwork = upwork.com
+Fiverr = fiverr.com
+Behance = behance.net
+Dribbble = dribbble.com
+Unsplash = unsplash.com = https://unsplash.com/s/photos/%s
+Pexels = pexels.com = https://www.pexels.com/search/%s/

@@ -1,0 +1,667 @@
+@import "@fontsource/geist/300.css";
+@import "@fontsource/geist/400.css";
+@import "@fontsource/geist/500.css";
+@import "@fontsource/geist/600.css";
+@import "@fontsource/geist/700.css";
+@import "@fontsource/geist/800.css";
+@import "@fontsource-variable/hanken-grotesk";
+/* every bundled font can be the caption font */
+@import "@fontsource/instrument-serif/400.css";
+@import "@fontsource/outfit/400.css";
+@import "@fontsource/outfit/500.css";
+@import "@fontsource/outfit/600.css";
+@import "@fontsource/outfit/700.css";
+@import "@fontsource/outfit/800.css";
+
+:root {
+  --spring: linear(0, 0.22 7%, 0.58 15%, 0.88 25%, 1.025 35%, 1.04 43%, 1.012 57%, 0.997 72%, 1);
+  --soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+.ov {
+  position: relative;
+  overflow: hidden;
+  font-family: "Hanken Grotesk Variable", "Segoe UI Variable Text", system-ui, sans-serif;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+.ov > * {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.ov .char {
+  touch-action: none;
+  will-change: transform;
+}
+.ov .glow {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* The page keeps left and right as the screen has them; only its words run the other way. */
+:root[dir="rtl"] .ov {
+  direction: ltr;
+}
+:root[dir="rtl"] .ov :is(.menu, .ctl-pill, .teach-l, .cap-fix, .cap-note) {
+  direction: rtl;
+}
+
+/* ---- captions ---- */
+.cap {
+  width: max-content;
+  --cap-size: 25px;
+  --pad-x: 18px;
+  --pad-y: 10px;
+  pointer-events: none;
+  font-family: var(--cap-font);
+  font-size: var(--cap-size);
+  font-weight: var(--cap-weight, 560);
+  line-height: 1.32;
+  letter-spacing: -0.005em;
+  color: #fff;
+}
+.cap-clip {
+  position: relative;
+  overflow: hidden;
+  transition: height 300ms var(--soft);
+}
+.cap-clip.more {
+  mask-image: linear-gradient(to bottom, transparent 0, #000 0.6em);
+}
+.cap-text {
+  width: max-content;
+  transition: transform 320ms var(--soft);
+}
+.cap[data-ink="light"] .cap-text {
+  color: #fff;
+  text-shadow: 0 0 1px rgba(0, 0, 0, 0.6), 0 1px 3px rgba(0, 0, 0, 0.45), 0 0 14px rgba(0, 0, 0, 0.35);
+}
+.cap[data-ink="dark"] .cap-text {
+  color: #14161d;
+  text-shadow: 0 0 1px rgba(255, 255, 255, 0.75), 0 1px 3px rgba(255, 255, 255, 0.55), 0 0 14px rgba(255, 255, 255, 0.45);
+}
+.cap[data-bg="dark"][data-ink="light"] .cap-text,
+.cap[data-bg="glass"][data-ink="light"] .cap-text {
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+/* Auto over glass on a bright desktop */
+.cap[data-bg="glass"][data-ink="dark"] .cap-text {
+  color: #14161d;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.4);
+}
+
+/* The panel is drawn behind the words and stretches with them. */
+.cap-bg {
+  position: absolute;
+  left: calc(-1 * var(--pad-x));
+  top: calc(-1 * var(--pad-y));
+  padding: var(--pad-y) var(--pad-x);
+  box-sizing: content-box;
+  border-radius: 22px;
+  opacity: 0;
+  transition: height 440ms var(--spring); /* width follows the caption spring in captions.ts */
+}
+.cap[data-bg="none"] .cap-bg {
+  display: none;
+}
+/* Auto colour over a busy desktop that no ink can read well against: a soft panel behind the words. */
+.cap[data-busy] .cap-bg {
+  display: block;
+}
+.cap[data-busy][data-ink="light"] .cap-bg {
+  background-color: rgba(8, 16, 34, 0.75);
+}
+.cap[data-busy][data-ink="dark"] .cap-bg {
+  background-color: rgba(255, 255, 255, 0.7);
+}
+.cap[data-bg="dark"] .cap-bg {
+  background: rgba(8, 16, 34, 0.82);
+  box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.16), 0 0 0 0.5px rgba(255, 255, 255, 0.06), 0 8px 22px rgba(0, 0, 0, 0.3);
+}
+/* Layered glass that works without a real backdrop: tint, top light, rim, sheen, depth.
+   No backdrop-filter: a transparent window cannot blur the desktop, so it would only cost frames. */
+.cap[data-bg="glass"] .cap-bg {
+  background:
+    radial-gradient(120% 80% at 20% 0%, rgba(255, 255, 255, 0.22), transparent 60%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04) 55%, rgba(255, 255, 255, 0.08)),
+    rgba(20, 34, 62, 0.46);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 0 0 0.5px rgba(255, 255, 255, 0.2),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.08),
+    0 1px 2px rgba(0, 0, 0, 0.12),
+    0 8px 22px rgba(10, 12, 30, 0.26);
+  overflow: hidden;
+}
+.cap[data-bg="glass"] .cap-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.18) 50%, transparent 65%);
+  transform: translateX(-120%);
+}
+.cap.in .cap-bg {
+  animation: bg-in 240ms var(--soft) both;
+}
+.cap.in[data-bg="glass"] .cap-bg::after {
+  animation: sheen 1100ms 120ms var(--soft) both;
+}
+.cap.out .cap-bg {
+  animation: bg-out 240ms ease-in both; /* leaves with the words, not after them */
+}
+.cap.out .cap-text {
+  transition: opacity var(--out-ms, 240ms) ease;
+  opacity: 0;
+}
+@keyframes bg-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes bg-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+@keyframes sheen {
+  to { transform: translateX(120%); }
+}
+
+/* words */
+.w {
+  display: inline-block;
+  white-space: pre;
+}
+.cap[data-anim="blur"] .w {
+  animation: w-blur 220ms var(--soft) both;
+}
+.cap[data-anim="fade"] .w {
+  animation: w-fade 200ms ease both;
+}
+.cap[data-anim="type"] .c {
+  animation: w-fade 70ms linear both;
+}
+/* Soft: typed letter by letter, each letter fading in from a blur */
+.cap[data-anim="soft"] .c {
+  display: inline-block;
+  animation: c-soft 180ms var(--soft) both;
+}
+@keyframes c-soft {
+  from { opacity: 0; filter: blur(4px); transform: translateY(2px); }
+  to { opacity: 1; filter: blur(0); transform: none; }
+}
+@keyframes w-blur {
+  from { opacity: 0; filter: blur(5px); transform: translateY(3px); }
+  to { opacity: 1; filter: blur(0); transform: none; }
+}
+@keyframes w-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ---- control ---- */
+/* Every label over the desktop: dark, with a light edge so it also stands out on a dark one. */
+.ctl-pill, .hand-l, .teach-l, .note-l {
+  border-radius: 999px;
+  background: rgba(7, 17, 38, 0.92);
+  color: #fff;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18), 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+/* Lines in the accent colour carry a light edge: on a photo of about their own brightness they were lost. */
+.teach, .win-line, .note-box, .note-circle {
+  --edge: 0 0 0 1px rgba(255, 255, 255, 0.45), inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+  box-shadow: var(--edge);
+}
+.ctl-pill {
+  left: 50% !important;
+  top: auto !important;
+  bottom: 28px;
+  padding: 9px 16px;
+  font-size: 13px;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, 14px) scale(0.96);
+  transition: opacity 180ms ease-in, transform 180ms ease-in; /* leaves quicker than it arrives */
+}
+.ctl-pill.on {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  transition: opacity 220ms ease, transform 480ms var(--spring);
+}
+/* ---- the pointer of our own (hand.ts) ---- */
+.hand, .hand *, .ripple, .glow-soft { pointer-events: none; }
+.ov[data-ours] :is(.hand, .ripple, .ctl-pill, .win-line, .cap, .cap-tools) { display: none; }
+.hand {
+  width: 0;
+  height: 0;
+  opacity: 0;
+  transition: opacity 320ms ease;
+}
+.hand.on {
+  opacity: 1;
+  transition: opacity 160ms ease;
+}
+.hand-a, .hand-t, .hand-s {
+  position: absolute;
+  opacity: 0;
+  scale: 0.6;
+  transition: opacity 160ms ease, scale 260ms var(--spring);
+}
+.hand-a {
+  left: -3px;
+  top: -3px;
+  width: 28px;
+  height: 30px;
+  overflow: visible;
+  transform-origin: 3px 3px;
+  rotate: var(--lean, 0deg);
+  filter: drop-shadow(0 2px 4px rgba(6, 10, 30, 0.45)) drop-shadow(0 0 7px var(--acc, #7c74ff));
+}
+.hand-a path {
+  fill: var(--acc, #7c74ff);
+  stroke: #fff;
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+}
+.hand:not([data-kind="typing"], [data-kind="scrolling"]) .hand-a,
+.hand[data-kind="typing"] .hand-t,
+.hand[data-kind="scrolling"] .hand-s {
+  opacity: 1;
+  scale: 1;
+}
+.hand.press .hand-a {
+  animation: hand-press 300ms var(--soft);
+}
+@keyframes hand-press {
+  35% { transform: scale(0.78); }
+}
+/* A caret, and light that runs off it as the letters do. */
+.hand-t {
+  left: -2px;
+  top: -13px;
+  width: 4px;
+  height: 26px;
+  border-radius: 2px;
+  background: var(--acc, #7c74ff);
+  box-shadow: 0 0 0 1.5px #fff, 0 0 12px 1px var(--acc, #7c74ff);
+}
+.hand-t i {
+  position: absolute;
+  right: 8px;
+  top: 5px;
+  width: 26px;
+  height: 16px;
+  border-radius: 8px;
+  background: linear-gradient(270deg, var(--acc, #7c74ff), transparent);
+  opacity: 0;
+}
+/* Held, and moved on by hand.ts with each drawing (--t, seconds): running by themselves these small loops asked for
+   pictures of their own between ours, a third of all the cost at work. */
+.hand.on[data-kind="typing"] .hand-t i {
+  animation: letters 900ms calc(var(--t, 0) * -1s - var(--n, 0s)) var(--soft) infinite paused;
+}
+.hand-t i:nth-child(2) { --n: 600ms; }
+.hand-t i:nth-child(3) { --n: 300ms; }
+@keyframes letters {
+  0% { opacity: 0; transform: translateX(6px) scaleX(0.3); }
+  25% { opacity: 0.75; }
+  100% { opacity: 0; transform: translateX(-26px) scaleX(1); }
+}
+/* A wheel whose mark runs down. */
+.hand-s {
+  left: -12px;
+  top: -19px;
+  width: 24px;
+  height: 38px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  border: 2.2px solid #fff;
+  background: var(--acc, #7c74ff);
+  box-shadow: 0 2px 6px rgba(6, 10, 30, 0.4), 0 0 12px var(--acc, #7c74ff);
+}
+.hand-s i {
+  position: absolute;
+  left: 7.8px;
+  top: 6px;
+  width: 4px;
+  height: 9px;
+  border-radius: 2px;
+  background: #fff;
+}
+.hand.on[data-kind="scrolling"] .hand-s i {
+  animation: wheel 850ms calc(var(--t, 0) * -1s) cubic-bezier(0.4, 0, 0.2, 1) infinite paused;
+}
+@keyframes wheel {
+  0% { opacity: 0; transform: translateY(-3px); }
+  30% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(14px); }
+}
+.hand-l {
+  position: absolute;
+  left: 18px;
+  top: 26px;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+.hand-l:empty {
+  display: none;
+}
+/* A click: rings that widen on water, each fainter than the one before. */
+.ripple i {
+  position: absolute;
+  left: -46px;
+  top: -46px;
+  width: 92px;
+  height: 92px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 3.5px solid var(--acc, #7c74ff);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.6), inset 0 0 18px var(--acc, #7c74ff);
+  opacity: 0;
+  animation: ripple 780ms cubic-bezier(0.16, 0.7, 0.3, 1);
+}
+.ripple i:nth-child(2) { animation-delay: 100ms; --far: 0.72; }
+.ripple i:nth-child(3) { animation-delay: 200ms; --far: 0.45; }
+@keyframes ripple {
+  from { opacity: 1; scale: 0.08; }
+  45% { opacity: 0.75; }
+  to { opacity: 0; scale: var(--far, 1); }
+}
+/* The aura where no smoke is drawn: painted once, then only faded. */
+.glow-soft {
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  box-shadow: inset 0 0 8px 1px color-mix(in srgb, var(--acc, #7c74ff) 65%, #fff), inset 0 0 34px 3px var(--acc, #7c74ff), inset 0 0 90px 0 color-mix(in srgb, var(--acc, #7c74ff) 45%, transparent);
+  transition: opacity 700ms ease;
+}
+.glow-soft.on {
+  opacity: 1;
+  transition: opacity 420ms ease;
+}
+.mark {
+  position: absolute; /* in the flow, each number sat 22px lower than the one before, off its control */
+  left: 0;
+  top: 0;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  box-sizing: border-box;
+  border-radius: 7px;
+  background: #ffd75e;
+  color: #1a1400;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 22px;
+  text-align: center;
+  box-shadow: 0 0 0 1.5px rgba(26, 20, 0, 0.8), 0 4px 10px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+  animation: mark-in 300ms var(--spring) both;
+}
+@keyframes mark-in {
+  from { opacity: 0; scale: 0.6; }
+}
+
+/* Pin, copy, replay, close: quiet under the reply, clear on hover. */
+.cap-tools {
+  position: absolute;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: auto;
+  font: 500 12px "Hanken Grotesk Variable", "Segoe UI Variable Text", system-ui, sans-serif;
+  opacity: 0.8;
+  transition: opacity 180ms ease;
+}
+.cap:not(.in) .cap-tools { display: none; }
+.cap-tools:hover, .cap-tools:focus-within, .cap.pinned .cap-tools { opacity: 1; }
+/* 32px to hit, 26px to see */
+.cap-tools button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 3px solid transparent;
+  border-radius: 12px;
+  color: #f1f6ff;
+  background: rgba(9, 22, 48, 0.68) padding-box;
+  transition: background-color 140ms ease, transform 140ms var(--spring);
+}
+.cap-tools button[hidden] { display: none; }
+.cap-tools button:hover { background-color: rgba(28, 48, 88, 0.9); }
+.cap-tools button:active { transform: scale(0.92); }
+.cap-tools button[aria-pressed="true"] { background-color: var(--accent, #b86a00); }
+/* The next step after a failure: near-opaque, well above 4.5:1 on any desktop. */
+.cap-fix {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  margin-left: 6px;
+  padding-left: 12px;
+  border-radius: 12px;
+  background: rgba(8, 16, 34, 0.92);
+  color: #fff;
+  white-space: nowrap;
+}
+.cap-fix button { display: inline-flex; align-items: center; gap: 5px; width: auto; padding: 0 10px; font: inherit; font-weight: 600; background-color: rgba(255, 255, 255, 0.18); }
+.cap-fix button:hover { background-color: rgba(255, 255, 255, 0.28); }
+.cap-note { position: absolute; top: 35px; color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); white-space: nowrap; }
+
+/* ---- menu ---- */
+.menu {
+  display: none;
+  min-width: 200px;
+  padding: 6px;
+  border-radius: 14px;
+  background: rgba(9, 22, 48, 0.95);
+  color: #f1f6ff;
+  font-size: 13px;
+  box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.16), 0 0 0 0.5px rgba(255, 255, 255, 0.1), 0 18px 44px rgba(0, 0, 0, 0.42);
+  transform-origin: top left;
+}
+.menu.open {
+  display: block;
+  animation: menu-in 240ms var(--spring) both;
+}
+.menu.closing {
+  display: block;
+  pointer-events: none;
+  animation: menu-out 140ms ease-in both;
+}
+@keyframes menu-out {
+  to { opacity: 0; scale: 0.97; }
+}
+@keyframes menu-in {
+  from { opacity: 0; scale: 0.94; }
+}
+.menu button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+  cursor: default;
+}
+.menu > button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 32px;
+  padding: 0 10px;
+  border-radius: 8px;
+  text-align: start;
+}
+.menu > button:hover,
+.menu > button:focus-visible {
+  background: rgba(255, 255, 255, 0.1);
+}
+.menu button:focus-visible {
+  outline: 2px solid #ffb04a;
+  outline-offset: -2px;
+}
+.m-sep {
+  height: 1px;
+  margin: 5px 6px;
+  background: rgba(255, 255, 255, 0.09);
+}
+.m-h {
+  padding: 6px 10px 4px;
+  color: #a9b8d3;
+  font-size: 12px;
+}
+.m-seg {
+  display: flex;
+  gap: 2px;
+  margin: 0 6px 4px;
+  padding: 2px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.07);
+}
+.m-seg button {
+  flex: 1;
+  height: 32px;
+  border-radius: 7px;
+}
+.m-seg button[aria-pressed="true"] {
+  background: rgba(255, 255, 255, 0.16);
+}
+.tick {
+  color: #ffcf8a;
+}
+.m-err {
+  padding: 0 10px;
+  color: #ffb3a8;
+  font-size: 12px;
+}
+.m-err:not(:empty) {
+  padding: 6px 10px 4px;
+}
+
+
+/* Guide mode that teaches: one step at a time. */
+.teach, .teach-l, .teach-arrow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+.teach {
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 2.5px solid var(--acc, #ffb04a);
+  transition: opacity 180ms ease, transform 260ms var(--soft), width 260ms var(--soft), height 260ms var(--soft);
+}
+.teach-l {
+  padding: 6px 12px;
+  font-size: 13px;
+  transition: opacity 180ms ease, transform 260ms var(--soft);
+}
+.teach-arrow {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.teach-arrow path {
+  fill: none;
+  stroke: #ffb04a;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 7 6;
+}
+/* It flows for 4 s, then holds: a step can wait for minutes, and a hidden arrow must cost nothing. */
+.teach-arrow.on path {
+  animation: teach-flow 700ms linear 6;
+}
+.teach-arrow .under {
+  stroke: rgba(255, 255, 255, 0.45);
+  stroke-width: 5;
+  stroke-dasharray: none;
+}
+.teach-arrow polygon {
+  fill: #ffb04a;
+  stroke: rgba(255, 255, 255, 0.45);
+  paint-order: stroke;
+}
+@keyframes teach-flow {
+  to { stroke-dashoffset: -13; }
+}
+.teach.on, .teach-l.on, .teach-arrow.on {
+  opacity: 1;
+}
+
+/* ---- r33m: the window it works in, marks that explain ---- */
+.win-line, .notes, .note-m { pointer-events: none; }
+.win-line {
+  box-sizing: border-box;
+  border: 2px solid var(--acc, #ffb04a);
+  border-radius: 10px;
+  opacity: 0;
+  transition: opacity 200ms ease, transform 220ms var(--soft), width 220ms var(--soft), height 220ms var(--soft);
+}
+.win-line.on { opacity: 1; }
+.note-m {
+  position: absolute;
+  left: 0;
+  top: 0;
+  box-sizing: border-box;
+  animation: note-in 260ms var(--soft) both;
+}
+.note-box { border: 2px solid var(--acc, #ffb04a); border-radius: 8px; }
+.note-circle { border: 2.5px solid var(--acc, #ffb04a); border-radius: 50%; }
+.note-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--acc, #ffb04a);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.45);
+}
+.note-arrow {
+  position: absolute;
+  right: 100%;
+  bottom: 100%;
+  width: 40px;
+  height: 40px;
+  overflow: visible;
+  filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.8));
+}
+.note-arrow path { stroke: var(--acc, #ffb04a); stroke-width: 3; stroke-linecap: round; fill: none; }
+.note-arrow polygon { fill: var(--acc, #ffb04a); }
+.note-l {
+  position: absolute;
+  left: 0;
+  top: 0;
+  animation: note-in 260ms var(--soft) both;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+.note-note { border: 0; }
+@keyframes note-in {
+  from { opacity: 0; scale: 0.94; }
+}
+/* Windows' reduced motion, or Animation: Off in Settings: short fades only. */
+.ov[data-still] :is(.w, .c, .menu.open, .mark, .note-m, .note-l),
+.ov[data-still] .cap.in .cap-bg,
+.ov[data-still] .cap.in .cap-bg::after { animation: w-fade 120ms ease both !important; }
+.ov[data-still] :is(.hand, .hand-a, .hand-t, .hand-s, .ctl-pill, .win-line, .teach, .teach-l) { transition: opacity 150ms ease !important; }
+.ov[data-still] :is(.teach-arrow path, .hand-a, .hand-s i) { animation: none !important; }
+.ov[data-still] .hand-t i { display: none; }
+/* One ring that stands and fades. */
+.ov[data-still] .ripple i { animation: w-fade 500ms ease-in reverse both; scale: 0.6; }
+.ov[data-still] .ripple i:not(:first-child) { display: none; }

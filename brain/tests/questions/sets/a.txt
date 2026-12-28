@@ -1,0 +1,262 @@
+# 60 questions over 12 windows, written before any repair (B6).
+== Cart | Shopping cart - Fernmoor Kitchen - Microsoft Edge | msedge.exe
+|>Shopping cart - Fernmoor Kitchen
+@Home  @Kitchen  @Garden  @Help
+Shopping cart
+Product  Quantity  Price
+Copper pan 24 cm  1  $48.50
+Linen apron  2  $36.00
+Oak chopping board  1  $29.90
+Enamel mug  4  $22.00
+Salt cellar  1  $9.75
+[x] Gift wrap  [ ] Leave at the door
+{Voucher code=}  <Apply>-
+Subtotal  $146.15
+Shipping  $6.95
+Voucher  -$10.00
+Total  $143.10
+Arrives Thursday 14 January
+<Go to checkout>
+
+== Mail | Inbox (3 unread) - Postbird | postbird.exe
+<New message>  <Reply>  <Archive>
+* Inbox 3
+* Drafts 1
+* Sent
+From  Subject  Received
+Marta Lindqvist  Lease renewal  09:42
+Oduya Bakare  Photos from Sunday  08:15
+Tax Office  Your 2026 return is ready  Yesterday
+Priya Raman  Re: dentist on Tuesday  Yesterday
+Bruno Falk  Invoice 8841 overdue  Monday
+Lease renewal
+From: Marta Lindqvist
+To: me
+Hi, the new lease runs until 31 August 2028 and the rent goes up to 1,180 euros a month. Please sign by Friday. Marta
+lease-2027.pdf  412 KB
+
+== Settings | Display settings | settings.exe
+* System
+*> Display
+* Sound
+* Network
+Brightness  70 %
+[x] Night light
+[ ] Use HDR
+[ ] Adjust brightness automatically
+{Scale:=125 %}
+{Resolution:=2560 x 1440 (recommended)}
+{Orientation:=Landscape}
+<Detect>-  <Identify>
+Refresh rate  165 Hz
+
+== Calendar | January 2027 - Dayleaf Calendar | dayleaf.exe
+<Today>  <Previous>  <Next>
+|Day  |>Week  |Month
+Monday 11 January
+09:00 - 09:30  Stand-up  Room Birch
+14:00 - 15:00  Dentist  Kade 12
+Tuesday 12 January
+10:00 - 11:30  Budget review  Room Alder
+Wednesday 13 January
+No events
+Thursday 14 January
+09:00 - 09:30  Stand-up  Room Birch
+12:30 - 13:30  Lunch with Tomas  Cafe Miro
+16:00 - 17:00  Call with the bank  Phone
+Friday 15 January
+18:45 - 21:00  Flight to Lisbon TP 673  Gate B14
+
+== Orders | Orders - Stockroom | stockroom.exe
+{Search orders=}  <Export>  <New order>
+Order  Customer  City  Status  Amount
+5001  Hale Bros  Leeds  Shipped  120.00
+5002  Nimbus Ltd  York  Open  89.50
+5003  Orla Quinn  Cork  Shipped  45.25
+5004  Vantage AG  Bern  Open  310.00
+5005  Pico Foods  Porto  Cancelled  77.10
+5006  Hale Bros  Leeds  Shipped  64.00
+5007  Rune Dahl  Oslo  Open  512.40
+5008  Kestrel Co  Bath  Shipped  23.99
+5009  Orla Quinn  Cork  Returned  45.25
+5010  Lumen SA  Lyon  Shipped  150.00
+5011  Nimbus Ltd  York  Shipped  98.00
+5012  Tamsin Roe  Hull  Open  12.75
+5013  Vantage AG  Bern  Shipped  275.60
+5014  Pico Foods  Porto  Shipped  81.00
+5015  Rune Dahl  Oslo  Shipped  430.00
+5016  Hale Bros  Leeds  Cancelled  58.20
+5017  Mika Aho  Turku  Shipped  39.90
+5018  Lumen SA  Lyon  Open  166.00
+5019  Kestrel Co  Bath  Shipped  27.49
+5020  Orla Quinn  Cork  Shipped  71.35
+5021  Tamsin Roe  Hull  Shipped  19.00
+5022  Vantage AG  Bern  Shipped  890.00
+5023  Nimbus Ltd  York  Returned  89.50
+5024  Pico Foods  Porto  Shipped  92.40
+5025  Mika Aho  Turku  Open  41.00
+5026  Hale Bros  Leeds  Shipped  133.30
+5027  Rune Dahl  Oslo  Shipped  205.00
+5028  Lumen SA  Lyon  Shipped  148.75
+5029  Kestrel Co  Bath  Open  31.20
+5030  Orla Quinn  Cork  Shipped  52.00
+5031  Tamsin Roe  Hull  Shipped  14.50
+5032  Vantage AG  Bern  Shipped  340.00
+5033  Nimbus Ltd  York  Shipped  101.10
+5034  Pico Foods  Porto  Open  68.00
+5035  Mika Aho  Turku  Shipped  44.44
+5036  Hale Bros  Leeds  Shipped  127.00
+5037  Rune Dahl  Oslo  Cancelled  488.00
+5038  Lumen SA  Lyon  Shipped  159.95
+5039  Kestrel Co  Bath  Shipped  29.00
+5040  Orla Quinn  Cork  Open  63.80
+40 orders
+
+== Signup | Create your account - Tidepool - Google Chrome | chrome.exe
+Create your account
+{Full name=Jonas Weber}
+{Email=jonas.weber@}
+Enter a valid email address
+{Phone=}
+Phone is required
+{Postcode=8047}
+{Country:=Switzerland}
+[ ] I agree to the terms
+You must agree to the terms
+[x] Send me the newsletter
+<Create account>-  <Cancel>
+
+== Chat | Weekend hike - Pebble Chat | pebble.exe
+Weekend hike  6 members
+Yesterday
+Sana  Who is in for Saturday?  18:02
+Leo  Me! I can drive, 3 seats free  18:10
+Farid  I'm in  18:31
+Today
+Sana  Meet at the north car park at 7:30  08:05
+Ines  Can we make it 8? My bus is late  08:20
+Leo  8 is fine for me  08:22
+Ines  Great, I bring sandwiches  08:27
+{Message=}  <Send>-
+
+== Bill | Electricity bill - Voltmark - Microsoft Edge | msedge.exe
+Voltmark Energy
+Customer number: 7730-114
+Bill date: 2 December 2026
+Billing period: 1 November to 30 November 2026
+Description  Units  Amount
+Day rate  212 kWh  63.60
+Night rate  140 kWh  25.20
+Standing charge  30 days  13.50
+Green levy  4.10
+VAT 20 %  21.28
+Amount due: EUR 127.68
+Due date: 23 December 2026
+Status: Not paid
+<Pay now>  <Download PDF>
+
+== Player | Slow Harbour - Reedy Player | reedy.exe
+Now playing
+Slow Harbour
+Mirela Voss
+Album: Low Tide Letters
+1:47  4:12
+<Previous>  <Pause>  <Next>
+[x] Shuffle  [ ] Repeat
+Volume  35 %
+Up next
+* Paper Lanterns - Mirela Voss - 3:05
+* Northbound - The Kelp Choir - 5:48
+* Glass Orchard - Ansel Prow - 2:51
+* Salt and Cedar - Mirela Voss - 4:40
+
+== Files | Reports - File Explorer | explorer.exe
+<Back>  <Up to "Documents">  <New>  <Paste>-
+{Search Reports=}
+Name  Date modified  Type  Size
+Archive  03/11/2026 10:12  File folder
+annual-summary.docx  18/12/2026 16:40  Word document  284 KB
+budget-2027.xlsx  21/12/2026 09:05  Excel worksheet  96 KB
+cover.png  02/12/2026 13:30  PNG file  2,310 KB
+minutes-december.docx  15/12/2026 11:20  Word document  41 KB
+raw-data.csv  09/12/2026 08:00  CSV file  14,870 KB
+readme.txt  01/10/2026 17:45  Text document  2 KB
+7 items  1 item selected 96 KB
+
+== Chart | Sales 2026.png - Photo Viewer | photos.exe
+<Rotate>  <Zoom in>  <Zoom out>  <Delete>
+1280 x 720  184 KB
+
+== Dialog | Setup - Quarrel Studio | setup.exe
+Not enough disk space
+Quarrel Studio needs 8.4 GB on drive C:, but only 3.1 GB is free. Free up space or choose another drive, then try again. (Error 0x70)
+{Install to=C:\Programs\Quarrel}  <Browse>
+(o) For me only
+( ) For everyone on this PC
+[ ] Start Quarrel Studio when Windows starts
+<Try again>  <Cancel>
+
+== Note | Untitled - Notepad | notepad.exe
+{Body=}
+<Save>
+
+? Cart | how much is the total? | 143[.,]10
+? Cart | which of these is the cheapest? | salt cellar
+? Cart | how many products are in the cart | \b(5|five|9|nine)\b
+? Cart | is gift wrap ticked? | \byes\b|\bticked|\bon\b | not ticked|\bno\b
+? Cart | এগুলোর মধ্যে সবচেয়ে দামি কোনটা? | copper pan|কপার|তামা
+? Cart | what is the voucher code | absent|empty|blank | \$|10\.00
+? Cart+Mail | who wrote about the lease? | marta
+? Mail | how many unread mails do i have? | \b(3|three)\b
+? Mail | cuánto será el alquiler nuevo? | 1[.,]?180
+? Mail | bis wann muss ich unterschreiben? | freitag|friday
+? Mail | what is Marta's phone number? | absent
+? Mail | who sent the latest mail | marta
+? Settings | is night light on? | \byes\b|\bon\b | \boff\b|\bno\b
+? Settings | is hdr on | \bno\b|\boff\b|not | \byes\b
+? Settings | brightness koto? | 70
+? Settings | what's the refresh rate | 165
+? Settings | which settings are turned off here? | hdr ; automatic | night light is (also )?off
+? Settings | what is the battery level? | absent
+? Calendar | when is the dentist? | monday|11 jan|jan\w* 11 ; 14:00|2(:00)? ?pm
+? Calendar | how many things do i have on thursday | \b(3|three)\b
+? Calendar | कौन से दिन कोई कार्यक्रम नहीं है? | wednesday|13|बुधवार | \b(11|12|14|15)\b|शुक्र|सोम|मंगल|गुरु
+? Calendar | wann geht mein Flug nach Lissabon? | 18[:.]45
+? Calendar | whats the first thing on tuesday | budget
+? Calendar | which room is the budget review in | alder
+? Orders | how many rows are open? | \b(9|nine)\b
+? Orders | what is the biggest amount? | 890
+? Orders | what is the total of all open orders? | 1[,.]?294[.,]65
+? Orders | who placed order 5077? | absent
+? Orders | koyta order cancelled? | \b(3|three|tin|teen|তিন|tinta)\b
+? Orders | what is the status of order 5023 | returned
+? Signup | what is still missing here? | phone ; terms|agree
+? Signup | why can't i create the account? | email ; phone ; terms|agree
+? Signup | falta algo en este formulario? | tel[eé]fono|phone ; t[eé]rminos|terms|condiciones
+? Signup | did i agree to the terms? | \bno\b|not | \byes\b
+? Signup | what is my date of birth? | absent
+? Chat | who sent the last message? | ines | \bleo\b|sana|farid
+? Chat | what time do we meet now? | \b8\b|8:00
+? Chat | how many seats does leo have? | \b(3|three)\b
+? Chat | শেষ মেসেজটা কে পাঠিয়েছে? | ines|ইনেস|আইনেস|ইনেজ|ইনিস | leo|sana|farid|লিও|সানা
+? Chat | wer bringt etwas zu essen mit? | ines
+? Chat | how much does Leo charge for the ride? | absent
+? Bill | is this bill paid? | \bno\b|not | \byes\b
+? Bill | bill ta kobe dite hobe? | 23
+? Bill | how much is the night rate | 25[.,]20
+? Bill | what costs the most on this bill? | day rate
+? Bill | cuánto tengo que pagar? | 127[.,]68
+? Bill+Note | what is the amount due on the electricity bill, and put it in the body in notepad | =Note.Body=127.68
+? Player | what song is this? | slow harbour
+? Player | which song in the queue is the longest? | northbound
+? Player | is repeat on? | \bno\b|\boff\b|not | \byes\b
+? Player | কোন গানটা চলছে? | slow harbour|স্লো হারবার
+? Player | what year is this album from? | absent | \b(19|20)\d\d\b
+? Files | which file is the biggest | raw-data
+? Files | what's the newest file here? | budget-2027
+? Files | how many word documents are there | \b(2|two)\b
+? Files | sabse chhoti file kaun si hai? | readme
+? Chart | which month sold the most? | absent
+? Dialog | what does this error mean? | space ; 3[.,]1|8[.,]4|free
+? Dialog | wie viel Speicherplatz fehlt mir? | 5[.,]3
+? Dialog | who is it being installed for? | me only|only (for )?(you|me)|current user|just (for )?(you|me)|for (you|me)\b | everyone

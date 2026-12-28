@@ -1,0 +1,62 @@
+{
+  "productName": "Space Command",
+  "mainBinaryName": "space-command",
+  "identifier": "app.spacecommand",
+  "build": {
+    "frontendDist": "../ui/dist",
+    "devUrl": "http://localhost:5173"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "devCsp": null,
+      "csp": {
+        "default-src": "'self'",
+        "script-src": "'self'",
+        "style-src": "'self' 'unsafe-inline'",
+        "img-src": "'self' data:",
+        "font-src": "'self' data:",
+        "connect-src": "ipc: http://ipc.localhost",
+        "object-src": "'none'",
+        "base-uri": "'none'",
+        "frame-src": "'none'",
+        "form-action": "'none'"
+      }
+    }
+  },
+  "plugins": {
+    "updater": {
+      "endpoints": ["https://github.com/Yokonza/space-command/releases/latest/download/latest.json"],
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDgwMDEzRTYwRDk5RkU5RTIKUldUaTZaL1pZRDRCZ05XMEduK3d0RVEzeFlCeG5GYUtVNzJ1c2xCZ2k4bjM3Z2FqQlAyZXBDZU4K",
+      "requireSignedVersion": true,
+      "windows": { "installMode": "passive" }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "installerIcon": "icons/icon.ico",
+        "startMenuFolder": "Space Command",
+        "installerHooks": "installer/hooks.nsh",
+        "displayLanguageSelector": false
+      }
+    },
+    "publisher": "Space Command",
+    "copyright": "Space Command",
+    "shortDescription": "Talk or type; it sees the screen, acts and checks."
+  }
+}

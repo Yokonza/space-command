@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Slow</title>
+<style>body{font:15px system-ui;margin:20px}#ed{border:1px solid #888;min-height:120px;padding:8px}</style>
+<h1>Slow page</h1><div id="ed" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Note text"></div>
+<p><input id="phone" aria-label="Phone"> <button id="save">Save note</button> <button id="last">Last letter</button>
+<script>
+  // A page on a slow PC: each letter takes a while. The title says how much of the text the page really has.
+  const e = document.getElementById('ed'), phone = document.getElementById('phone');
+  addEventListener('beforeinput', () => { for (const end = performance.now() + 30; performance.now() < end; ); });
+  const has = () => e.innerText.trim().replace(/\n+/g, '\n').length;
+  let came = 0;
+  e.addEventListener('input', () => { came = Date.now(); document.title = 'Slow | ' + has(); });
+  // When the last letter came, and how many there are.
+  document.getElementById('last').onclick = () => document.title = `Slow | last ${came} ${has()}`;
+  // A field that writes a number its own way.
+  phone.addEventListener('input', () => phone.value = phone.value.replace(/\D/g, '').replace(/^(\d{3})(\d+)/, '($1) $2'));
+  // What Save got: the text the page had when it was pressed.
+  document.getElementById('save').onclick = () => document.title = 'Slow | saved ' + e.innerText.trim().length;
+</script>

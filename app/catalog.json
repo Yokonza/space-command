@@ -1,0 +1,1013 @@
+{
+ "connectors": [
+  {
+   "id": "openai",
+   "kind": "model",
+   "local": false,
+   "roles": [
+    "brain",
+    "vision"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "anthropic",
+   "kind": "model",
+   "local": false,
+   "roles": [
+    "brain",
+    "vision"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "kind": "model",
+   "local": false,
+   "roles": [
+    "brain",
+    "vision"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "deepseek",
+   "kind": "model",
+   "local": false,
+   "roles": [
+    "brain"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "qwen",
+   "kind": "model",
+   "local": false,
+   "roles": [
+    "brain",
+    "vision"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "glm",
+   "kind": "model",
+   "local": false,
+   "roles": [
+    "brain"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "kimi",
+   "kind": "model",
+   "local": false,
+   "roles": [
+    "brain",
+    "vision"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "grok",
+   "kind": "model",
+   "local": false,
+   "roles": [
+    "brain",
+    "vision"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "mistral",
+   "kind": "model",
+   "local": false,
+   "roles": [
+    "brain",
+    "vision"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "openrouter",
+   "kind": "model",
+   "local": false,
+   "roles": [
+    "brain",
+    "vision"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "groq",
+   "kind": "model",
+   "local": false,
+   "roles": [
+    "brain"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "ollama",
+   "kind": "model",
+   "local": true,
+   "roles": [
+    "brain",
+    "vision"
+   ],
+   "fields": [
+    {
+     "key": "server",
+     "secret": false,
+     "help": "Leave this blank to use Ollama on this PC."
+    },
+    {
+     "key": "read_only",
+     "secret": false,
+     "help": "Names of this server's tools that only read, separated by commas. In Standard access, these never ask. What the server says about itself is not trusted."
+    }
+   ]
+  },
+  {
+   "id": "lm-studio",
+   "kind": "model",
+   "local": true,
+   "roles": [
+    "brain",
+    "vision"
+   ],
+   "fields": [
+    {
+     "key": "server",
+     "secret": false,
+     "help": "Leave this blank to use LM Studio on this PC."
+    },
+    {
+     "key": "read_only",
+     "secret": false,
+     "help": "Names of this server's tools that only read, separated by commas. In Standard access, these never ask. What the server says about itself is not trusted."
+    }
+   ]
+  },
+  {
+   "id": "llama-cpp",
+   "kind": "model",
+   "local": true,
+   "roles": [
+    "brain",
+    "vision"
+   ],
+   "fields": [
+    {
+     "key": "server",
+     "secret": false,
+     "help": "Leave this blank to use llama.cpp on this PC."
+    },
+    {
+     "key": "read_only",
+     "secret": false,
+     "help": "Names of this server's tools that only read, separated by commas. In Standard access, these never ask. What the server says about itself is not trusted."
+    }
+   ]
+  },
+  {
+   "id": "custom-address",
+   "kind": "model",
+   "local": true,
+   "roles": [
+    "brain",
+    "vision"
+   ],
+   "fields": [
+    {
+     "key": "server",
+     "secret": false,
+     "help": "The address your AI server gives you."
+    },
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "The key your server gives you, if it has one. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "codex",
+   "kind": "agent",
+   "local": true,
+   "roles": [
+    "brain",
+    "code"
+   ],
+   "fields": [
+    {
+     "key": "command",
+     "secret": false,
+     "help": "Default command: codex"
+    }
+   ]
+  },
+  {
+   "id": "claude-code",
+   "kind": "agent",
+   "local": true,
+   "roles": [
+    "brain",
+    "vision",
+    "code"
+   ],
+   "fields": [
+    {
+     "key": "command",
+     "secret": false,
+     "help": "Default command: claude"
+    }
+   ]
+  },
+  {
+   "id": "opencode",
+   "kind": "agent",
+   "local": true,
+   "roles": [
+    "brain"
+   ],
+   "fields": [
+    {
+     "key": "command",
+     "secret": false,
+     "help": "Default command: opencode"
+    }
+   ]
+  },
+  {
+   "id": "gemini-cli",
+   "kind": "agent",
+   "local": true,
+   "roles": [
+    "brain"
+   ],
+   "fields": [
+    {
+     "key": "command",
+     "secret": false,
+     "help": "Default command: gemini"
+    }
+   ]
+  },
+  {
+   "id": "kimi-code",
+   "kind": "agent",
+   "local": true,
+   "roles": [
+    "brain"
+   ],
+   "fields": [
+    {
+     "key": "command",
+     "secret": false,
+     "help": "Default command: kimi"
+    }
+   ]
+  },
+  {
+   "id": "hermes-agent",
+   "kind": "agent",
+   "local": true,
+   "roles": [],
+   "unsupported": "Space Command cannot drive it yet.",
+   "fields": []
+  },
+  {
+   "id": "openclaw",
+   "kind": "agent",
+   "local": true,
+   "roles": [],
+   "unsupported": "Space Command cannot drive it yet.",
+   "fields": []
+  },
+  {
+   "id": "grok-bot",
+   "kind": "agent",
+   "local": false,
+   "roles": [],
+   "unsupported": "Space Command cannot drive it yet.",
+   "fields": []
+  },
+  {
+   "id": "obsidian",
+   "kind": "app",
+   "local": true,
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "vs-code",
+   "kind": "app",
+   "local": true,
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "github",
+   "kind": "app",
+   "local": false,
+   "roles": [],
+   "fields": [
+    {
+     "key": "token",
+     "secret": true,
+     "help": "A GitHub access key. Windows keeps it safe and sends it only to GitHub."
+    },
+    {
+     "key": "server",
+     "secret": false,
+     "help": "Official address: https://api.githubcopilot.com/mcp/"
+    },
+    {
+     "key": "read_only",
+     "secret": false,
+     "help": "Names of this server's tools that only read, separated by commas. In Standard access, these never ask. What the server says about itself is not trusted."
+    }
+   ]
+  },
+  {
+   "id": "notion",
+   "kind": "app",
+   "local": false,
+   "roles": [],
+   "fields": [
+    {
+     "key": "token",
+     "secret": true,
+     "help": "A Notion access key. Only Business and Enterprise workspaces have one, and a workspace owner makes it in Notion's settings for developers. Windows keeps it safe and sends it only to Notion."
+    },
+    {
+     "key": "server",
+     "secret": false,
+     "help": "Official address: https://mcp.notion.com/mcp"
+    },
+    {
+     "key": "read_only",
+     "secret": false,
+     "help": "Names of this server's tools that only read, separated by commas. In Standard access, these never ask. What the server says about itself is not trusted."
+    }
+   ]
+  },
+  {
+   "id": "gmail",
+   "kind": "app",
+   "local": false,
+   "roles": [],
+   "unsupported": "Its official server only lets you sign in through a browser, which Space Command cannot do yet.",
+   "fields": []
+  },
+  {
+   "id": "google-calendar",
+   "kind": "app",
+   "local": false,
+   "roles": [],
+   "unsupported": "Its official server only lets you sign in through a browser, which Space Command cannot do yet.",
+   "fields": []
+  },
+  {
+   "id": "google-drive",
+   "kind": "app",
+   "local": false,
+   "roles": [],
+   "unsupported": "Its official server only lets you sign in through a browser, which Space Command cannot do yet.",
+   "fields": []
+  },
+  {
+   "id": "slack",
+   "kind": "app",
+   "local": false,
+   "roles": [],
+   "unsupported": "Its official server only lets you sign in through a browser, which Space Command cannot do yet.",
+   "fields": []
+  },
+  {
+   "id": "discord",
+   "kind": "app",
+   "local": true,
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "telegram",
+   "kind": "app",
+   "local": true,
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "spotify",
+   "kind": "app",
+   "local": true,
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "linear",
+   "kind": "app",
+   "local": false,
+   "roles": [],
+   "fields": [
+    {
+     "key": "token",
+     "secret": true,
+     "help": "A Linear access key, made in Settings, Security and access. Windows keeps it safe and sends it only to Linear."
+    },
+    {
+     "key": "server",
+     "secret": false,
+     "help": "Official address: https://mcp.linear.app/mcp"
+    },
+    {
+     "key": "read_only",
+     "secret": false,
+     "help": "Names of this server's tools that only read, separated by commas. In Standard access, these never ask. What the server says about itself is not trusted."
+    }
+   ]
+  },
+  {
+   "id": "todoist",
+   "kind": "app",
+   "local": false,
+   "roles": [],
+   "unsupported": "Its official server only lets you sign in through a browser, which Space Command cannot do yet.",
+   "fields": []
+  },
+  {
+   "id": "figma",
+   "kind": "app",
+   "local": false,
+   "roles": [],
+   "unsupported": "Its official server only lets you sign in through a browser, which Space Command cannot do yet.",
+   "fields": []
+  },
+  {
+   "id": "chrome",
+   "kind": "app",
+   "local": true,
+   "roles": [],
+   "fields": [
+    {
+     "key": "command",
+     "secret": false,
+     "help": "Official start command: npx -y chrome-devtools-mcp@latest"
+    },
+    {
+     "key": "read_only",
+     "secret": false,
+     "help": "Names of this server's tools that only read, separated by commas. In Standard access, these never ask. What the server says about itself is not trusted."
+    }
+   ]
+  },
+  {
+   "id": "edge",
+   "kind": "app",
+   "local": true,
+   "roles": [],
+   "fields": [
+    {
+     "key": "command",
+     "secret": false,
+     "help": "Official start command: npx -y chrome-devtools-mcp@latest --executablePath=%ProgramFiles(x86)%\\Microsoft\\Edge\\Application\\msedge.exe"
+    },
+    {
+     "key": "read_only",
+     "secret": false,
+     "help": "Names of this server's tools that only read, separated by commas. In Standard access, these never ask. What the server says about itself is not trusted."
+    }
+   ]
+  },
+  {
+   "id": "local-files",
+   "kind": "app",
+   "local": true,
+   "roles": [],
+   "fields": [
+    {
+     "key": "command",
+     "secret": false,
+     "help": "Official start command: npx -y @modelcontextprotocol/server-filesystem C:\\path\\to\\folder"
+    },
+    {
+     "key": "read_only",
+     "secret": false,
+     "help": "Names of this server's tools that only read, separated by commas. In Standard access, these never ask. What the server says about itself is not trusted."
+    }
+   ]
+  },
+  {
+   "id": "custom-mcp",
+   "kind": "app",
+   "local": true,
+   "roles": [],
+   "fields": [
+    {
+     "key": "server",
+     "secret": false,
+     "help": "The command or web address the server's maker gives you."
+    },
+    {
+     "key": "read_only",
+     "secret": false,
+     "help": "Names of this server's tools that only read, separated by commas. In Standard access, these never ask. What the server says about itself is not trusted."
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "kind": "voice",
+   "local": false,
+   "roles": [
+    "speak"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "openai-live",
+   "kind": "voice",
+   "local": false,
+   "roles": [],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "gemini-live",
+   "kind": "voice",
+   "local": false,
+   "roles": [],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "openai-voice",
+   "kind": "voice",
+   "local": false,
+   "roles": [
+    "hear"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "deepgram",
+   "kind": "voice",
+   "local": false,
+   "roles": [
+    "hear",
+    "speak"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "groq-whisper",
+   "kind": "voice",
+   "local": false,
+   "roles": [
+    "hear",
+    "speak"
+   ],
+   "fields": [
+    {
+     "key": "api_key",
+     "secret": true,
+     "help": "Paste the key from your AI account. Windows keeps it safe."
+    }
+   ]
+  },
+  {
+   "id": "windows-voices",
+   "kind": "voice",
+   "local": true,
+   "roles": [
+    "speak"
+   ],
+   "fields": []
+  }
+ ],
+ "downloads": [
+  {
+   "id": "whisper-base.en",
+   "role": "hear",
+   "files": [
+    {
+     "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.en.bin",
+     "sha256": "a03779c86df3323075f5e796cb2ce5029f00ec8869eee3fdfb897afe36c6d002",
+     "size": 147964211
+    },
+    {
+     "url": "https://github.com/ggml-org/whisper.cpp/releases/download/v1.8.2/whisper-bin-x64.zip",
+     "sha256": "b1514ebc099765e39fa37eb780b92a140a94c86bb0b3b3d98226b38825979732",
+     "size": 3832432
+    },
+    {
+     "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+     "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+     "size": 643854
+    }
+   ]
+  },
+  {
+   "id": "whisper-large-v3-turbo-q5_0",
+   "role": "hear",
+   "files": [
+    {
+     "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3-turbo-q5_0.bin",
+     "sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+     "size": 574041195
+    },
+    {
+     "url": "https://github.com/ggml-org/whisper.cpp/releases/download/v1.8.2/whisper-bin-x64.zip",
+     "sha256": "b1514ebc099765e39fa37eb780b92a140a94c86bb0b3b3d98226b38825979732",
+     "size": 3832432
+    },
+    {
+     "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+     "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+     "size": 643854
+    }
+   ]
+  },
+  {
+   "id": "parakeet-tdt-0.6b-v3-int8",
+   "role": "hear",
+   "files": [
+    {
+     "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8/resolve/47ae16ffe8296c615b38407145d645adf5f9e8c0/encoder.int8.onnx",
+     "sha256": "269c3819b33395c9a85b68afa6378d76cb52ccb2f38cb9e657285c23e0a1ebe8",
+     "size": 653312901
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8/resolve/47ae16ffe8296c615b38407145d645adf5f9e8c0/decoder.int8.onnx",
+     "sha256": "0222a86147299d4dee90edf95b6d13827edb42ad8b7c9cf0b2582f030937c0b5",
+     "size": 11845274
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8/resolve/47ae16ffe8296c615b38407145d645adf5f9e8c0/joiner.int8.onnx",
+     "sha256": "cbd02f3696e9944970111fb439d9c3fd365a80374565f13f2b9c7007d253fc98",
+     "size": 6355277
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8/resolve/47ae16ffe8296c615b38407145d645adf5f9e8c0/tokens.txt",
+     "sha256": "d58544679ea4bc6ac563d1f545eb7d474bd6cfa467f0a6e2c1dc1c7d37e3c35d",
+     "size": 93939
+    },
+    {
+     "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+     "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+     "size": 643854
+    }
+   ]
+  },
+  {
+   "id": "moonshine-base-v2",
+   "role": "hear",
+   "files": [
+    {
+     "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-moonshine-base-en-quantized-2026-02-27.tar.bz2",
+     "sha256": "43232c1d13013d37317163baec3135bd771a186a4356f28c889bab453bb0e891",
+     "size": 111266225
+    },
+    {
+     "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+     "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+     "size": 643854
+    }
+   ]
+  },
+  {
+   "id": "moonshine-tiny-int8",
+   "role": "hear",
+   "files": [
+    {
+     "url": "https://huggingface.co/csukuangfj/sherpa-onnx-moonshine-tiny-en-int8/resolve/bf2b762c076d8ea61e2af0b3851c9564fb77552e/encode.int8.onnx",
+     "sha256": "8774dfba578de027ec6595c2c654a0836434489bc963a0db124a7f181f571acb",
+     "size": 18249187
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/sherpa-onnx-moonshine-tiny-en-int8/resolve/bf2b762c076d8ea61e2af0b3851c9564fb77552e/preprocess.onnx",
+     "sha256": "f33addce61a143460fe753b5ee5b7db255e5140b5b779c065b94f6c83ff0bf4e",
+     "size": 6800738
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/sherpa-onnx-moonshine-tiny-en-int8/resolve/bf2b762c076d8ea61e2af0b3851c9564fb77552e/cached_decode.int8.onnx",
+     "sha256": "2aff28bba6a03d8dcf5c9feac45462629bae37317442299f28115ad09da773f6",
+     "size": 45264830
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/sherpa-onnx-moonshine-tiny-en-int8/resolve/bf2b762c076d8ea61e2af0b3851c9564fb77552e/uncached_decode.int8.onnx",
+     "sha256": "216737000dd5881a17aa043f6bbd286add33e4c3b0ae257153e2ec15438bdc41",
+     "size": 53216096
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/sherpa-onnx-moonshine-tiny-en-int8/resolve/bf2b762c076d8ea61e2af0b3851c9564fb77552e/tokens.txt",
+     "sha256": "1165c2aeb9f72f457a83be2d459a09054f27490acd9b41bd43794dfd25e296ea",
+     "size": 436688
+    },
+    {
+     "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+     "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+     "size": 643854
+    }
+   ]
+  },
+  {
+   "id": "sensevoice-small-int8",
+   "role": "hear",
+   "files": [
+    {
+     "url": "https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/resolve/2365baeacb507f821a0c8120fcee3d484dba7a07/model.int8.onnx",
+     "sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+     "size": 239233841
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/resolve/2365baeacb507f821a0c8120fcee3d484dba7a07/tokens.txt",
+     "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
+     "size": 315894
+    },
+    {
+     "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+     "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+     "size": 643854
+    }
+   ]
+  },
+  {
+   "id": "kokoro-multi-lang-v1_1",
+   "role": "speak",
+   "files": [
+    {
+     "url": "https://huggingface.co/csukuangfj/kokoro-multi-lang-v1_1/resolve/423bfb9ccd6a66115a76602a9630ffea265ae176/model.onnx",
+     "sha256": "99db0bc8fd0c5033d249fe922db16768b71b4a6b26cfd93d206fbf66c76efb5f",
+     "size": 325561476
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/kokoro-multi-lang-v1_1/resolve/423bfb9ccd6a66115a76602a9630ffea265ae176/voices.bin",
+     "sha256": "e64a5a581d8c2a350d848f51c3121657cd83aa07ed6109172177345874a7244c",
+     "size": 53790720
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/kokoro-multi-lang-v1_1/resolve/423bfb9ccd6a66115a76602a9630ffea265ae176/tokens.txt",
+     "sha256": "931ab2df2400cd65d580a22402024c2347ced8ae9ea300e545144b1aacc48e14",
+     "size": 1111
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/kokoro-multi-lang-v1_1/resolve/423bfb9ccd6a66115a76602a9630ffea265ae176/lexicon-us-en.txt",
+     "sha256": "7daaab53a181be9885b853a8582bf1838186317e5dadacbcef9c426d6fa0da14",
+     "size": 5956885
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/kokoro-multi-lang-v1_1/resolve/423bfb9ccd6a66115a76602a9630ffea265ae176/lexicon-gb-en.txt",
+     "sha256": "c4cbb37316f62210dff52718a7afcaae24f50c032cc75ab47ae67b831d1049e7",
+     "size": 6366635
+    }
+   ]
+  },
+  {
+   "id": "piper-kristin-medium",
+   "role": "speak",
+   "files": [
+    {
+     "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-kristin-medium.tar.bz2",
+     "sha256": "c2206f572df2956c50b1ae3367eebce3853c663e890cba8048cd62b1e4dbe6c7",
+     "size": 67259230
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/kokoro-multi-lang-v1_1/resolve/423bfb9ccd6a66115a76602a9630ffea265ae176/lexicon-us-en.txt",
+     "sha256": "7daaab53a181be9885b853a8582bf1838186317e5dadacbcef9c426d6fa0da14",
+     "size": 5956885
+    }
+   ]
+  },
+  {
+   "id": "piper-lessac-high",
+   "role": "speak",
+   "files": [
+    {
+     "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-lessac-high.tar.bz2",
+     "sha256": "8619d204c7005866fe4f420181dfa79622af6a6222389f0b0818d2af31e0db0e",
+     "size": 115545841
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/kokoro-multi-lang-v1_1/resolve/423bfb9ccd6a66115a76602a9630ffea265ae176/lexicon-us-en.txt",
+     "sha256": "7daaab53a181be9885b853a8582bf1838186317e5dadacbcef9c426d6fa0da14",
+     "size": 5956885
+    }
+   ]
+  },
+  {
+   "id": "piper-lessac-medium",
+   "role": "speak",
+   "files": [
+    {
+     "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-lessac-medium.tar.bz2",
+     "sha256": "9e3febfacf0abf4270172d2958bcec246032b7e88efc2720840cc80c93de334e",
+     "size": 67230653
+    },
+    {
+     "url": "https://huggingface.co/csukuangfj/kokoro-multi-lang-v1_1/resolve/423bfb9ccd6a66115a76602a9630ffea265ae176/lexicon-us-en.txt",
+     "sha256": "7daaab53a181be9885b853a8582bf1838186317e5dadacbcef9c426d6fa0da14",
+     "size": 5956885
+    }
+   ]
+  },
+  {
+   "id": "qwen3.5-9b",
+   "role": "brain",
+   "files": [
+    {
+     "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf",
+     "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+     "size": 5680522464
+    },
+    {
+     "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/mmproj-F16.gguf",
+     "sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f",
+     "size": 918166080
+    }
+   ]
+  },
+  {
+   "id": "qwen3.5-4b",
+   "role": "brain",
+   "files": [
+    {
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf",
+     "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+     "size": 2740937888
+    },
+    {
+     "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/mmproj-F16.gguf",
+     "sha256": "cd88edcf8d031894960bb0c9c5b9b7e1fea6ebee02b9f7ce925a00d12891f864",
+     "size": 672423616
+    }
+   ]
+  },
+  {
+   "id": "qwen3.5-2b",
+   "role": "brain",
+   "files": [
+    {
+     "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/f6d5376be1edb4d416d56da11e5397a961aca8ae/Qwen3.5-2B-Q4_K_M.gguf",
+     "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+     "size": 1280835840
+    },
+    {
+     "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/f6d5376be1edb4d416d56da11e5397a961aca8ae/mmproj-F16.gguf",
+     "sha256": "7035e9cb8d7c6a9681d07eef9a364783e86ea4cd73faab2eabb4f43a101830c7",
+     "size": 668227264
+    }
+   ]
+  },
+  {
+   "id": "ollama-holo4-35b-a3b",
+   "role": "vision",
+   "files": [],
+   "ollama": "hf.co/Hcompany/Holo4-35B-A3B-GGUF:Q4_K_M"
+  },
+  {
+   "id": "ollama-qwen3.5-4b",
+   "role": "vision",
+   "files": [],
+   "ollama": "qwen3.5:4b"
+  },
+  {
+   "id": "ollama-qwen3.5-9b",
+   "role": "vision",
+   "files": [],
+   "ollama": "qwen3.5:9b"
+  },
+  {
+   "id": "ollama-gemma4-e4b",
+   "role": "vision",
+   "files": [],
+   "ollama": "gemma4:e4b"
+  },
+  {
+   "id": "ollama-ministral3-8b",
+   "role": "vision",
+   "files": [],
+   "ollama": "ministral-3:8b"
+  },
+  {
+   "id": "ollama-deepseek-r1-8b",
+   "role": "brain",
+   "files": [],
+   "ollama": "deepseek-r1:8b"
+  },
+  {
+   "id": "ollama-phi4-mini",
+   "role": "brain",
+   "files": [],
+   "ollama": "phi4-mini:latest"
+  },
+  {
+   "id": "ollama-qwen2.5-coder-7b",
+   "role": "brain",
+   "files": [],
+   "ollama": "qwen2.5-coder:7b"
+  },
+  {
+   "id": "ollama-lfm2.5-thinking",
+   "role": "brain",
+   "files": [],
+   "ollama": "lfm2.5-thinking:latest"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>Table</title>
+<style>body{font:14px system-ui;margin:20px}td,th{padding:2px 8px}</style>
+<!-- Variant of table.html: another heading, columns in another order, newest first. -->
+<h1>Sales</h1><table><thead><tr><th>Amount</th><th>Buyer</th><th>Order no.</th></tr></thead><tbody id="rows"></tbody></table>
+<script>
+const b = document.getElementById('rows');
+for (let i = 500; i >= 1; i--) b.insertAdjacentHTML('beforeend', `<tr><td>${(i * 3.25).toFixed(2)}</td><td>Buyer ${i}</td><td>${i}</td></tr>`);
+</script>

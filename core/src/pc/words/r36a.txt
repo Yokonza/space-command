@@ -1,0 +1,413 @@
+# r36a: 400 wordings in ten groups of 40, run before fixing. `quick X`: Hands' own quick order (Debug form), so the PC parser leaves it.
+# 1 talk that only sounds like an order
+i could close my eyes and sleep right here | AI
+my boss told me to close the deal today | AI
+the doctor said i should open up more | AI
+close call, that was almost a crash | AI
+open source is the future honestly | AI
+that movie killed it at the box office | AI
+spotify killed my battery again | AI
+discord is so laggy today | AI
+chrome eats all my ram | AI
+i hate when steam updates at night | AI
+youtube recommended me something weird | AI
+the window in my room is broken | AI
+my mom always says shut the door | AI
+shut up, that's hilarious | AI
+open your mind a little | AI
+kill the lights is what my dad says | AI
+we should close the shop early on friday | AI
+the store closes at nine | AI
+notepad is the only app i trust | AI
+paint dries faster than this computer | AI
+telegram has better stickers than whatsapp | AI
+i opened discord yesterday and it crashed | AI
+i closed chrome by mistake earlier | AI
+did i leave the oven open | AI
+let me think about whether to open a new account | AI
+restart my life lol | AI
+shut down the haters | AI
+i want to quit my job | AI
+quitting smoking is hard | AI
+the game ended in a draw | AI
+end of the day i just want rest | AI
+minimize your expectations | AI
+maximize profit, that's the goal | AI
+close enough | AI
+open season on bugs today | AI
+my friend keeps telling me to delete instagram | AI
+obs studio is how i stream | AI
+task manager says 90 percent cpu | AI
+settings in this game are confusing | AI
+the calculator on my phone is better | AI
+# 2 order words in names, songs, films and messages to type
+play close to me by ellie goulding | play close to me by ellie goulding
+play yesterday by the beatles | play yesterday by beatles
+play kill this love | play kill this love
+play shut up and dance on spotify | play Spotify shut up and dance
+search youtube how to close a shop | search YouTube how to close a shop
+search google why does chrome close itself | search Google why does chrome close itself
+type close the door when you leave | quick Type("close the door when you leave")
+type i will shut down the server at 5 | quick Type("i will shut down the server at 5")
+type delete everything at midnight | quick Type("delete everything at midnight")
+search netflix the end of the f world | search Netflix the end of the f world
+play end game by taylor swift | play end game by taylor swift
+play stop crying your heart out on spotify | play Spotify stop crying your heart out
+search youtube shut down tutorial windows 11 | search YouTube shut down tutorial windows 11
+play kill bill by sza | play kill bill by sza
+play never mind by nirvana | play never mind by nirvana
+# "now" is a word that adds nothing, even in a title: the search is "don't stop me" (r36a, kept as is).
+play don't stop me now | play don't stop me
+play wait for it from hamilton | play wait for it from hamilton
+search google close encounters of the third kind | search Google close encounters of the third kind
+search netflix shutter island | search Netflix shutter island
+type stop sending me memes | quick Type("stop sending me memes")
+type please close the gate | quick Type("please close the gate")
+search amazon door closer | search Amazon door closer
+search google how to delete a facebook account | search Google how to delete a facebook account
+search youtube how to kill a mockingbird summary | search YouTube how to kill a mockingbird summary
+play open arms by sza | play open arms by sza
+play restart by sam smith | play restart by sam smith
+play shutdown by blackpink | play shutdown by blackpink
+play closer by the chainsmokers | play closer by the chainsmokers
+play hello by adele | play hello by adele
+type see you, bye | quick Type("see you, bye")
+type shut down | quick Type("shut down")
+type lol kill me | quick Type("lol kill me")
+search spotify sleep sounds | search Spotify sleep sounds
+search google maps closest pharmacy | search Google Maps closest pharmacy
+search wikipedia the end of history | search Wikipedia the end of history
+play stop and stare by onerepublic | play stop and stare by onerepublic
+play no surprises by radiohead | play no surprises by radiohead
+search youtube discord tutorial for beginners | search YouTube discord tutorial for beginners
+search google is spotify down | search Google is spotify down
+play let it go | play let it go
+play exit music for a film | play exit music for a film
+# 3 reasons before and after
+open discord, i need to talk to my friend | open Discord
+close spotify because it's too loud | close Spotify
+i need to focus so close discord | close Discord
+since i'm done, close notepad | close Notepad
+open youtube i want to watch something | open YouTube
+close chrome it's using too much memory | close Google Chrome
+my eyes hurt, minimize everything | desktop
+open calculator i need to do my taxes | open Calculator
+it's late so shut down the pc | power shutdown
+close steam, i'm not playing today | close Steam
+open notepad to take some notes | open Notepad
+because the meeting starts, open discord | open Discord
+open spotify cause i'm bored | open Spotify
+close obs i'm done streaming | close OBS Studio
+close telegram my friends keep spamming | close Telegram Desktop
+i'm going to sleep, put the pc to sleep | power sleep
+restart discord, it's frozen | restart Discord
+open task manager something is slow | open Task Manager
+close paint i don't need it | close Paint
+open file explorer i need a file | open File Explorer
+close discord so i can sleep | close Discord
+open settings real quick | open Settings
+kill chrome it's not responding | kill Google Chrome
+close edge, i opened it by mistake | close Microsoft Edge
+open vs code i have work | open Visual Studio Code
+close firefox i'm using chrome now | close Firefox
+since spotify is frozen, kill it | kill Spotify
+open gmail i need to check my mail | open Gmail
+close youtube i've got to study | tab close YouTube
+open netflix because it's movie night | open Netflix
+log me out, my brother needs the pc | power logout
+close codex, it's done | close Codex
+open claude i have a question | open Claude
+restart the pc, updates are waiting | power restart
+close discord, too many pings | close Discord
+open steam my friend invited me | open Steam
+close after effects it's eating my ram | close Adobe After Effects 2026
+open obs i want to record | open OBS Studio
+close calculator thanks | close Calculator
+i'm done with notepad, close it | close Notepad
+# 4 no, don't, stop, wait, never mind
+don't close discord | AI
+no don't open spotify | AI
+open discord no wait open telegram | open Telegram Desktop
+close chrome, no, close edge | close Microsoft Edge
+never mind, don't close it | AI
+wait don't shut down | AI
+stop, don't delete anything | AI
+don't mute it | AI
+don't turn off the sound | AI
+please don't restart the pc | AI
+never mind | AI
+no not discord, open steam | open Steam
+close spotify. actually no, leave it | AI
+open youtube actually never mind | AI
+don't close discord, close spotify | close Spotify
+not chrome, close edge | close Microsoft Edge
+stop the music | quick Keys("playpause")
+stop closing my apps | AI
+why did you close spotify | AI
+you closed the wrong one | AI
+i didn't say close discord | AI
+i never said shut down | AI
+don't you dare close chrome | AI
+no no no stop | AI
+leave discord open | AI
+keep spotify running | AI
+don't kill steam it's updating | AI
+wait wait don't close that | AI
+cancel, don't open it | AI
+no i said open discord not close it | open Discord
+hold on, don't type anything | AI
+stop typing | AI
+don't send that message | AI
+undo, i didn't want that closed | AI
+never close discord | AI
+do not shut down the computer | AI
+please do not mute | AI
+not now, open it later | AI
+close everything except discord | close all but Discord
+close everything but chrome and spotify | close all but Google Chrome,Spotify
+# 5 if, when, after, unless, until
+if discord is open close it | AI
+close spotify if it's playing | AI
+when the download finishes shut down | AI
+after this video ends close youtube | AI
+unless i'm streaming, close obs | AI
+open discord when i say go | AI
+keep chrome open until i'm done | AI
+if chrome is frozen kill it | AI
+shut down the pc after an hour | AI
+in 10 minutes close discord | AI
+close telegram when my call ends | AI
+if spotify is not open, open it | open Spotify
+open youtube after you close discord | close Discord ; open YouTube
+close chrome after opening edge | open Microsoft Edge ; close Google Chrome
+before you close chrome, open edge | open Microsoft Edge ; close Google Chrome
+open notepad and then close it if it's empty | open Notepad + AI
+when i'm back open spotify | AI
+until i tell you, don't close anything | AI
+if it's past midnight shut down | AI
+close discord unless someone is calling | AI
+open spotify when discord opens | AI
+if there's an update restart the pc | AI
+shut down when steam finishes downloading | AI
+once the render is done close after effects | AI
+if youtube is playing pause it | AI
+mute the pc if a call comes | AI
+when you're done, close notepad | AI
+if you can, open discord | open Discord
+open discord if you don't mind | open Discord
+close chrome if that's ok | close Google Chrome
+if possible close spotify | close Spotify
+after that open steam | open Steam
+close discord after 5 minutes | AI
+sleep the pc in an hour | AI
+turn off the pc tonight | AI
+restart once it's done updating | AI
+close obs when the stream ends | AI
+if notepad has unsaved work don't close it | AI
+when spotify ads play mute it | AI
+unless it's important don't open telegram | AI
+# 6 questions about programs
+is discord open | ask open Discord
+is spotify running | ask open Spotify
+what's open right now | ask what
+which browsers are open | ask browsers
+how many tabs do i have | ask tabs
+how do i close discord | AI
+why won't chrome close | AI
+can you close discord | close Discord
+could you open spotify for me | open Spotify
+would you mind closing steam | close Steam
+can i close chrome without losing tabs | AI
+should i close discord | AI
+what is discord | AI
+is it safe to kill task manager | AI
+how do i open task manager | AI
+what does obs do | AI
+is steam still open | ask open Steam
+do i have notepad open | ask open Notepad
+did you close spotify | AI
+why did discord open | AI
+what happens if i shut down now | AI
+can you tell me how to restart chrome | AI
+where is paint | AI
+how do i delete telegram | AI
+who closed my chrome | AI
+can you shut down the pc | power shutdown
+can you please mute | quick Mute(true)
+what apps are running | ask what
+is youtube open | ask open YouTube
+why is spotify so loud | AI
+how much ram is chrome using | AI
+is chrome or edge better | AI
+can you open discord? | open Discord
+what's the shortcut to close a tab | AI
+how do you minimize a window | AI
+what windows are open | ask what
+do you know if steam is open | ask open Steam
+any browsers open | ask browsers
+how many tabs are open in chrome | ask tabs
+why is my pc so slow | AI
+# 7 two and three orders
+open discord and spotify | open Discord ; open Spotify
+close chrome and open edge | close Google Chrome ; open Microsoft Edge
+open notepad, paint and calculator | open Notepad ; open Paint ; open Calculator
+close discord then open steam | close Discord ; open Steam
+open youtube and search lofi | search YouTube lofi
+close spotify and discord and telegram | close Spotify ; close Discord ; close Telegram Desktop
+open chrome then open gmail | open Gmail @Chrome/
+minimize discord and maximize chrome | window Discord min ; window Google Chrome max
+close obs and shut down | close OBS Studio ; power shutdown
+open spotify and play lofi | open Spotify ; play Spotify lofi
+open discord and type hello | open Discord + AI
+open notepad and write my shopping list | open Notepad + AI
+close everything and open chrome | close all ; open Google Chrome
+open calculator and paint | open Calculator ; open Paint
+close the tab and open a new one | tab close ; tab new
+open steam and discord please | open Steam ; open Discord
+close discord, spotify | close Discord ; close Spotify
+open file explorer and task manager | open File Explorer ; open Task Manager
+kill steam and restart discord | kill Steam ; restart Discord
+open vs code and close notepad | open Visual Studio Code ; close Notepad
+open spotify then discord then steam | open Spotify ; open Discord ; open Steam
+close chrome and edge and firefox | close Google Chrome ; close Microsoft Edge ; close Firefox
+open gmail and youtube | open Gmail ; open YouTube
+search youtube cats and open discord | search YouTube cats ; open Discord
+open telegram and send hi to mom | open Telegram Desktop + AI
+close paint and calculator | close Paint ; close Calculator
+open reddit and netflix | open Reddit ; open Netflix
+open obs and start recording | open OBS Studio + AI
+close all tabs and open youtube | tab close-all ; open YouTube
+open discord, close spotify, open steam | open Discord ; close Spotify ; open Steam
+close discord and put the pc to sleep | close Discord ; power sleep
+open chatgpt and github | open ChatGPT ; open GitHub
+maximize spotify and close discord | window Spotify max ; close Discord
+open paint and draw a cat | open Paint + AI
+open notepad and paste | open Notepad + AI
+close discord also close steam | close Discord ; close Steam
+open discord plus spotify | open Discord ; open Spotify
+restart chrome and discord | restart Google Chrome ; restart Discord
+close telegram then open it again | restart Telegram Desktop
+open instagram and facebook | open Instagram ; open Facebook
+# 8 the person speaking of themselves
+im stuck | AI
+kill me now | AI
+im closing my shop | AI
+i'm shutting down for the night | AI
+i need to restart my life | AI
+i'm so done | AI
+i'm dead tired | AI
+i'm closing my eyes for a bit | AI
+i quit | AI
+i'm out | AI
+i'm logging off for today | AI
+i'm going offline | AI
+i'm muted on discord lol | AI
+am i on mute | AI
+i need to delete my feelings | AI
+i'm opening a cafe next month | AI
+i'm open to ideas | AI
+we're closed on sundays | AI
+i'm killing it today | AI
+kill me | AI
+i want to disappear | AI
+i'm frozen | AI
+my brain is not responding | AI
+i need a reboot | AI
+i'm going to sleep | AI
+i'm minimizing my screen time | AI
+i'm closing this chapter of my life | AI
+we're shutting down the company | AI
+i'm ending my relationship | AI
+i'm done with discord forever | AI
+i deleted my account yesterday | AI
+i'm stopping for lunch | AI
+i'm gonna close my laptop | AI
+i'm exiting the group chat | AI
+i'm turning off my phone | AI
+i'm restarting the project | AI
+i'm stuck on this level | AI
+i'm opening up to my therapist | AI
+i'm shutting up now | AI
+i'm closing my tabs mentally lol | AI
+# 9 words misheard by a speech model
+open disk cord | open Discord
+close spot if i | close Spotify
+open you to | open YouTube
+open crome | open Google Chrome
+close discor | close Discord
+open note pad | open Notepad
+open tell a gram | open Telegram Desktop
+open steem | open Steam
+close fire fox | close Firefox
+open calculate or | open Calculator
+open net flix | open Netflix
+open g mail | open Gmail
+open red it | open Reddit
+close spotty fy | close Spotify
+open obs studios | open OBS Studio
+open vs coat | open Visual Studio Code
+open chat gbt | open ChatGPT
+open get hub | open GitHub
+shut down the pc | power shutdown
+shot down the pc | power shutdown
+clothes discord | close Discord
+clothes chrome | close Google Chrome
+open this cord | open Discord
+open you tube | open YouTube
+open u tube | open YouTube
+close tic tok | tab close TikTok
+open whats up | open WhatsApp
+open insta gram | open Instagram
+open face book | open Facebook
+close after affects | close Adobe After Effects 2026
+open file explore | open File Explorer
+open task manger | open Task Manager
+open settings app | open Settings
+open the paint | open Paint
+clothes the tab | tab close
+close the tap | tab close
+new tap | tab new
+open a new tap | tab new
+open spotify pleas | open Spotify
+mute the sound pleas | quick Mute(true)
+# 10 Banglish
+discord open koro | open Discord
+spotify bondho koro | close Spotify
+chrome ta bondho koro | close Google Chrome
+youtube kholo | open YouTube
+notepad khulo | open Notepad
+pc bondho koro | power shutdown
+discord bondho koro na | AI
+spotify khulish na | AI
+ami discord bondho korte chai na | AI
+ami tired, discord bondho koro | close Discord
+gaan bajao | AI
+sound bondho koro | quick Mute(true)
+youtube e lofi search koro | search YouTube lofi
+chrome e youtube kholo | open YouTube @Chrome/
+tab ta bondho koro | tab close
+sob bondho koro | close all
+discord ar spotify kholo | open Discord ; open Spotify
+ami dokan bondho korbo | AI
+amar dokan bondho | AI
+ami ghumate jacchi | AI
+pc restart dao | power restart
+steam ta kholo to | open Steam
+calculator open koro please | open Calculator
+discord ki khola ache | ask open Discord
+ki ki khola ache | ask what
+telegram kholo, ammu ke message dibo | open Telegram Desktop
+spotify off koro | close Spotify
+chrome minimize koro | window Google Chrome min
+discord ta maximize koro | window Discord max
+bhai ami stuck | AI
+amake mere felo | AI
+obs bondho koro | close OBS Studio
+edge bondho koro ar chrome kholo | close Microsoft Edge ; open Google Chrome
+youtube bondho koro | tab close YouTube
+delete koro na | AI
+ekhon bondho koro na | AI
+paint kholo ar calculator o | open Paint ; open Calculator
+discord kholar dorkar nai | AI
+spotify ta restart koro | restart Spotify
+firefox kill koro | kill Firefox

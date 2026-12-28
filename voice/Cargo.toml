@@ -1,0 +1,26 @@
+[package]
+name = "sc-voice"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "sc-voice-cli"
+path = "src/bin/sc-voice-cli.rs"
+
+[dependencies]
+sc-core = { path = "../core" }
+cpal = "0.18"
+hound = "3.5"
+# Shared: the prebuilt sherpa-onnx DLLs (MSVC) link fine with the gnullvm toolchain; static C++ libs would not.
+sherpa-onnx = { version = "2.0.4", default-features = false, features = ["shared"] }
+reqwest = { version = "0.13", default-features = false, features = ["rustls-no-provider", "blocking", "json", "multipart", "system-proxy"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+serde_json = "1"
+
+[target.'cfg(windows)'.dependencies.windows]
+version = "0.101"
+features = ["Foundation", "Foundation_Collections", "Media_Core", "Media_SpeechSynthesis", "Storage_Streams", "Win32_Foundation", "Win32_System_Com", "Win32_System_Diagnostics_ToolHelp", "Win32_System_JobObjects", "Win32_System_Threading", "Win32_Security_Credentials"]
+
+[lints]
+workspace = true

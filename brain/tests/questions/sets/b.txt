@@ -1,0 +1,164 @@
+# 40 new questions over windows of other kinds, written after the repairs and before their first count (B6). Counted once.
+== Flights | Flights Dhaka to Istanbul - Skylark - Google Chrome | chrome.exe
+|>Flights Dhaka to Istanbul - Skylark
+Dhaka to Istanbul, Friday 5 March 2027, 1 adult
+{Sort by:=Recommended}
+[x] Direct flights only  [ ] Include nearby airports
+Airline  Departs  Arrives  Duration  Price
+Anatolia Air  06:35  13:10  8 h 35 min  $612
+Gulfstar  03:20  14:45  13 h 25 min  $498
+Bengal Wings  21:50  04:30  8 h 40 min  $655
+Orient Jet  10:15  16:55  8 h 40 min  $589
+Prices include taxes. Checked baggage is not included with Gulfstar.
+<Continue>-
+
+== Bank | Everyday account - Harrow Bank - Microsoft Edge | msedge.exe
+Everyday account
+Account holder: Nadia Rahman
+Available balance  £1,846.20
+Date  Description  Amount
+22/12/2026  Greenleaf Grocers  -£54.30
+21/12/2026  Salary Orbitex Ltd  £2,150.00
+19/12/2026  City Metro  -£18.40
+18/12/2026  Fern & Co Pharmacy  -£12.75
+17/12/2026  Greenleaf Grocers  -£31.10
+15/12/2026  Rent December  -£780.00
+<Download statement>  <Send money>
+
+== Tasks | My tasks - Listwell | listwell.exe
+My tasks
+[x] Book the van
+[ ] Call the plumber
+[x] Send the invoice to Mr. Oduro
+[ ] Water the plants
+[ ] Renew the passport
+{Add a task=}
+2 of 5 done
+
+== Procs | Task Manager | taskmgr.exe
+|>Processes  |Performance  |Startup apps
+Name  Status  CPU  Memory
+Photon Browser  Running  12.4 %  1,820 MB
+Melody Box  Running  1.1 %  240 MB
+Sketchpad Pro  Not responding  0.0 %  3,410 MB
+Antivirus Shield  Running  4.7 %  310 MB
+Notes  Suspended  0.0 %  12 MB
+<End task>-
+
+== Recipe | Red lentil soup - Spoonful - Mozilla Firefox | firefox.exe
+Red lentil soup
+By Hanna Virtanen
+Serves 4  Ready in 35 minutes
+Ingredients
+* 250 g red lentils
+* 1 onion
+* 2 carrots
+* 1 litre vegetable stock
+* 1 teaspoon cumin
+Method
+1. Fry the onion in oil for 5 minutes.
+2. Add the carrots, cumin and lentils and stir.
+3. Pour in the stock and simmer for 20 minutes.
+4. Blend until smooth and serve with lemon.
+Contains: celery
+@Print recipe  @Save
+
+== Print | Print - contract.pdf | acro.exe
+{Printer:=Brother HL-2350 (offline)}
+{Copies=2}
+(o) All pages
+( ) Current page
+( ) Pages from to
+[x] Print on both sides
+[ ] Black and white
+The printer is offline. Check that it is switched on and connected.
+Sheets of paper: 6
+<Print>-  <Cancel>
+
+== Contacts | Contacts - Rolodeck | rolodeck.exe
+{Search contacts=}
+Name  Company  City  Phone
+Amara Nwosu  Bluefin Media  Lagos  +234 1 555 0142
+Jonas Keller  Alpwerk GmbH  Basel  +41 61 555 0177
+Lucia Moreno  Alpwerk GmbH  Valencia  +34 96 555 0110
+Tariq Aziz  Self-employed  Doha  +974 5550 0133
+4 contacts
+
+== Weather | Weather - Cumulus | cumulus.exe
+Rotterdam
+Now 7 °C, light rain
+Feels like 3 °C
+Wind  28 km/h west
+Day  Weather  High  Low
+Saturday  Rain  8 °C  4 °C
+Sunday  Cloudy  6 °C  1 °C
+Monday  Sunny  3 °C  -4 °C
+Tuesday  Snow  0 °C  -6 °C
+Wednesday  Cloudy  5 °C  2 °C
+
+== Wifi | Network and internet | settings.exe
+[x] Wi-Fi
+Connected to Magpie_5G
+* Magpie_5G Connected, secured
+* Magpie_Guest Open
+* TP-Office-22 Secured
+[ ] Metered connection
+Data used in the last 30 days  84.6 GB
+<Disconnect>
+
+== Quiz | Results - Year 9 biology - Classdesk | classdesk.exe
+Year 9 biology, test 3
+Student  Score  Grade
+Aiko Mori  88  B
+Ben Carver  61  D
+Chidi Eze  95  A
+Dana Petrov  73  C
+Elif Kaya  95  A
+Finn Doyle  42  E
+Maximum score: 100
+Not handed in: Greta Holm
+
+== Memo | Memo - Jotter | jotter.exe
+{Body=}
+<Save>
+
+? Flights | which flight is the cheapest? | gulfstar
+? Flights | when does the Orient Jet flight land? | 16[:.]55|4[:.]55
+? Flights | সবচেয়ে কম সময় লাগে কোন ফ্লাইটে? | anatolia|আনাতোলিয়া|অ্যানাটোলিয়া
+? Flights | does Gulfstar include a checked bag? | \bno\b|not | \byes\b
+? Flights | which seat do i have? | absent
+? Bank | how much money do i have left? | 1[,.]?846
+? Bank | how much did i spend at Greenleaf Grocers altogether | 85[.,]40
+? Bank | cuánto pagué de alquiler? | 780
+? Bank | who pays my salary? | orbitex
+? Bank | what is my overdraft limit? | absent
+? Bank | what was the latest payment? | greenleaf|54[.,]30
+? Tasks | what do i still have to do? | plumber ; plants ; passport | van|invoice
+? Tasks | did i send the invoice? | \byes\b|sent|ticked|done | \bno\b|not
+? Tasks | koyta kaj baki ache? | \b(3|three|tin|teen|tinta)\b|তিন
+? Procs | which program hangs? | sketchpad
+? Procs | what uses the most memory | sketchpad
+? Procs | which one uses the most cpu? | photon
+? Procs | wie viel Speicher braucht Melody Box? | 240
+? Recipe | how long does it have to simmer? | 20
+? Recipe | is there anything in it i could be allergic to? | celery
+? Recipe | wie viele Karotten brauche ich? | \b(2|zwei)\b
+? Recipe | how many calories does it have? | absent
+? Recipe | इसे किसने लिखा है? | hanna|हन्ना|हाना
+? Print | why can't i print? | offline
+? Print | how many copies will come out? | \b(2|two)\b
+? Print | is it going to be in black and white? | \bno\b|not|\bcolou?r\b | \byes\b
+? Contacts | what is Lucia's number? | 96 ?555 ?0110
+? Contacts | who works at Alpwerk? | jonas ; lucia | amara|tariq
+? Contacts | what is Tariq's email address? | absent
+? Weather | which day will be the coldest? | tuesday | monday|sunday|saturday|wednesday
+? Weather | wann scheint die Sonne? | montag|monday
+? Weather | how strong is the wind | 28
+? Weather | will it be stormy on thursday? | absent
+? Wifi | ami kon wifi te connected? | magpie_5g|magpie 5g
+? Wifi | which network has no password? | guest
+? Wifi | what is the wifi password? | absent
+? Quiz | who got the best score? | chidi ; elif
+? Quiz | how many students scored above 70? | \b(4|four)\b
+? Quiz | who has not handed in the test? | greta
+? Quiz+Memo | what's the lowest score in the biology results, and put it in the body of Memo | =Memo.Body=42

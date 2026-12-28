@@ -1,0 +1,14 @@
+[workspace]
+resolver = "3"
+members = ["core", "hands", "brain", "voice", "app"]
+
+[workspace.package]
+version = "0.0.5"
+edition = "2024"
+license = "Apache-2.0"
+
+[workspace.lints.rust]
+unused_must_use = "deny"
+
+[profile.release]
+lto = "thin"

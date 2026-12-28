@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>Bill</title>
+<style>body{font:15px system-ui;margin:20px}td,th{padding:2px 10px;text-align:left}.err{color:#b00;border:1px solid #b00;padding:6px;margin:10px 0}</style>
+<h1>Bill from Green Grocer</h1>
+<p>Invoice number: <b>INV-2207</b></p><p>Customer: Nadia Islam</p><p>Due date: 3 January 2027</p>
+<table><caption>Items</caption><thead><tr><th>Item</th><th>Price</th></tr></thead><tbody>
+<tr><td>Apples</td><td>12.40</td></tr><tr><td>Rice</td><td>30.00</td></tr><tr><td>Milk</td><td>4.80</td></tr><tr><td>Eggs</td><td>6.30</td></tr><tr><td>Tea</td><td>9.50</td></tr>
+</tbody></table>
+<p>Subtotal: 63.00</p><p>Delivery: 7.50</p><p><b>Total: 70.50</b></p>
+<label><input id="paper" type="checkbox" checked> Paper copy</label>
+<label><input id="card" type="checkbox"> Pay by card</label>
+<div class="err" role="alert">Card declined: the expiry date 08/24 is in the past.</div>
+<label>Promo code <input id="promo"></label> <button id="apply">Apply</button> <span id="promo-out"></span><br><br>
+<label>Note to shop <textarea id="note" rows="2" cols="40"></textarea></label> <button id="save">Save note</button>
+<input id="kept" type="hidden" value="">
+<script>
+const $ = (id) => document.getElementById(id);
+for (const el of document.querySelectorAll('input,textarea')) el.addEventListener('input', () => document.title = 'Bill | edited');
+$('save').onclick = () => { $('kept').value = $('note').value; document.title = 'Bill | saved'; };
+$('apply').onclick = () => { $('promo-out').textContent = $('promo').value.trim().toUpperCase() === 'SAVE5' ? 'SAVE5 applied: 5.00 off' : 'Code not valid';
+  $('kept').value = 'promo:' + $('promo').value.trim(); document.title = 'Bill | applied'; };
+</script>

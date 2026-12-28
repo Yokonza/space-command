@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Space Command · Character lab</title>
+    <style>
+      body{margin:0;padding:24px 28px 40px;font:14px/1.45 "Geist","Segoe UI Variable Text",system-ui,sans-serif;background:#f3f4f8;color:#171923}
+      body.icon{padding:0;background:transparent}
+      h1{font-size:22px;margin:0 0 4px;font-weight:600}
+      p.sub{margin:0 0 18px;color:#565e70}
+      .wrap{display:grid;grid-template-columns:minmax(0,900px) 300px;gap:24px;align-items:start}
+      #stage{height:560px;border-radius:24px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 30px rgba(20,22,40,.1);background:#eef0f6}
+      #stage[data-bg="dark"]{background:#111318}
+      #stage[data-bg="photo"]{background:var(--photo) center/cover}
+      #stage[data-bg="purple"]{background:linear-gradient(135deg,#2a0f8f,#4b1fd6)}
+      .panel{display:flex;flex-direction:column;gap:14px}
+      .h{font-size:12px;color:#565e70;margin-bottom:6px}
+      .row{display:flex;flex-wrap:wrap;gap:6px}
+      button{font:inherit;font-size:13px;padding:6px 11px;border-radius:10px;border:0;background:#fff;color:#171923;box-shadow:0 0 0 .5px rgba(23,25,35,.14);cursor:pointer}
+      button:hover{background:#f6f6fb}
+      button[aria-pressed="true"]{background:#171923;color:#fff}
+      input[type=range]{width:100%}
+      #compare{display:flex;flex-wrap:wrap;gap:16px;margin-top:28px}
+      figure{margin:0;display:grid;grid-template-columns:repeat(3,190px);gap:6px;background:#fff;padding:10px;border-radius:18px;box-shadow:0 0 0 .5px rgba(23,25,35,.1)}
+      figure img{width:190px;height:190px}
+      figcaption{grid-column:1/-1;font-size:12px;color:#565e70;text-align:center}
+    </style>
+  </head>
+  <body>
+    <h1>Character lab</h1>
+    <p class="sub">Press a mood. Drag the character, right-click it for the menu. Everything here runs on the same code as the desktop overlay.</p>
+    <div class="wrap">
+      <div id="stage" data-bg="light"></div>
+      <div class="panel">
+        <div><div class="h">Mood</div><div class="row" id="moods"></div></div>
+        <div><div class="h">Loudness (shows the voice lines while listening)</div><input id="loud" type="range" min="0" max="1" step="0.01" value="0" aria-label="Loudness" /></div>
+        <div><div class="h">Size</div><input id="size" type="range" min="44" max="160" step="4" value="64" aria-label="Size" /></div>
+        <div><div class="h">Background</div><div class="row" id="bgs"><button data-v="light" aria-pressed="true">Light</button><button data-v="dark">Dark</button><button data-v="photo">Photo</button><button data-v="purple">Purple</button></div></div>
+        <div><div class="h">Expressive</div><div class="row" id="expr"><button data-v="full" aria-pressed="true">Full</button><button data-v="gentle">Gentle</button><button data-v="still">Still</button></div></div>
+        <div><div class="h">Motion</div><div class="row" id="motion"><button data-v="full" aria-pressed="true">Full</button><button data-v="off">Reduced</button></div></div>
+        <div><div class="h">Text background</div><div class="row" id="capbg"><button data-v="none" aria-pressed="true">None</button><button data-v="glass">Glass</button><button data-v="dark">Dark</button></div></div>
+        <div><div class="h">Words arrive</div><div class="row" id="anim"><button data-v="blur" aria-pressed="true">Fade and unblur</button><button data-v="type">Typing</button><button data-v="fade">Fade</button><button data-v="none">At once</button></div></div>
+        <div><div class="h">Try</div><div class="row"><button id="say">Say a reply</button><button id="ctl">Control on or off</button><button id="nums">Number marks</button></div></div>
+      </div>
+    </div>
+    <div id="compare"></div>
+    <script type="module" src="/src/overlay/lab.ts"></script>
+  </body>
+</html>

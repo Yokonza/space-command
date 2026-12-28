@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><title>Editor</title>
+<style>body{font:15px system-ui;margin:20px}#ed{border:1px solid #888;min-height:120px;padding:8px}</style>
+<h1>Notes</h1><div id="ed" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Note text"><p>Old <b>bold</b> line</p></div>
+<script>const e = document.getElementById('ed'); e.addEventListener('input', () => document.title = 'Editor | ' + e.innerText.split('\n').map(s => s.trim()).filter(Boolean).join(' / '));</script>

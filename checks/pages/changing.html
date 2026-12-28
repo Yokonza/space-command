@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>Changing</title>
+<style>body{font:15px system-ui;margin:20px}</style>
+<h1>Live prices</h1><ul id="list"></ul><button id="stay">Stays put</button>
+<script>
+let n = 0; const l = document.getElementById('list');
+setInterval(() => { n++; l.innerHTML = ''; for (let i = 0; i < 20; i++) l.insertAdjacentHTML('beforeend', `<li><button>Item ${(n + i) % 40}</button></li>`); }, 50);
+</script>

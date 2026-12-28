@@ -1,0 +1,147 @@
+{
+  "found": [
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "kind": "account",
+      "installed": true,
+      "state": "sign_in",
+      "models": [
+        {
+          "id": "claude-code",
+          "name": "Its own default"
+        },
+        {
+          "id": "claude-code:haiku",
+          "name": "haiku"
+        },
+        {
+          "id": "claude-code:sonnet",
+          "name": "sonnet"
+        },
+        {
+          "id": "claude-code:opus",
+          "name": "opus"
+        }
+      ],
+      "model": "claude-code:haiku",
+      "quick": "claude-code:haiku"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "kimi-code",
+      "name": "Kimi Code",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "kind": "local",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "llama-cpp",
+      "name": "llama.cpp",
+      "kind": "local",
+      "installed": true,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "kind": "local",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    }
+  ],
+  "setup": {
+    "id": "claude-code",
+    "model": null,
+    "role": "brain"
+  },
+  "events": [
+    {
+      "ms": 0,
+      "event": {
+        "id": "claude-code",
+        "step": "find",
+        "say": "Looking for Claude Code on this PC."
+      }
+    },
+    {
+      "ms": 89,
+      "event": {
+        "id": "claude-code",
+        "step": "sign_in",
+        "say": "Sign in to Claude Code in the window that opened. The rest goes by itself."
+      }
+    },
+    {
+      "ms": 154,
+      "event": {
+        "id": "claude-code",
+        "step": "test",
+        "say": "Asking Claude Code one short question."
+      }
+    },
+    {
+      "ms": 309,
+      "event": {
+        "id": "claude-code",
+        "step": "done",
+        "say": "Claude Code thinks for you now, with haiku."
+      }
+    }
+  ],
+  "ms": 309,
+  "answer": {
+    "ok": true,
+    "state": "running",
+    "say": "Claude Code thinks for you now, with haiku.",
+    "can": ""
+  }
+}

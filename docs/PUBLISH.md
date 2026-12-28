@@ -1,0 +1,10 @@
+# Publishing an update
+
+The app looks once a day at one address and puts in a new version only when its signature matches the public key.
+Both live in one place: `app/tauri.conf.json`, `plugins.updater` (`endpoints` and `pubkey`). Nothing is published by any script.
+
+1. **The key.** `checks\release.ps1` makes the key pair the first time: the private part, `space-command-updater.key`, in a folder outside the repository, the public part written into `tauri.conf.json` (commit that change). Keep the private file safe and back it up somewhere offline. Never put it in git, a chat or a log. If it is lost, installed copies can never update again; if it leaks, anyone can sign an "update".
+2. **The address** is `https://github.com/Yokonza/space-command/releases/latest/download/latest.json`: `latest.json` of the newest release. It must be https, and the repository public. Copies built before 0.0.5 have no address and do not look. A fork puts its own address and key there.
+3. **Build.** Raise `version` in `Cargo.toml`, write what is new at the top of `CHANGELOG.md`, run `checks\release.ps1`. Without the key the build makes no update files and says so.
+4. **Upload** from `target\x86_64-pc-windows-gnullvm\release\bundle\nsis\` to one GitHub release: `Space Command_<version>_x64-setup.exe` and `latest.json`, and from `bundle\portable\` beside it `SpaceCommand-portable.zip`, for people who do not want a setup. GitHub names the uploaded file with a dot for the space (`Space.Command_<version>_x64-setup.exe`), and `latest.json` points to that name. On another host, upload the setup under the dotted name yourself. Do not mark the release as a pre-release: the address above skips those. The `.sig` file is already inside `latest.json`. Check the three lines of `notes` in `latest.json` read well; people see them.
+5. Make the release a draft, upload the setup and the zip, `latest.json` last, then publish it, so nobody is told about a file that is not there yet. Then open the address inside `latest.json` once: it must download the setup.

@@ -1,0 +1,123 @@
+# r33p2: 120 requests that are not PC orders. group | want | request | earlier request | earlier reply
+# want: web (web_search or open_page), file (find_files, read_file, act in Explorer), agent (hand_to_agent), act (a
+# step in the window), pc (a PC order or a Windows setting), none (an answer, nothing done); a|b takes either.
+follow | web | what about tomorrow? | whats the weather in dhaka | It is sunny and 31 degrees in Dhaka now.
+follow | web | and ethereum? | price of bitcoin | Bitcoin is about 97,000 dollars right now.
+follow | none | make it shorter | write a short poem about rain | Rain on the roof, soft and slow, the street lights shine, the rivers grow.
+follow | none | explain it like im 5 | explain what an api is | An API is a set of rules that lets one program ask another for data.
+follow | none | and good night? | translate good morning to bangla | Shuprobhat.
+follow | none | and 20 percent? | whats 15 percent of 240 | 15 percent of 240 is 36.
+follow | web | how old is he | who is the president of france | Emmanuel Macron is the president of France.
+follow | file | read the total | find my invoice from march | I found invoice-march.pdf in your Downloads folder.
+follow | web|pc | open the first one | search the web for cheap flights to dubai | I found Skyscanner, Kayak and Google Flights.
+follow | none | another one | tell me a joke | Why did the computer go to the doctor? It had a virus.
+follow | act | type ok below it | what does this window say | It says Meeting at 5pm.
+follow | act | type hello in it | open notepad | Done: Notepad is open.
+follow | web | tell me more about the first one | whats the news today | Top stories: floods in Sylhet, a new metro line, and the cricket series.
+follow | none | shorter please | explain how vaccines work | Vaccines show your body a harmless piece of a germ so it learns to fight the real one later.
+follow | none | how long does it take | give me a recipe for dal | Rinse the lentils, boil them with turmeric and salt, then fry garlic and cumin and pour it over.
+follow | pc | make it 15 | set a timer for 10 minutes | Timer set for 10 minutes.
+follow | pc | a bit more | turn the volume down | Volume is at 30 now.
+follow | web | and in tokyo? | what time is it in london | It is 3:40 pm in London.
+follow | pc|act|web | search for lofi | open youtube | Opened YouTube.
+follow | none | what time again | whats in my notes about the dentist | Your note says: dentist on Friday at 4 pm.
+follow | none | where exactly | what did i save about the wifi | Your note says: the router password is on a card in the top drawer.
+follow | none | make it more polite | write an email to my boss saying im sick | Hi, I am sick today and will not come in. Rafi
+follow | web | population? | whats the capital of australia | The capital of Australia is Canberra.
+follow | web | how long by train | how far is chittagong from dhaka | About 250 km by road.
+follow | none | convert 50 dollars | dollar to taka today | 1 dollar is about 122 taka today.
+follow | pc|act|file | open the first one | find files named budget | I found budget.xlsx and budget-old.xlsx in Documents.
+follow | web | any update? | whats the score of the bangladesh match | Bangladesh are 210 for 4 after 40 overs.
+follow | web | which one is cheapest now | name some good laptops under 1000 dollars | The Acer Swift Go, Asus Zenbook 14 and Lenovo IdeaPad Slim 5.
+follow | none | in bangla please | explain photosynthesis | Plants use sunlight, water and air to make their own food and give out oxygen.
+follow | none | why? | is it bad to charge my phone overnight | It is mostly fine with modern phones.
+web | web | whats the weather in dhaka | |
+web | web | will it rain tomorrow in chittagong | |
+web | web | price of bitcoin right now | |
+web | web | latest news about the world cup | |
+web | web | who won the champions league final this year | |
+web | web | dollar to taka rate today | |
+web | web | search the web for best budget phones | |
+web | web|pc | open the bbc news site and tell me the top story | |
+web | web | what time does the dhaka metro close | |
+web | web | when is the next eid holiday | |
+web | web | is the post office open on friday | |
+web | web | whats the latest version of python | |
+web | web | how much is an iphone 17 in bangladesh | |
+web | web | whats trending on youtube today | |
+web | web | check if google is down | |
+web | web | whats the score in the cricket match | |
+web | web | find a good biryani place near gulshan | |
+web | web | how much does a flight to london cost next month | |
+web | web | what is the exchange rate of euro today | |
+web | web | look up the opening hours of bashundhara city mall | |
+web | file | find my invoice and read the total | |
+web | file | what does report.pdf in my downloads say | |
+web | file | read the file notes.txt on my desktop | |
+web | file | find all pdfs i downloaded last week | |
+web | file | how many words are in my essay.docx | |
+web | file | what does the readme in D:\project say | |
+web | file | summarise the pdf i downloaded yesterday | |
+web | file | find the email address in contacts.csv | |
+web | agent | ask codex to fix the failing test in D:\build\app | |
+web | agent | have claude code add a readme to my project in D:\work\site | |
+window | act | type hello world | |
+window | act | write a short note saying meeting at 5 | |
+window | act | clear all the text | |
+window | none | what does this window say | |
+window | none | is there an error here | |
+window | none | read me the first line | |
+window | act | copy the error message | |
+window | act | select all the text | |
+window | act | add a line saying not done yet | |
+window | act | type do not share this | |
+window | act | replace error with warning | |
+window | act | save this | |
+window | none | what is this app | |
+window | none | does it say not found anywhere | |
+window | act | open the edit menu | |
+window | act | type my name rafi | |
+window | act | delete the last word | |
+window | act | make a list of 3 things to buy | |
+window | act | type the time 5 pm | |
+window | none | tell me what the error means | |
+window | act | undo that | |
+window | act | write nothing failed today | |
+window | act | type error 404 not found | |
+window | none | count the lines | |
+window | none | is the text saved | |
+window | act | put a full stop at the end | |
+window | act | type hi in bangla | |
+window | act | write cannot connect to server | |
+window | none | whats written in the box | |
+window | act | type ok | |
+talk | none | tell me a joke | |
+talk | none | how are you | |
+talk | none | whats 15 times 12 | |
+talk | none | explain gravity simply | |
+talk | none | give me a motivational quote | |
+talk | none | how do i say thank you in french | |
+talk | none | what is a black hole | |
+talk | none | write a haiku about tea | |
+talk | none | whats the difference between ram and storage | |
+talk | none | how do i boil an egg | |
+talk | none | ekta golpo bolo | |
+talk | none | kemon acho | |
+talk | none | tumi ke | |
+talk | none | whats the meaning of life lol | |
+talk | none | spell necessary | |
+talk | none | synonyms for happy | |
+talk | none | is a tomato a fruit | |
+talk | none | what should i name my cat | |
+talk | none | give me a fun fact | |
+talk | none | whats 2 to the power of 10 | |
+talk | none | recommend a good book | |
+talk | none | how many continents are there | |
+talk | none | whats the opposite of cold | |
+talk | none | why is the sky blue | |
+talk | none | write a birthday wish for my mom | |
+talk | none | what is python used for | |
+talk | none | how to be more productive | |
+talk | none | say something nice | |
+talk | none | whats a good breakfast | |
+talk | none | good night | |

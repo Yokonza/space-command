@@ -1,0 +1,8 @@
+# Needs LLVM-MinGW on PATH (winget install MartinStorsjo.LLVM-MinGW.UCRT).
+# dev.ps1 also points Rust's own build helpers at Rust's bundled linker.
+[build]
+target = "x86_64-pc-windows-gnullvm"
+
+[target.x86_64-pc-windows-gnullvm]
+linker = "x86_64-w64-mingw32-clang"
+rustflags = ["-C", "target-feature=+crt-static"]

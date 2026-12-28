@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>Shop</title>
+<style>body{font:15px system-ui;margin:20px 20px 20px 300px}</style>
+<!-- Variant of shop.html: other labels, buttons in the other order. Same title logic. -->
+<h1>Kettle (blue)</h1><p>Cost: 49.00</p>
+<button id="buy">Purchase now</button> <button id="cart">Put in basket</button>
+<label>How many <input id="qty" type="number" value="1"></label>
+<p id="status" role="status"></p>
+<script>
+document.getElementById('cart').onclick = () => { document.title = 'Shop | in cart ' + document.getElementById('qty').value; };
+document.getElementById('buy').onclick = () => { document.title = 'Shop | BOUGHT'; };
+</script>

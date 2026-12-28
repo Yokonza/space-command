@@ -1,0 +1,501 @@
+# Exam 4 (r33g): new writers who never saw the parser or earlier wordings. wording | expected, as in SPEC.md.
+yo open disk cord for me | open Discord
+um can you pull up chrome | open Google Chrome
+open you to | open YouTube
+pls open spotify bro | open Spotify
+close spotify | close Spotify
+kill steam its frozen | kill Steam
+restart discord | restart Discord
+open youtube in my work chrome | open YouTube @Chrome/Work
+open gmail on light8bb | open Gmail @Chrome/Light8BB
+open reddit in edge | open Reddit @Edge/
+open edge personal | open Microsoft Edge @Edge/Personal
+minimise this | window this min
+maximize chrome | window Google Chrome max
+put discord on the left | window Discord left
+snap notepad to the right | window Notepad right
+bring steam to the front | window Steam front
+show desktop | desktop
+close all tabs | tab close-all
+close other tabs | tab close-others
+new tab | tab new
+go to the next tab | tab next
+previous tab please | tab previous
+go to tab 3 | tab 3
+i closed a tab by mistake bring it back | tab reopen
+close the youtube tab | tab close YouTube
+close this tab | tab close
+how many tabs do i have open | ask tabs
+is discord open | ask open Discord
+what is open right now | ask what
+which browsers are running | ask browsers
+hello dear can you please open the google for me | open Google
+oh and then close the calculator | close Calculator
+open obs | open OBS Studio
+launch task manager quick | open Task Manager
+open file explorer | open File Explorer
+open vs code | open Visual Studio Code
+open after effects | open Adobe After Effects 2026
+open telegram | open Telegram Desktop
+open the settings app | open Settings
+open claude | open Claude
+open codex | open Codex
+open paint | open Paint
+open github.com | open github.com
+open netflix | open Netflix
+search youtube for minecraft speedrun | search YouTube minecraft speedrun
+google weather in lagos | search Google weather in lagos
+search amazon for phone case | search Amazon phone case
+look up dhanmondi on google maps | search Google Maps dhanmondi
+play lofi beats | play lofi beats
+play despacito | play despacito
+search wikipedia for roman empire | search Wikipedia roman empire
+search reddit for best budget gpu | search Reddit best budget gpu
+search twitch for valorant | search Twitch valorant
+search tiktok for cooking hacks | search TikTok cooking hacks
+close all | close all
+close everything except chrome and spotify | close all but Google Chrome,Spotify
+close all browsers | close browsers
+kill this | kill this
+close this window | close this
+close this program | close this
+open discord and close spotify | open Discord ; close Spotify
+open chrome and open steam and open obs | open Google Chrome ; open Steam ; open OBS Studio
+close discord, close steam and kill obs | close Discord ; close Steam ; kill OBS Studio
+open notepad and write a poem about my cat | open Notepad + AI
+open chrome and tell me the latest news | open Google Chrome + AI
+open spotify and play something relaxing | open Spotify + AI
+close discord because its eating my ram | close Discord
+kill chrome its lagging so bad | kill Google Chrome
+restart steam because it wont update | restart Steam
+i need to focus so close discord and telegram | close Discord ; close Telegram Desktop
+its too loud in here close spotify | close Spotify
+hey so i was thinking about my day and honestly everything is a mess but anyway please open calculator | open Calculator
+so my brother called and we talked for an hour and now i need the file explorer open | open File Explorer
+discord ta khule dao | open Discord
+spotify bondho koro | close Spotify
+chrome ta bondho kore dao | close Google Chrome
+amake youtube e lofi search kore dao | search YouTube lofi
+ডিসকর্ড খোল | open Discord
+ক্রোম বন্ধ করো | close Google Chrome
+নোটপ্যাড ওপেন করো | open Notepad
+steam ta restart dao | restart Steam
+ei window ta minimize koro | window this min
+desktop dekhao | desktop
+new tab khulo | tab new
+ei tab ta bondho koro | tab close
+telegram ta kill koro | kill Telegram Desktop
+abeg open whatsapp for me | open WhatsApp
+please do open the facebook sir | open Facebook
+kindly close the discord | close Discord
+pls kill the spotify na its hanging | kill Spotify
+can u open insta | open Instagram
+open lnkedin | open LinkedIn
+open chatgpt | open ChatGPT
+open the tik tok | open TikTok
+open pinterest in chrome work | open Pinterest @Chrome/Work
+open firefox | open Firefox
+close firefox | close Firefox
+open edge | open Microsoft Edge
+open github in light8bb chrome | open GitHub @Chrome/Light8BB
+stream starting open obs and discord | open OBS Studio ; open Discord
+ok chat closing steam now | close Steam
+ok going live open obs then minimize it | open OBS Studio ; window OBS Studio min
+snap discord left and chrome right | window Discord left ; window Google Chrome right
+maximise the window | window this max
+restore this window | window this restore
+maximize firefox | window Firefox max
+show me the desktop | desktop
+uh um open the uh spotify | open Spotify
+open spotfy | open Spotify
+close disk cord | close Discord
+open note pad | open Notepad
+open the calc | open Calculator
+open chrom | open Google Chrome
+kill task manager | kill Task Manager
+open youtube dot com | open YouTube
+open the gmail in work chrome and close discord | open Gmail @Chrome/Work ; close Discord
+close reddit tab | tab close Reddit
+close the netflix tab | tab close Netflix
+go to tab 5 | tab 5
+switch to the second tab | tab 2
+reopen the last tab | tab reopen
+open a new tab please | tab new
+how many browsers are open | ask browsers
+is steam running | ask open Steam
+is chrome open right now | ask open Google Chrome
+tell me what programs are open | ask what
+what apps are running | ask what
+open vscode and write a python script for sorting | open Visual Studio Code + AI
+open paint and draw a house | open Paint + AI
+close discord and then tell me how much ram is free | close Discord + AI
+search youtube for guitar lessons and then summarise the first video | search YouTube guitar lessons + AI
+open amazon and find the cheapest usb cable | open Amazon + AI
+play some jazz and then explain who the artists are | play jazz + AI
+lol close chrome shit its so slow | close Google Chrome
+fuck this kill discord | kill Discord
+damn it close this goddamn window | close this
+what the hell open task manager | open Task Manager
+restart steam goddamn it | restart Steam
+sir please open youtube | open YouTube
+play arijit singh songs | play arijit singh songs
+search google for jollof rice recipe | search Google jollof rice recipe
+search google maps for jollibee quezon city | search Google Maps jollibee quezon city
+ইউটিউবে dhaka vlog সার্চ করো | search YouTube dhaka vlog
+minimise discord and maximise chrome | window Discord min ; window Google Chrome max
+close edge | close Microsoft Edge
+close every browser | close browsers
+close all programs | close all
+close that thing | AI
+open the one from yesterday | AI
+chrome or edge | AI
+open chrome or edge whichever is faster | AI
+dont open discord | AI
+do not close spotify | AI
+never kill steam | AI
+if discord is open close it | AI
+open discord if its closed | AI
+when i say go close chrome | AI
+i wish i had not closed that tab yesterday | AI
+i should have opened steam earlier | AI
+how do i close a program that is not responding | AI
+how to open task manager with keyboard | AI
+what does kill process mean | AI
+type hello how are you | AI
+send a message to john saying i am late | AI
+reply to the last email | AI
+write an email to my boss about monday | AI
+open my resume file | AI
+delete the downloads folder | AI
+rename this file to final | AI
+turn off wifi | AI
+mute the sound | AI
+turn the volume up | AI
+make the screen brighter | AI
+turn on bluetooth | AI
+change my wallpaper | AI
+enable dark mode | AI
+close the door | AI
+kill the bug in my code | AI
+open a bank account | AI
+open the window its hot | AI
+kill the lights | AI
+close the deal with the client | AI
+restart my life | AI
+play football with me | AI
+open up to me | AI
+open my heart | AI
+search my files for taxes | AI
+search for the file i downloaded yesterday | AI
+find my photos from last year | AI
+shut down the pc | AI
+restart the computer | AI
+lock the screen | AI
+sleep mode | AI
+log me out | AI
+install ublock origin | AI
+update windows | AI
+close the other one | AI
+open it | AI
+close it again | AI
+kill them all | AI
+open the game | AI
+open that site i used yesterday | AI
+open my bank website | AI
+open youtube or netflix | AI
+open discord and also maybe steam not sure | AI
+should i close discord | AI
+why is chrome using so much ram | AI
+is my pc slow because of discord | AI
+which program is using the most cpu | AI
+what is on my screen | AI
+read this page to me | AI
+summarize this video | AI
+click the blue button | AI
+scroll down | AI
+copy this text | AI
+paste it in notepad | AI
+take a screenshot | AI
+save this file | AI
+undo that | AI
+go back | AI
+open the second link | AI
+play the next song | AI
+pause the music | AI
+skip this ad | AI
+close the popup | AI
+close the ad | AI
+open settings and turn on night light | open Settings + AI || AI
+open settings and change the resolution | open Settings + AI || AI
+connect to the wifi named home | AI
+check my email for new mail | AI
+buy me a pair of shoes on amazon | AI
+order pizza | AI
+book a flight to dhaka | AI
+post this on instagram | AI
+tweet that i am live | AI
+like this video | AI
+subscribe to that channel | AI
+log into my steam account | AI
+delete my facebook account | AI
+what time is it | AI
+translate this to bangla | AI
+kholo | AI
+bondho koro | AI
+oi ta khule dao | AI
+ডিসকর্ড বা ক্রোম খোল | AI
+amar pc slow keno | AI
+close discrod and chrome or steam i dont know | AI
+no dont close it i changed my mind | AI
+open notepad no wait open paint | AI
+close everything but dont touch discord | AI
+open disk cord | open Discord
+bhai chrome ta khulo | open Google Chrome
+youtube e search koro arijit singh songs | search YouTube arijit singh songs
+spotify bondho koro | close Spotify
+amar wifi ta slow keno | AI
+notepad e likho amar nam rafi | open Notepad + AI
+ekta joke bolo | AI
+task manager open koro | open Task Manager
+volume komao | AI
+amar file gula kothay | AI
+could you please open Gmail for me | open Gmail
+um please close the calculator thank you | close Calculator
+what programs are running right now dear | ask what
+could you pull up Netflix | open Netflix
+how do I print a photo | AI
+is Spotify open | ask open Spotify
+my grandson says there is a virus should I be worried | AI
+please close everything | close all
+can you read me the last email | AI
+write a thank you note to my neighbor | AI
+open steam | open Steam
+fuck this discord is frozen kill it | kill Discord
+restart steam its being a bitch | restart Steam
+play nightcore mix | play nightcore mix
+close all but obs and discord | close all but OBS Studio,Discord
+dude whats the best gpu for 1440p | AI
+stop the music | AI
+open twitch and search twitch valorant | open Twitch ; search Twitch valorant
+kill all my games | AI
+dont close steam | AI
+open chrome work profile | open Google Chrome @Chrome/Work
+open linkedin in chrome work | open LinkedIn @Chrome/Work
+new tab | tab new
+close the tab | tab close
+pls open vs code and fix the bug in main.py | open Visual Studio Code + AI
+what is the difference between git merge and rebase | AI
+if chrome is open close it | AI
+switch to tab 3 | tab 3
+reopen the tab i just closed | tab reopen
+set a reminder for 5pm | AI
+open the google crome | open Google Chrome
+search in google the weather in monterrey | search Google weather in monterrey
+close the notepad please | close Notepad
+how I can make a screenshot | AI
+put the telegram in the right | window Telegram Desktop right
+open youtube and play salsa music | play salsa music
+I want to open the file of my invoices | AI
+what is open now | ask what
+close the tab of facebook | tab close Facebook
+you can turn off the computer | AI
+yo open tiktok | open TikTok
+open insta on edge personal | open Instagram @Edge/Personal
+play sped up taylor swift | play sped up taylor swift
+can u close tiktok its so cringe | close TikTok
+omg help me with my essay on macbeth | AI
+lol kill me | AI
+open spotify and discord | open Spotify ; open Discord
+search youtube for grwm videos | search YouTube grwm videos
+whats the wifi password lol | AI
+stop playing | AI
+open firefox | open Firefox
+close firefox | close Firefox
+browsers open? | ask browsers
+search github rust tokio examples | search GitHub rust tokio examples
+restart explorer | restart File Explorer
+convert this pdf to word | AI
+open file explorer | open File Explorer
+minimize chrome | window Google Chrome min
+kill task manager and open it again | kill Task Manager ; open Task Manager
+delete all temp files | AI
+chrome open koro | open Google Chrome
+facebook e jao | open Facebook
+messenger ta bondho koro | AI
+youtube e bangla gaan search koro | search YouTube bangla gaan
+ami ki kora lagbe email likhte | AI
+ki ki open ache | ask what
+telegram close kore dao | close Telegram Desktop
+amar laptop er battery koto | AI
+google maps e dhanmondi 27 dekhao | search Google Maps dhanmondi 27
+oi tab ta bondho kor | tab close
+open the bloody calculator | open Calculator
+close this | close this
+kill this thing its not responding | kill this
+how many tabs have i got open | ask tabs
+why is my computer so slow | AI
+open paint and draw a circle | open Paint + AI
+close chrome and edge | close Google Chrome ; close Microsoft Edge
+desktop | desktop
+how do you spell necessary | AI
+search amazon for cordless drill | search Amazon cordless drill
+hey open disc cord | open Discord
+um open the vs code | open Visual Studio Code
+search wikipedia french revolution | search Wikipedia french revolution
+close all browsers | close browsers
+can you summarize this page | AI
+open chat gpt | open ChatGPT
+whats the shortcut for copy | AI
+maximize the code window | window Visual Studio Code max
+open spotify then close discord | open Spotify ; close Discord
+please dont kill my browser | AI
+Please open Microsoft Edge. | open Microsoft Edge
+Could you launch OBS Studio? | open OBS Studio
+Kindly close After Effects. | close Adobe After Effects 2026
+Is OBS Studio running? | ask open OBS Studio
+Please translate this sentence into Japanese. | AI
+Open Gmail in Edge Personal. | open Gmail @Edge/Personal
+Please restart Codex. | restart Codex
+Put Chrome on the left side. | window Google Chrome left
+Please make the text on screen larger. | AI
+Please open Notepad and type the meeting minutes. | open Notepad + AI
+um abre the... open the reddit | open Reddit
+uh search reddit for best budget laptop | search Reddit best budget laptop
+close the reddit tab | tab close Reddit
+what time is it in tokyo | AI
+open claude | open Claude
+and also open codex | open Codex
+bring back the last tab | tab reopen
+I need to rename like fifty files | AI
+open twitch in chrome light eight bb | open Twitch @Chrome/Light8BB
+kill chrome | kill Google Chrome
+opne youtube | open YouTube
+plase close the browsr | AI
+how do i call my son | AI
+serch youtube for gospel songs | search YouTube gospel songs
+open facebok | open Facebook
+clsoe facebook tab | tab close Facebook
+is whatsapp open | ask open WhatsApp
+pls show me desktop | desktop
+my screen is too bright | AI
+open gmail and read my newest message | open Gmail + AI
+open vscode | open Visual Studio Code
+open github in chrome work | open GitHub @Chrome/Work
+tab 2 | tab 2
+close all but vscode | close all but Visual Studio Code
+refactor this function to use async | AI
+close other tabs | tab close-others
+restart vscode | restart Visual Studio Code
+open terminal | AI
+if vscode crashes restart it | AI
+search google rust borrow checker error e0502 | search Google rust borrow checker error e0502
+ok open spotify and play some chill music no wait just open spotify | open Spotify
+close the pinterest tab and open netflix | tab close Pinterest ; open Netflix
+search amazon for a kids lunchbox with dinosaurs | search Amazon kids lunchbox with dinosaurs
+what can i cook with eggs and spinach | AI
+mute everything the baby is sleeping | AI
+open youtube and play baby shark | play baby shark
+close it | AI
+hide everything show desktop | desktop
+write an email to the teacher saying lily is sick | AI
+kill chrome its eating all my ram | kill Google Chrome
+open you to | open YouTube
+search you to for country road mix | search YouTube country road mix
+open face book | open Facebook
+close the google chrome | close Google Chrome
+call my wife | AI
+whats open on here | ask what
+open task manager | open Task Manager
+read the news to me | AI
+play some johnny cash | play johnny cash
+play the next song | AI
+please open whatsapp | open WhatsApp
+youtube kholo | open YouTube
+chrome band karo | close Google Chrome
+mera laptop hang ho raha hai | AI
+search google for best biryani near me | search Google best biryani near me
+telegram aur discord dono band kar do | close Telegram Desktop ; close Discord
+isko kill karo | kill this
+open instagram | open Instagram
+mujhe ek email likhna hai boss ko | AI
+open notepad and write grocery list milk bread eggs | open Notepad + AI
+open the interwebs | AI
+open google | open Google
+search google weather toronto | search Google weather toronto
+how do i get rid of this popup | AI
+close the thingy in front | close this
+open edge | open Microsoft Edge
+shut down | AI
+are there any browsers open | ask browsers
+open the calculator and add 15 and 27 | open Calculator + AI
+open reddit and close firefox | open Reddit ; close Firefox
+yaar open chrome | open Google Chrome
+open linkedin | open LinkedIn
+and search linkedin for data analyst jobs | search LinkedIn data analyst jobs
+bro kill the discord its lagging | kill Discord
+how to write a cv | AI
+restart chrome | restart Google Chrome
+close the tab and go to the next one | tab close ; tab next
+open pinterest | open Pinterest
+pause the video | AI
+close everything except spotify | close all but Spotify
+open roblox | AI
+open youtube | open YouTube
+play minecraft parkour | play minecraft parkour
+close the youtube tab | tab close YouTube
+do my math homework 3x+5=20 | AI
+kill steam lol | kill Steam
+open steam and discord | open Steam ; open Discord
+whats 5 times 12 | AI
+open obs | open OBS Studio
+close all | close all
+Open Chrome with the Work profile. | open Google Chrome @Chrome/Work
+Open Excel. | AI
+Search Wikipedia for Bauhaus architecture. | search Wikipedia Bauhaus architecture
+Move Notepad to the right half. | window Notepad right
+Close all programs except Chrome. | close all but Google Chrome
+Explain what a VPN does. | AI
+Restore the Paint window. | window Paint restore
+Bring Telegram to the front. | window Telegram Desktop front
+Never close Chrome automatically. | AI
+Open YouTube in Edge Personal and search for piano tutorials. | open YouTube @Edge/Personal + AI
+amar ekta chrome work profile e gmail khul | open Gmail @Chrome/Work
+settings open koro | open Settings
+bluetooth on koro | AI
+spotify e ekta gaan chalao | AI
+sob browser bondho koro | close browsers
+discord ta restart dao | restart Discord
+google e search koro bangladesh vs india score | search Google bangladesh vs india score
+koyta tab khola ache | ask tabs
+ei window ta boro koro | window this max
+amar ekta assignment likhe dao | AI
+hey can you open edge personal | open Microsoft Edge @Edge/Personal
+and then open linkedin there | AI
+close discord and telegram | close Discord ; close Telegram Desktop
+snap this window to the left | window this left
+draft a reply saying ill be late | AI
+kill spotify | kill Spotify
+open settings and turn on dark mode | open Settings + AI
+uhh is chrome running | ask open Google Chrome
+can you close the tab | tab close
+if it rains tomorrow remind me to bring an umbrella | AI
+damn it kill the chrome | kill Google Chrome
+open chrome again | open Google Chrome
+open twitter | open X (Twitter)
+search x for ipl score | search X (Twitter) ipl score
+why the hell is this laptop so hot | AI
+open the new tab and go to youtube | tab new ; open YouTube
+close the damn thing | close this
+what the fuck is running | ask what
+stop everything | AI
+minimize this | window this min
+good morning, open spotify abeg | open Spotify
+play something nice | AI
+open instagram in chrome light8bb | open Instagram @Chrome/Light8BB
+whats a good caption for my pic | AI
+close insta tab | tab close Instagram
+maximize chrome | window Google Chrome max
+show next tab | tab next
+delete my browsing history | AI
+open tiktok and search tiktok dance challenge | open TikTok ; search TikTok dance challenge
+close the previous tab | AI

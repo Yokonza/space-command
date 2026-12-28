@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>Mail</title>
+<style>body{font:15px system-ui;margin:0;display:flex}nav{width:260px;border-right:1px solid #ccc}nav button{display:block;width:100%;text-align:left;padding:10px;border:0;background:none}main{padding:20px;flex:1}</style>
+<nav aria-label="Messages"><button>Rina: Lunch on Friday?</button><button>Bank: Your statement</button><button>Sam: Photos from the trip</button></nav>
+<main><h2>Lunch on Friday?</h2><p>From Rina. Shall we meet at noon near the park?</p>
+<h3>Reply</h3><label>To <input id="to" type="email" value="rina@example.com"></label><br>
+<label>Subject <input id="subject" value="Re: Lunch on Friday?"></label><br>
+<label>Message <textarea id="body" rows="5" cols="50"></textarea></label><br>
+<button id="send">Send</button><p id="status" role="status"></p></main>
+<script>
+document.getElementById('send').onclick = () => {
+  const t = document.getElementById('to').value, b = document.getElementById('body').value;
+  document.getElementById('status').textContent = 'Sent to ' + t; document.title = 'Mail | sent to ' + t + ': ' + b;
+};
+</script>

@@ -1,0 +1,17 @@
+# name | turn kind | most minutes | command. Built first, so the screen is used only for the tests themselves.
+# Hands with our own test window and our own Edge folder; never desktop.rs (Calculator, Settings, Paint).
+hands server | --turn | 12 | cargo test -p sc-hands --no-fail-fast --test server -- --include-ignored --test-threads=1
+hands act | --turn | 12 | cargo test -p sc-hands --no-fail-fast --test act -- --test-threads=1
+hands quick | --turn | 8 | cargo test -p sc-hands --no-fail-fast --test quick -- --include-ignored --test-threads=1
+hands real keys | --turn | 8 | cargo test -p sc-hands --no-fail-fast --test real -- --include-ignored --test-threads=1
+hands record | --turn | 5 | cargo test -p sc-hands --no-fail-fast --test record -- --include-ignored --test-threads=1
+hands teach | --turn | 8 | cargo test -p sc-hands --no-fail-fast --test teach -- --include-ignored --test-threads=1
+hands edge | --turn | 20 | cargo test -p sc-hands --no-fail-fast --test edge -- --include-ignored --test-threads=1 --skip a_step_with_the_screen_off
+hands screen off | --turn | 5 | cargo test -p sc-hands --test edge -- --include-ignored --test-threads=1 --nocapture a_step_with_the_screen_off
+hands pc orders | --turn | 15 | cargo test -p sc-hands --no-fail-fast --test pc --test pc_safe -- --include-ignored --test-threads=1
+hands windows | --turn | 15 | cargo test -p sc-hands --no-fail-fast --test approve --test beside --test capture --test find --test guide --test huge --test program --test reader -- --test-threads=1
+hands pictures and routines | --turn | 15 | cargo test -p sc-hands --no-fail-fast --test ocr --test shot --test recipes --test routine --test ways --test apps --test chess -- --test-threads=1
+hands own pages and reading | --turn | 10 | cargo test -p sc-hands --no-fail-fast --lib -- --include-ignored --test-threads=1 page:: reader:: act::
+hands windows by title | --turn | 6 | cargo test -p sc-hands --no-fail-fast --test pc_titles -- --include-ignored --test-threads=1
+hands busy and slow | --turn | 12 | cargo test -p sc-hands --no-fail-fast --test busy --test large --test speed -- --include-ignored --test-threads=1
+app over mcp | --turn-app | 12 | cargo test -p sc-app --no-fail-fast --test mcp -- --include-ignored --test-threads=1

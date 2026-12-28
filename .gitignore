@@ -1,0 +1,4 @@
+target/
+.claude/worktrees/
+ui/shots/
+__pycache__/

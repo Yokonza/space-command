@@ -1,0 +1,236 @@
+@import "@fontsource-variable/hanken-grotesk";
+@import "@fontsource-variable/geologica";
+
+/* One warm sun, one ink, and glass. Everything else is the sky. Day is the base; dusk and night override. */
+:root {
+  --font: "Hanken Grotesk Variable", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --serif: "Geologica Variable", "Segoe UI Variable Display", system-ui, sans-serif; /* headings, thin and wide */
+  --mono: "Cascadia Mono", "Consolas", ui-monospace, monospace;
+
+  --sky-sun: #ff9a1f;
+  --sun: var(--sky-sun); /* what is on, ready or done: a light, never text */
+  --sunball: #ffb23e;
+  --accent: #8a4300; /* the sun as ink: text, links, the focus ring */
+  --solid: #0f2745; /* the one filled button */
+  --on: #ffffff;
+  --bad: #d5372f;
+  --bad-ink: #9d1f1a;
+
+  --sheet: #eef5fc; /* the pane without glass */
+  --glass-rgb: 255, 255, 255;
+  --pane-a: calc(0.86 - var(--glass, 0.6) * 0.5);
+  --ink: #0d2440;
+  --ink-2: #1d3f66;
+  --edge: rgba(255, 255, 255, 0.85);
+  --line: rgba(13, 36, 64, 0.12);
+  --line-2: rgba(13, 36, 64, 0.26);
+  --fill: rgba(255, 255, 255, 0.5);
+  --fill-2: rgba(255, 255, 255, 0.78);
+  --floor: rgba(255, 255, 255, 0.55);
+  --drop: 24px 60px -18px rgba(38, 84, 140, 0.38);
+
+  /* The only sizes and corners; all app CSS comes from these. */
+  --t-xs: 12px;
+  --t-s: 12.5px;
+  --t-m: 13.5px;
+  --t-b: 14px;
+  --t-l: 15px;
+  --t-xl: 19px;
+  --t-2: 22px;
+  --t-3: 28px;
+  --t-4: 36px;
+  --t-5: 50px;
+  --r-xs: 4px;
+  --r-s: 10px;
+  --r-m: 14px;
+  --r-l: 18px;
+  --r-xl: 30px;
+  --row-h: 36px;
+
+  --d-hover: 180ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  color-scheme: light;
+}
+
+:root[data-theme="purple"] {
+  --sky-sun: #ffc27a;
+  --sun: var(--sky-sun);
+  --sunball: #fff1d6;
+  --accent: #ffc27a;
+  --solid: #fff4ea;
+  --on: #4a2358;
+  --bad: #ff6f6a;
+  --bad-ink: #ffb9b0;
+  --sheet: #44215c;
+  --glass-rgb: 58, 22, 88;
+  --pane-a: calc(0.96 - var(--glass, 0.6) * 0.16);
+  --ink: #fff6f1;
+  --ink-2: #fbe9e7;
+  --edge: rgba(255, 214, 196, 0.34);
+  --line: rgba(255, 226, 214, 0.17);
+  --line-2: rgba(255, 226, 214, 0.34);
+  --fill: rgba(255, 222, 206, 0.1);
+  --fill-2: rgba(255, 222, 206, 0.19);
+  --floor: rgba(52, 14, 74, 0.82);
+  --drop: 24px 60px -18px rgba(38, 10, 60, 0.6);
+  color-scheme: dark;
+}
+
+:root[data-theme="dark"] {
+  --sky-sun: #8ff5cf;
+  --sun: var(--sky-sun);
+  --sunball: #d9fff0;
+  --accent: #8ff5cf;
+  --solid: #e9f3ff;
+  --on: #0c1a33;
+  --bad: #ff6f6a;
+  --bad-ink: #ffaaa3;
+  --sheet: #101d38;
+  --glass-rgb: 9, 18, 40;
+  --pane-a: calc(0.91 - var(--glass, 0.6) * 0.35);
+  --ink: #eef5ff;
+  --ink-2: #b3c6df;
+  --edge: rgba(170, 206, 255, 0.22);
+  --line: rgba(176, 208, 255, 0.13);
+  --line-2: rgba(176, 208, 255, 0.28);
+  --fill: rgba(170, 206, 255, 0.08);
+  --fill-2: rgba(170, 206, 255, 0.16);
+  --floor: rgba(3, 8, 22, 0.72);
+  --drop: 24px 60px -18px rgba(0, 4, 16, 0.75);
+  color-scheme: dark;
+}
+
+:root[data-density="compact"] {
+  --row-h: 28px;
+}
+:root[data-motion="off"] {
+  --d-hover: 1ms;
+}
+
+/* Glass lets the sky through; off, unsupported or unwanted by Windows it is one colour. */
+:root {
+  --ink-3: var(--ink-2);
+  --pane: rgba(var(--glass-rgb), var(--pane-a));
+  --pop: color-mix(in srgb, var(--sheet) 88%, transparent); /* small menus and dialogs lie over text */
+}
+:root[data-glass="off"] {
+  --pane: var(--sheet);
+  --pop: var(--sheet);
+}
+@supports not (backdrop-filter: blur(1px)) {
+  :root {
+    --pane: var(--sheet);
+    --pop: var(--sheet);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --pane: var(--sheet);
+    --pop: var(--sheet);
+  }
+}
+.glass {
+  background: var(--pane);
+  backdrop-filter: blur(28px) saturate(1.25);
+  box-shadow: inset 0 0 0 0.7px var(--edge), inset 0 1.2px 0 var(--edge), 0 var(--drop);
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+:root[data-glass="off"] .glass,
+:root[data-still] .glass /* Light mode draws without the graphics card: the blur was a third of a task's cost */ {
+  backdrop-filter: none;
+}
+.sun {
+  fill: currentColor;
+}
+
+/* What the person, an AI or a program wrote keeps its own direction (an English full stop stays at the end). */
+:root[dir="rtl"] :is(.request, .answer-t) {
+  unicode-bidi: plaintext;
+}
+:root[dir="rtl"] :is(.recent-t, .now-t, .now-d, .agent-x, .row-t, .rc-t, textarea, input) {
+  unicode-bidi: plaintext;
+  text-align: right;
+}
+:root[dir="rtl"] :is(.request, .answer-t) {
+  unicode-bidi: plaintext;
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  font-family: var(--font);
+  font-size: var(--t-b);
+  line-height: 1.45;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  /* Size rules ask this box (@container, cqw, cqh). @media, vw and vh ignore the zoom that Text size sets, so at 125 %
+     the window was a quarter taller than its screen: Pause, Settings and More could not be reached. */
+  container: window / size;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: default;
+}
+
+/* Our fonts draw Latin, Cyrillic and Vietnamese letters. Other scripts take the fonts of Windows, whole words at a time; joined and
+   stacked letters keep no extra space between them and need taller lines. */
+:root:is(:lang(bn), :lang(hi), :lang(ur), :lang(ar), :lang(th), :lang(ja), :lang(ko), :lang(zh)) {
+  --serif: "Segoe UI Variable Display", system-ui, sans-serif;
+}
+:root:is(:lang(bn), :lang(hi), :lang(ur), :lang(ar), :lang(th)) * {
+  letter-spacing: 0 !important;
+}
+:root:is(:lang(bn), :lang(hi), :lang(ur), :lang(ar), :lang(th)) :is(.h1, .request, .answer-t, .fr-h, .cs-name, .set-title, .nav-t, .seg-item, .btn, .pill) {
+  line-height: 1.4;
+}
+::selection {
+  background: color-mix(in oklab, var(--sun) 40%, transparent);
+}
+:focus {
+  outline: none;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  transition: outline-offset var(--d-hover) var(--ease);
+}
+a {
+  color: var(--accent);
+  text-underline-offset: 2px;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line-2);
+  border-radius: var(--r-m);
+  border: 3px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--ink-2);
+}

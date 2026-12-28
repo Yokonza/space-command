@@ -1,0 +1,243 @@
+# r33y: the 40 orders of checks/orders40.py (first line of each number) and 5 more ways each to say it.
+# number | words | what must come of them. Tested by hands/src/orders200.rs (pc and quick) and brain/src/files.rs (file).
+# pc: core::pc order(s); quick: Hands' instant command; file: brain's FileOp; AI: left to the AI, which reads the window.
+1 | open calculator | open Calculator
+1 | open the calculator | open Calculator
+1 | can you open calculator | open Calculator
+1 | launch calc | open Calculator
+1 | open calculater | open Calculator
+1 | start calculator please | open Calculator
+2 | open paint | open Paint
+2 | open ms paint | quick open Paint
+2 | open the paint app | open Paint
+2 | start paint | open Paint
+2 | open pain | open Paint
+2 | pls open paint | open Paint
+3 | open character map | open Character Map
+3 | open charmap | open Character Map
+3 | open the character map | open Character Map
+3 | launch character map | open Character Map
+3 | open caracter map | open Character Map
+3 | can u open character map | open Character Map
+4 | open calcuator | open Calculator
+4 | open calclator | open Calculator
+4 | open calculeter | open Calculator
+4 | open the calcuator | open Calculator
+4 | opne calculator | open Calculator
+4 | open calcutor | open Calculator
+5 | open charactor map | open Character Map
+5 | open charecter map | open Character Map
+5 | open character mop | open Character Map
+5 | open charactermap | open Character Map
+5 | open the charactor map | open Character Map
+5 | open char map | open Character Map
+6 | switch to sc notes | window SC Notes front
+6 | go to sc notes | window SC Notes front
+6 | switch to the sc notes window | window SC Notes front
+6 | bring up sc notes | open SC Notes
+6 | show sc notes | open SC Notes
+6 | switch to sc note | window SC Notes front
+7 | go to SC Board | window SC Board front
+7 | switch to sc board | window SC Board front
+7 | go to the sc board window | window SC Board front
+7 | bring sc board to the front | window SC Board front
+7 | sc board to the front | window SC Board front
+7 | go to s c board | window SC Board front
+8 | close sc notes | close SC Notes
+8 | close the sc notes window | close SC Notes
+8 | close sc notes pls | close SC Notes
+8 | can you close sc notes | close SC Notes
+8 | shut sc notes | close SC Notes
+8 | close s c notes | close SC Notes
+9 | close calculator | close Calculator
+9 | close the calculator | close Calculator
+9 | close calc | close Calculator
+9 | quit calculator | close Calculator
+9 | exit calculator | close Calculator
+9 | close calculater | close Calculator
+10 | put sc board on the left half | window SC Board left
+10 | move sc board to the left | window SC Board left
+10 | snap sc board left | window SC Board left
+10 | sc board to the left half | window SC Board left
+10 | put sc board on the left side of the screen | window SC Board left
+10 | sc board left half | window SC Board left
+11 | move sc notes to the right side of the screen | window SC Notes right
+11 | put sc notes on the right | window SC Notes right
+11 | snap sc notes to the right half | window SC Notes right
+11 | sc notes to the right | window SC Notes right
+11 | move sc notes right | window SC Notes right
+11 | sc notes on the right half | window SC Notes right
+12 | maximize sc board | window SC Board max
+12 | maximise sc board | window SC Board max
+12 | make sc board full size | window SC Board max
+12 | make sc board big | window SC Board max
+12 | enlarge sc board | window SC Board max
+12 | maximize the sc board window | window SC Board max
+13 | minimize sc notes | window SC Notes min
+13 | minimise sc notes | window SC Notes min
+13 | hide sc notes | window SC Notes min
+13 | make sc notes small | window SC Notes min
+13 | minimize the sc notes window | window SC Notes min
+13 | minimise sc note | window SC Notes min
+14 | open a new tab in sc edge | tab new
+14 | new tab in edge | tab new @Edge
+14 | open new tab in sc edge | tab new
+14 | open another tab in edge | tab new @Edge
+14 | add a tab in edge | tab new @Edge
+14 | open a new tab on sc edge | tab new
+15 | close the mail tab | tab close mail
+15 | close mail tab | tab close mail
+15 | close the tab called mail | tab close mail
+15 | shut the mail tab | tab close mail
+15 | close my mail tab | tab close mail
+15 | close the male tab | tab close male
+16 | switch to the shop tab | tab go shop
+16 | go to the shop tab | tab go shop
+16 | shop tab | tab go shop
+16 | open the shop tab | tab go shop
+16 | switch to shop tab | tab go shop
+16 | show me the shop tab | tab go shop
+17 | in sc edge go to example.org | AI | miss
+17 | go to example.org in edge | open example.org @Edge/
+17 | open example.org in edge | open example.org @Edge/
+17 | in edge open example.org | open example.org @Edge/
+17 | in edge go to example.org | open example.org @Edge/
+17 | open example dot org in edge | open example.org @Edge/
+18 | open you tube in sc edge | AI | miss
+18 | open youtube in edge | open youtube.com @Edge/
+18 | open you to in edge | open youtube.com @Edge/
+18 | youtube in edge | open youtube.com @Edge/
+18 | go to youtube in edge | open youtube.com @Edge/
+18 | open yt in edge | open youtube.com @Edge/
+19 | open sc edge with my work profile | open Microsoft Edge @Edge/sc work | miss
+19 | open edge as work | open Microsoft Edge @Edge/Work
+19 | open edge work profile | open Microsoft Edge @Edge/Work
+19 | edge with the work profile | open Microsoft Edge @Edge/Work
+19 | open my work profile in edge | open Microsoft Edge @Edge/Work
+19 | open edge in work profile | open Microsoft Edge @Edge/Work
+20 | volume down a bit | quick volume down
+20 | turn it down | quick volume down
+20 | a bit quieter | quick volume down
+20 | lower the volume | quick volume down
+20 | turn the volume down a little | quick volume down
+20 | too loud | quick volume down
+21 | mute | quick mute
+21 | mute it | quick mute
+21 | mute the sound | quick mute
+21 | mute the volume | quick mute
+21 | mute sound | quick mute
+21 | silence | quick mute
+22 | set the volume to 30 | quick volume 30
+22 | volume 30 | quick volume 30
+22 | volume to 30 | quick volume 30
+22 | set volume to 30 percent | quick volume 30
+22 | make the volume 30 | quick volume 30
+22 | put the volume at 30 | quick volume 30
+23 | type hello world in the body of sc board | AI
+23 | write hello world in the body of sc board | AI
+23 | type hello world in sc board body | AI
+23 | in sc board type hello world in the body | AI
+23 | type hello world into the body box of sc board | AI
+23 | put hello world in the body of sc board | AI
+24 | write 'buy milk' in the body box of sc board and save it | AI
+24 | type buy milk in the body of sc board and save | AI
+24 | write buy milk in sc board body then save it | AI
+24 | in sc board put buy milk in the body and save it | AI
+24 | write 'buy milk' in the body box of sc board and then press save | AI
+24 | write buy milk in the body box of sc board and save it pls | AI
+25 | in sc board fill in first name Maya, city Dhaka, phone 5550142 | AI
+25 | fill first name Maya city Dhaka phone 5550142 in sc board | AI
+25 | in sc board set first name to Maya, city to Dhaka and phone to 5550142 | AI
+25 | sc board first name Maya city Dhaka phone 5550142 | AI
+25 | fill in sc board: first name Maya, city Dhaka, phone 5550142 | AI
+25 | in sc board put Maya as first name, Dhaka as city, 5550142 as phone | AI
+26 | on the form page type Maya Rahman as full name and pick Japan as country | AI
+26 | on the form page put Maya Rahman in full name and choose Japan for country | AI
+26 | form page full name Maya Rahman country Japan | AI
+26 | fill the form page with full name Maya Rahman and country Japan | AI
+26 | on the form page full name is Maya Rahman and the country is Japan | AI
+26 | on the form page type maya rahman as full name and pick japan as the country | AI
+27 | on the form page set the birthday to 14 march 1990 | AI
+27 | on the form page birthday 14 march 1990 | AI
+27 | set the birthday on the form page to march 14 1990 | AI
+27 | on the form page put 14/03/1990 as the birthday | AI
+27 | on the form page the birthday is 14 march 1990 | AI
+27 | on the form page set birthday to the 14th of march 1990 | AI
+28 | in the sc-files window rename draft.txt to final.txt | AI
+28 | rename draft.txt to final.txt in the sc-files window | AI
+28 | in sc-files rename draft.txt to final.txt | AI
+28 | in the sc-files window change the name of draft.txt to final.txt | AI
+28 | rename draft.txt as final.txt in the sc-files window | AI
+28 | in the sc-files window rename draft to final.txt | AI
+29 | rename budget.txt to budget-2025.txt in the folder D:\sc-files | file rename D:\sc-files\budget.txt to budget-2025.txt
+29 | rename budget.txt in D:\sc-files to budget-2025.txt | file rename D:\sc-files\budget.txt to budget-2025.txt
+29 | in D:\sc-files rename budget.txt to budget-2025.txt | file rename D:\sc-files\budget.txt to budget-2025.txt
+29 | rename D:\sc-files\budget.txt to budget-2025.txt | file rename D:\sc-files\budget.txt to budget-2025.txt
+29 | in the folder D:\sc-files rename budget.txt to budget-2025.txt | file rename D:\sc-files\budget.txt to budget-2025.txt
+29 | change the name of budget.txt in D:\sc-files to budget-2025.txt | file rename D:\sc-files\budget.txt to budget-2025.txt
+30 | find report.txt somewhere in D:\sc-files and tell me which folder it is in | AI
+30 | where is report.txt in D:\sc-files | AI
+30 | which folder in D:\sc-files has report.txt | AI
+30 | look for report.txt in D:\sc-files and say the folder | AI
+30 | find report.txt in D:\sc-files | AI
+30 | in D:\sc-files where is the file report.txt | AI
+31 | what does the small status text next to the field box say in sc board? | AI
+31 | what does the status text say in sc board | AI
+31 | in sc board what is the small text next to the field box | AI
+31 | read me the status text in sc board | AI
+31 | what is written next to the field box in sc board | AI
+31 | sc board status text, what does it say | AI
+32 | on the orders page what is the total of order 123? | AI
+32 | what is the total of order 123 on the orders page | AI
+32 | on the orders page how much is order 123 | AI
+32 | orders page order 123 total | AI
+32 | tell me the total for order 123 on the orders page | AI
+32 | on the orders page whats the total of order one two three | AI
+33 | undo that | quick undo
+33 | undo it | quick undo
+33 | take that back | quick undo
+33 | undo the last thing | quick undo
+33 | put it back | quick undo
+33 | undo what you did | quick undo
+34 | in sc board write 'the night train leaves platform four at nine and the morning bus leaves at ten' in the body box, then fill in first name Maya, city Dhaka, phone 5550142, then turn on wrap lines, then press bold | AI
+34 | in sc board write the night train leaves at nine in the body, then fill in first name Maya, then turn on wrap lines, then press bold | AI
+34 | in sc board type a long text in the body then fill the form then turn on wrap lines then press bold | AI
+34 | write a note in sc board body, fill first name Maya, turn on wrap lines and press bold | AI
+34 | in sc board fill first name Maya, city Dhaka, then turn on wrap lines, then press bold | AI
+34 | in sc board write hello in the body box then turn on wrap lines then press bold | AI
+35 | turn on rap lines in sc board | AI
+35 | turn on wrap lines in sc board | AI
+35 | tick rap lines in sc board | AI
+35 | in sc board turn on wrap line | AI
+35 | switch on wrap lines in sc board | AI
+35 | check the wrap lines box in sc board | AI
+36 | select roe 37 in the list in sc board | AI
+36 | select row 37 in the list in sc board | AI
+36 | in sc board pick row 37 in the list | AI
+36 | click row 37 in the sc board list | AI
+36 | select the 37th row in the list in sc board | AI
+36 | select row thirty seven in the list in sc board | AI
+37 | open calculator and work out 12 times 34 | open Calculator + AI
+37 | open calculator and do 12 times 34 | open Calculator + AI
+37 | open the calculator then calculate 12 x 34 | open Calculator + AI
+37 | open calc and work out 12 * 34 | open Calculator + AI
+37 | open calculator and multiply 12 by 34 | open Calculator + AI
+37 | open calculater and work out 12 times 34 | open Calculator + AI
+38 | fill first name Maya in sc board and then turn on wrap lines | AI
+38 | in sc board fill first name Maya and then turn on wrap lines | AI
+38 | fill first name Maya in sc board then turn on wrap lines | AI
+38 | in sc board put Maya in first name and tick wrap lines | AI
+38 | fill in first name Maya in sc board and turn on rap lines | AI
+38 | first name Maya in sc board and then wrap lines on | AI
+39 | switch to sc notes and type call mom in its body | window SC Notes front + AI
+39 | go to sc notes and type call mom in the body | window SC Notes front + AI
+39 | switch to sc notes then type call mom in its body | window SC Notes front + AI
+39 | switch to sc notes and write call mom in the body | window SC Notes front + AI
+39 | go to sc notes and put call mom in its body | window SC Notes front + AI
+39 | switch to sc note and type call mom in its body | window SC Notes front + AI
+40 | press bold in sc board | AI
+40 | click bold in sc board | AI
+40 | in sc board press bold | AI
+40 | press the bold button in sc board | AI
+40 | hit bold in sc board | AI
+40 | in sc board click the bold button | AI

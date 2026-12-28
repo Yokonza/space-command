@@ -1,0 +1,131 @@
+{
+  "found": [
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "kind": "account",
+      "installed": true,
+      "state": "running",
+      "models": [
+        {
+          "id": "claude-code",
+          "name": "Its own default"
+        },
+        {
+          "id": "claude-code:haiku",
+          "name": "haiku"
+        },
+        {
+          "id": "claude-code:sonnet",
+          "name": "sonnet"
+        },
+        {
+          "id": "claude-code:opus",
+          "name": "opus"
+        }
+      ],
+      "model": "claude-code:haiku",
+      "quick": "claude-code:haiku"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "kimi-code",
+      "name": "Kimi Code",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "kind": "local",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "llama-cpp",
+      "name": "llama.cpp",
+      "kind": "local",
+      "installed": true,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "kind": "local",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    }
+  ],
+  "setup": {
+    "id": "claude-code",
+    "model": null,
+    "role": "brain"
+  },
+  "events": [
+    {
+      "ms": 0,
+      "event": {
+        "id": "claude-code",
+        "step": "find",
+        "say": "Looking for Claude Code on this PC."
+      }
+    },
+    {
+      "ms": 60,
+      "event": {
+        "id": "claude-code",
+        "step": "test",
+        "say": "Asking Claude Code one short question."
+      }
+    }
+  ],
+  "ms": 3247,
+  "answer": {
+    "ok": false,
+    "state": "ready",
+    "say": "Setup could not be completed. claude gave no answer: API Error: 529 Overloaded",
+    "can": ""
+  }
+}

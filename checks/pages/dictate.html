@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Dictate</title>
+<style>
+  body { font: 16px sans-serif; margin: 20px; }
+  input, textarea, [contenteditable] { display: block; width: 600px; margin: 0 0 14px; border: 1px solid #888; padding: 6px; }
+  textarea, [contenteditable] { height: 70px; }
+</style>
+<h1>Dictate here</h1>
+<form onsubmit="document.title = 'Submitted'; return false">
+  <input id="line" aria-label="One line">
+  <input id="secret" type="password" aria-label="Secret">
+</form>
+<textarea id="area" aria-label="Many lines"></textarea>
+<div id="chat" contenteditable role="textbox" aria-multiline="true" aria-label="Chat"></div>
+<div id="rich" contenteditable aria-label="Rich"></div>
+<div id="slow" contenteditable aria-label="Slow"></div>
+<div id="bold" contenteditable aria-label="Bold">Some <b>bold</b> words</div>
+<div id="picture" contenteditable aria-label="Picture">Before <img alt="A map" width="100" height="40" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E"> after</div>
+<p id="read" tabindex="0">These words can only be read.</p>
+<button id="go">Go</button>
+<script>
+  // A chat sends on a plain Enter: the title then says so.
+  document.getElementById("chat").addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); document.title = "Sent"; }
+  });
+  // A page on a slow PC: each letter takes a while.
+  document.getElementById("slow").addEventListener("beforeinput", () => {
+    for (const end = performance.now() + 5; performance.now() < end; );
+  });
+  // The test asks for the focus and the marks by the page's address: #line, #chat, #area:all.
+  const go = () => {
+    const [id, all] = location.hash.slice(1).split(":");
+    const e = document.getElementById(id);
+    if (!e) return;
+    e.focus();
+    if (all && e.select) e.select();
+    else if (all) getSelection().selectAllChildren(e);
+  };
+  addEventListener("hashchange", go);
+  addEventListener("load", go);
+</script>
+</html>

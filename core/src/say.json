@@ -1,0 +1,36 @@
+[
+  {"kind": "Open and close", "orders": [
+    {"say": "Open Notepad"}, {"say": "Open Discord", "edit": true}, {"say": "Close Notepad", "edit": true},
+    {"say": "Close this window", "edit": true}, {"say": "Close all the browsers", "edit": true}, {"say": "Switch to Chrome", "edit": true}]},
+  {"kind": "Windows", "orders": [
+    {"say": "Minimise this", "edit": true}, {"say": "Maximise"}, {"say": "Full screen"}, {"say": "Next window"}, {"say": "New window"},
+    {"say": "Minimise all"}, {"say": "Show desktop"}, {"say": "Show numbers"}, {"say": "Click 3"}, {"say": "Click Save"}]},
+  {"kind": "Tabs and sites", "orders": [
+    {"say": "Open YouTube"}, {"say": "New tab"}, {"say": "Next tab"}, {"say": "Previous tab"}, {"say": "Close this tab", "edit": true},
+    {"say": "Reopen closed tab"}, {"say": "Go back"}, {"say": "Go forward"}, {"say": "Reload"}, {"say": "Address bar"},
+    {"say": "Private window"}, {"say": "Find on page"}]},
+  {"kind": "Moving around", "orders": [
+    {"say": "Scroll down"}, {"say": "Scroll up"}, {"say": "Page down"}, {"say": "Page up"}, {"say": "Go to the top"}, {"say": "Go to the bottom"}]},
+  {"kind": "Text", "orders": [
+    {"say": "Type hello", "edit": true}, {"say": "Select all"}, {"say": "Copy"}, {"say": "Paste"}, {"say": "Undo"}, {"say": "Redo"},
+    {"say": "Save"}, {"say": "Print"}, {"say": "Press ctrl+s"}, {"say": "Clipboard history"}]},
+  {"kind": "Dictation", "orders": [{"say": "Take dictation"}, {"say": "Stop dictation"}]},
+  {"kind": "The text you marked", "orders": [
+    {"say": "Make this shorter", "ai": true}, {"say": "Make this friendlier", "ai": true}, {"say": "Make this more formal", "ai": true},
+    {"say": "Fix the grammar", "ai": true}, {"say": "Translate this to Bangla", "edit": true, "ai": true},
+    {"say": "Turn this into a list", "ai": true}, {"say": "Rewrite this", "ai": true}]},
+  {"kind": "Zoom", "orders": [{"say": "Zoom in"}, {"say": "Zoom out"}, {"say": "Reset zoom"}]},
+  {"kind": "Sound and light", "orders": [
+    {"say": "Volume up"}, {"say": "Volume down"}, {"say": "Set the volume to 30"}, {"say": "Mute"}, {"say": "Unmute"},
+    {"say": "Play pause"}, {"say": "Next song"}, {"say": "Brighter"}, {"say": "Set brightness to 50 percent"},
+    {"say": "Turn on night light"}, {"say": "Turn off wifi", "edit": true}]},
+  {"kind": "Again and undo", "orders": [{"say": "Again"}, {"say": "A bit more"}, {"say": "A bit less"}, {"say": "Undo that"}]},
+  {"kind": "Screenshots and video", "orders": [
+    {"say": "Take a screenshot"}, {"say": "Screenshot this window"}, {"say": "Record the screen"}, {"say": "Record this window"},
+    {"say": "Record the screen with the microphone"}, {"say": "Stop recording"}]},
+  {"kind": "The PC", "orders": [{"say": "Lock the PC"}, {"say": "Open Settings"}, {"say": "Empty the recycle bin", "edit": true}]},
+  {"kind": "Files", "orders": [{"say": "Find my newest download", "ai": true}, {"say": "What is taking space on my disk?", "ai": true}]},
+  {"kind": "Ask", "orders": [
+    {"say": "What windows are open?"}, {"say": "What time is it?"}, {"say": "Show me where the export button is", "edit": true, "ai": true},
+    {"say": "What can I say?"}]}
+]

@@ -1,0 +1,40 @@
+[package]
+name = "sc-brain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "sc-brain-cli"
+path = "src/bin/sc-brain-cli.rs"
+
+[dependencies]
+sc-core = { path = "../core" }
+async-trait = "0.1"
+reqwest = { version = "0.13", default-features = false, features = ["rustls-no-provider", "json", "http2", "query", "system-proxy"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+# r35s: a schema's fields go to the AI in our order (outcome first, then what that outcome needs).
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "process", "io-util", "net", "time", "sync", "fs"] }
+tokio-tungstenite = { version = "0.30", default-features = false, features = ["handshake"] }
+tokio-rustls = { version = "0.26", default-features = false }
+rustls-platform-verifier = { version = "0.7", default-features = false }
+base64 = "0.22"
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+
+[dev-dependencies]
+# r35k: the exam harness answers quick orders with Hands' own parser, as the built app does.
+sc-hands = { path = "../hands" }
+# r38a: the reply tests of checks/orders80.py are patterns.
+regex = "1"
+tokio = { version = "1", features = ["test-util"] }
+
+[target.'cfg(windows)'.dependencies.windows]
+version = "0.101"
+features = ["Win32_Foundation", "Win32_Security_Credentials", "Win32_System_Diagnostics_ToolHelp", "Win32_System_JobObjects", "Win32_System_Threading"]
+
+[lints]
+workspace = true

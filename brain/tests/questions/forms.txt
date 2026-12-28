@@ -1,0 +1,107 @@
+# q: only asks. o: orders, or may order. Read by facts.rs, a_spoken_question_orders_nothing_and_an_order_is_one.
+# Known misses, taken for possible orders: "so i just press continue and it charges me", "pathale ki she sathe sathe dekhte pabe".
+q is it still possible to return this
+q worth sending again?
+q too late to cancel this one
+q still time to change the seat?
+q safe to delete these files
+q am i allowed to share this
+q wondering if i can still edit the booking
+q i wonder whether it was sent
+q not sure if they already paid
+q no way to undo that i guess?
+q did anyone reply to the last one
+q ever been opened by someone else
+q okay to close this or will i lose my work
+q supposed to press submit or save here
+q does removing it delete the photos too
+q tell me if it was saved
+q cheaper to book two singles or one double
+q what happens if i press reset
+q any idea when they send the parcel
+q jodi delete kori tahole ki photo o chole jabe
+q eta ki ekhono ferot deya jay
+q mail ta ki pathano hoyeche
+q save korle ki age er ta muche jabe
+q এটা কি এখনো ফেরত দেওয়া যায়
+q মুছে দিলে কি সব চলে যাবে
+q টিকিটটা কি বাতিল করা যাবে
+q ফাইলটা কে পাঠিয়েছে
+q क्या इसे अब भी वापस किया जा सकता है
+q डिलीट करने से फोटो भी चली जाएगी क्या
+q पेमेंट हो गया या नहीं
+q kya ye abhi bhi cancel ho sakta hai
+q delete karne se sab chala jayega kya
+q bhejne mein kitna time lagega
+q todavía se puede devolver esto
+q vale la pena enviarlo otra vez
+q si borro esto se pierden las fotos
+q kann man das noch zurückgeben
+q lohnt es sich das nochmal zu schicken
+q ist es zu spät um das zu stornieren
+o is there any way you could return this for me
+o think you could send it again
+o how about you cancel this one
+o why don't you change the seat to 14C
+o would you be so kind as to delete these files
+o can this be shared with Lena please
+o wanna close that for me?
+o could we get this one archived
+o what about pressing save for me
+o any chance of you muting it
+o ei mail ta ektu pathiye diba?
+o eta delete kore dite parba naki
+o এটা একটু মুছে দিতে পারবে?
+o টিকিটটা বাতিল করে দেবেন প্লিজ?
+o क्या तुम इसे वापस कर सकते हो
+o zara ise cancel kar doge?
+o me lo puedes devolver
+o podrías borrar estas fotos por mí
+o könntest du das zurückgeben
+o magst du das nochmal schicken
+q too late to add a bag to this flight
+q worth keeping the old version or not
+q no way of getting the draft back i take it
+q if i unsubscribe do i still get the invoices
+q better to print this or just mail it?
+q still any point in applying
+q is it even allowed to forward these
+q anyone cancel yet
+q ever sent this to Mira?
+q does it hurt if i skip this step
+q ami ki eta ekhon bondho korte pari
+q নামটা বদলালে কি আবার টাকা লাগবে
+q আমি কি এটা পরে পাঠাতে পারি
+q बंद करने से क्या काम चला जाएगा
+q main ise baad mein band kar sakta hoon kya
+q puedo cambiar la fecha sin pagar
+q si cancelo ahora me devuelven el dinero
+q darf ich das weiterleiten
+q verliere ich etwas wenn ich das lösche
+o too loud, mute it
+o ok to send
+o fine to delete, go ahead
+o better delete this one
+o still need you to forward it
+o if i am late send Bob the file
+o is it possible for you to print it twice
+o worth a try, press install
+o si claro borra esto
+o si puedes bórralo
+o vale reserva esta mesa
+o kannst du das noch stornieren
+o das muss gelöscht werden
+o kann man das bitte leiser machen
+o file ta muche felo
+o table ta bondho kore dao
+o মেইলে উত্তরটা লিখে দাও
+o ফাইলটা মুছে ফেলো
+o इसे बंद कर दो
+o ise band kar do na
+o in sc board send it when Rina has answered
+o in sc board delete the note when it is saved
+o on the bill page send Rina the receipt when she writes
+q in the change log when was it edited
+q on the delete page when does it go
+q in sc board when was it sent
+q in sc board when does the shop open

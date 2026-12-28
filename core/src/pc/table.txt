@@ -1,0 +1,734 @@
+# wording | expected  (AI: not an order, left to the AI; notation as in words/SPEC.md)
+# The owner's nine, word for word (22 Dec history)
+hello | AI
+Can you hear me right now? | AI
+Open you to. | open YouTube
+Open YouTube. | open YouTube
+Open YouTube in my Chrome profile that's name is Light8BB score | open YouTube @Chrome/Light8BB
+Close my Discord. | close Discord
+close this app | close this
+what did you do | AI
+yes the front window right now close it | close this
+# The job's own examples
+close all the browsers | close browsers
+close everything except Discord | close all but Discord
+close the tab on top | tab close
+close the YouTube tab | tab close YouTube
+open YouTube in my Chrome profile Light8BB | open YouTube @Chrome/Light8BB
+open my other Chrome profile | open Google Chrome @Chrome/other
+open Chrome as Work | open Google Chrome @Chrome/Work
+open Chrome as Light8BB | open Google Chrome @Chrome/Light8BB
+yes the front window, close it | close this
+disk cord | AI
+open disk cord | open Discord
+close disk cord | close Discord
+open after effect | open Adobe After Effects 2026
+open after effects | open Adobe After Effects 2026
+open adobe after effects | open Adobe After Effects 2026
+open cloud | open Claude
+open code x | open Codex
+open codex | open Codex
+open Instagram | open Instagram
+open insta gram | open Instagram
+launch claude | open Claude
+open github.com | open GitHub
+open example.org | open example.org
+go to wikipedia | open Wikipedia
+open https://news.ycombinator.com | open https://news.ycombinator.com
+open my-shop.co.uk | open my-shop.co.uk
+open discord | open Discord
+bring up discord | open Discord
+go ahead and open discord | open Discord
+close discord | close Discord
+quit discord | close Discord
+discord bondho koro | close Discord
+kill discord | kill Discord
+Open Discord. | open Discord
+pull up Discord | open Discord
+i want you to open Discord | open Discord
+Close Discord. | close Discord
+get rid of Discord | close Discord
+Discord ta bondho koro | close Discord
+end task Discord | kill Discord
+please open spotify | open Spotify
+switch to spotify | window Spotify front
+fire up spotify | open Spotify
+please close spotify | close Spotify
+close my spotify | close Spotify
+spotify bondho | close Spotify
+force close spotify | kill Spotify
+can you open notepad for me | open Notepad
+open the notepad app | open Notepad
+open up notepad | open Notepad
+can you close notepad | close Notepad
+close the notepad app | close Notepad
+force quit notepad | kill Notepad
+could you open chrome please | open Google Chrome
+open my chrome | open Google Chrome
+chrome kholo | open Google Chrome
+shut chrome | close Google Chrome
+close chrome for me please | close Google Chrome
+terminate chrome | kill Google Chrome
+launch google chrome | open Google Chrome
+hey open google chrome | open Google Chrome
+google chrome ta kholo | open Google Chrome
+exit google chrome | close Google Chrome
+close down google chrome | close Google Chrome
+end google chrome | kill Google Chrome
+start edge | open Microsoft Edge
+open edge now | open Microsoft Edge
+quit edge | close Microsoft Edge
+edge bondho koro | close Microsoft Edge
+kill edge | kill Microsoft Edge
+bring up steam | open Steam
+go ahead and open steam | open Steam
+get rid of steam | close Steam
+steam ta bondho koro | close Steam
+end task steam | kill Steam
+pull up telegram | open Telegram Desktop
+i want you to open telegram | open Telegram Desktop
+close my telegram | close Telegram Desktop
+telegram bondho | close Telegram Desktop
+force close telegram | kill Telegram Desktop
+switch to vs code | window Visual Studio Code front
+fire up vs code | open Visual Studio Code
+close the vs code app | close Visual Studio Code
+force quit vs code | kill Visual Studio Code
+open the obs app | open OBS Studio
+open up obs | open OBS Studio
+close obs for me please | close OBS Studio
+terminate obs | kill OBS Studio
+open my calculator | open Calculator
+calculator kholo | open Calculator
+close down calculator | close Calculator
+end calculator | kill Calculator
+hey open paint | open Paint
+paint ta kholo | open Paint
+paint bondho koro | close Paint
+kill paint | kill Paint
+open task manager now | open Task Manager
+task manager ta bondho koro | close Task Manager
+end task task manager | kill Task Manager
+go ahead and open file explorer | open File Explorer
+file explorer bondho | close File Explorer
+force close file explorer | kill File Explorer
+i want you to open settings | open Settings
+close settings | close Settings
+quit settings | close Settings
+settings bondho koro | close Settings
+force quit settings | kill Settings
+fire up firefox | open Firefox
+Close firefox. | close Firefox
+get rid of firefox | close Firefox
+firefox ta bondho koro | close Firefox
+terminate firefox | kill Firefox
+open up youtube | open YouTube
+YouTube kholo | open YouTube
+you tube ta kholo | open YouTube
+open gmail | open Gmail
+start gmail | open Gmail
+hey open gmail | open Gmail
+Open facebook. | open Facebook
+bring up facebook | open Facebook
+open facebook now | open Facebook
+please open reddit | open Reddit
+pull up reddit | open Reddit
+go ahead and open reddit | open Reddit
+can you open netflix for me | open Netflix
+switch to netflix | open Netflix
+i want you to open netflix | open Netflix
+could you open chatgpt please | open ChatGPT
+open the chatgpt app | open ChatGPT
+fire up chatgpt | open ChatGPT
+launch github | open GitHub
+open my github | open GitHub
+open up github | open GitHub
+start twitter | open X
+hey open twitter | open X
+twitter kholo | open X
+bring up linkedin | open LinkedIn
+open linkedin now | open LinkedIn
+linkedin ta kholo | open LinkedIn
+pull up whatsapp | open WhatsApp
+go ahead and open whatsapp | open WhatsApp
+close youtube | tab close YouTube
+close the youtube tab | tab close YouTube
+close YouTube | tab close YouTube
+close the YouTube tab | tab close YouTube
+close you tube | tab close YouTube
+close the you tube tab | tab close YouTube
+close gmail | tab close Gmail
+close the gmail tab | tab close Gmail
+close facebook | tab close Facebook
+close the facebook tab | tab close Facebook
+close reddit | tab close Reddit
+close the reddit tab | tab close Reddit
+close netflix | tab close Netflix
+close the netflix tab | tab close Netflix
+close chatgpt | tab close ChatGPT
+close the chatgpt tab | tab close ChatGPT
+open discrod | open Discord
+open dicord | open Discord
+open discor | open Discord
+open youtub | open YouTube
+open yotube | open YouTube
+open you to | open YouTube
+open u tube | open YouTube
+open spotfy | open Spotify
+open spotiy | open Spotify
+open crome | open Google Chrome
+open chorme | open Google Chrome
+open notpad | open Notepad
+open after affects | open Adobe After Effects 2026
+open aftereffects | open Adobe After Effects 2026
+open codecs | open Codex
+open claud | open Claude
+open clod | open Claude
+close discrod | close Discord
+close crome | close Google Chrome
+close spotifi | close Spotify
+open instagarm | open Instagram
+open facebok | open Facebook
+open redit | open Reddit
+open netflx | open Netflix
+open git hub | open GitHub
+open telegarm | open Telegram Desktop
+open stem | open Steam
+open steem | open Steam
+kill discrod | kill Discord
+open diss cord | open Discord
+open this cord | open Discord
+Open disc cord. | open Discord
+open the cord | AI
+open you too | open YouTube
+Open you tube. | open YouTube
+open chat gpt | open ChatGPT
+open chat gbt | open ChatGPT
+open whats app | open WhatsApp
+open linked in | open LinkedIn
+open face book | open Facebook
+open discord and youtube | open Discord ; open YouTube
+open discord and close chrome | open Discord ; close Google Chrome
+close discord and spotify | close Discord ; close Spotify
+open spotify, then open youtube | open Spotify ; open YouTube
+Open Discord. Open YouTube. | open Discord ; open YouTube
+close everything except discord and spotify | close all but Discord,Spotify
+close all apps but chrome | close all but Google Chrome
+close everything | close all
+close all windows | close all
+close every app except steam | close all but Steam
+close all apps apart from discord | close all but Discord
+open notepad and paint and calculator | open Notepad ; open Paint ; open Calculator
+open youtube and search for cats | search YouTube cats
+open discord and send hi to Sam | open Discord + AI
+close chrome and then open edge | close Google Chrome ; open Microsoft Edge
+open chrome and go to youtube | open YouTube @Chrome/
+open edge and open youtube and gmail | open YouTube @Edge/ ; open Gmail @Edge/
+open chrome and open discord | open Google Chrome ; open Discord
+open chrome and open youtube in edge | open Google Chrome ; open YouTube @Edge/
+discord kholo and youtube kholo | open Discord ; open YouTube
+close all browsers | close browsers
+close every browser | close browsers
+close the browsers | close browsers
+close all my browsers | close browsers
+close all the open browsers | close browsers
+kill all browsers | close browsers
+sob browser bondho koro | close browsers
+open youtube in chrome | open YouTube @Chrome/
+open youtube in edge | open YouTube @Edge/
+open youtube on firefox | open YouTube @Firefox/
+open gmail in my work profile | open Gmail @Chrome/Work
+open gmail in chrome profile work | open Gmail @Chrome/Work
+open youtube in light8bb | open YouTube @Chrome/Light8BB
+open youtube in my chrome profile called light8bb | open YouTube @Chrome/Light8BB
+open youtube in my chrome profile named Light8BB | open YouTube @Chrome/Light8BB
+open youtube in light 8 bb | open YouTube @Chrome/Light8BB
+open youtube in google chrome | open YouTube @Chrome/
+open reddit in microsoft edge | open Reddit @Edge/
+open youtube in edge personal | open YouTube @Edge/Personal
+open chrome profile light8bb | open Google Chrome @Chrome/Light8BB
+open my light8bb chrome profile | open Google Chrome @Chrome/Light8BB
+open the work profile in chrome | open Google Chrome @Chrome/Work
+open my work chrome profile | open Google Chrome @Chrome/Work
+open chrome as light8bb | open Google Chrome @Chrome/Light8BB
+open edge as personal | open Microsoft Edge @Edge/Personal
+open my other chrome profile please | open Google Chrome @Chrome/other
+open the other edge profile | open Microsoft Edge @Edge/other
+open youtube in a new tab | open YouTube
+open youtube.com in chrome | open YouTube @Chrome/
+open chrome | open Google Chrome
+open edge | open Microsoft Edge
+close this | close this
+close this window | close this
+close the front window | close this
+close the window on top | close this
+close the current window | close this
+close the active window | close this
+close this program | close this
+close it | AI
+quit this app | close this
+exit this | close this
+kill this app | kill this
+end task this app | kill this
+the front window, close it | close this
+this window, close it | close this
+the top window close it | close this
+ei app ta bondho koro | close this
+minimise this | window this min
+minimize this window | window this min
+maximise this | window this max
+make this full size | window this max
+make discord full screen | window Discord max
+full size | window this max
+make the window full size | window this max
+chrome full size | window Google Chrome max
+full size chrome | window Google Chrome max
+put discord full screen | window Discord max
+restore this window | window this restore
+hide this | window this min
+minimise discord | window Discord min
+maximize chrome | window Google Chrome max
+minimise everything | desktop
+minimize all windows | desktop
+bring discord to the front | window Discord front
+snap chrome to the left | window Google Chrome left
+move discord to the right | window Discord right
+put notepad on the left side | window Notepad left
+snap this to the right | window this right
+bring this to the front | window this front
+close the tab | tab close
+close this tab | tab close
+close tab | tab close
+close the current tab | tab close
+close the top tab | tab close
+close the open tab | tab close
+close the tab in chrome | tab close @Chrome
+close the tab on top in edge | tab close @Edge
+close the reddit tab | tab close Reddit
+close the you to tab | tab close YouTube
+close the tab with my bank | AI
+close other tabs | tab close-others
+close all other tabs | tab close-others
+close all tabs | tab close-all
+close all the tabs | tab close-all
+close the tabs | tab close-all
+open a new tab | tab new
+new tab | tab new
+open new tab | tab new
+add a tab | tab new
+add a tab in chrome | tab new @Chrome
+add tab | tab new
+add another tab | tab new
+add one more tab | tab new
+add a new tab | tab new
+add a tab please | tab new
+add a tab group | AI
+add this tab to my favourites | AI
+open a new tab in chrome | tab new @Chrome
+notun tab kholo | tab new
+tab ta bondho koro | tab close
+ei tab ta bondho koro | tab close
+next tab | tab next
+go to the next tab | tab next
+switch to the next tab | tab next
+previous tab | tab previous
+go to the previous tab | tab previous
+go to tab 3 | tab 3
+switch to tab 2 | tab 2
+go to the third tab | tab 3
+switch to the 4th tab | tab 4
+go to the first tab | tab 1
+switch to the youtube tab | tab go YouTube
+go to the gmail tab | tab go Gmail
+reopen the closed tab | tab reopen
+reopen the last tab | tab reopen
+restore the closed tab | tab reopen
+open the closed tab again | tab reopen
+reopen tab | tab reopen
+close the facebook tab please | tab close Facebook
+discord kholo | open Discord
+discord bondho koro | close Discord
+youtube kholo | open YouTube
+chrome bondho koro | close Google Chrome
+spotify chalu koro | open Spotify
+discord ta kholo plz | open Discord
+amar discord kholo | open Discord
+discord khulo | open Discord
+discord khol | open Discord
+youtube open koro | open YouTube
+discord bondho kore dao | close Discord
+chrome bondo koro | close Google Chrome
+facebook kholo | open Facebook
+notepad kholo | open Notepad
+doya kore discord kholo | open Discord
+ডিসকর্ড খোলো | open Discord
+ডিসকর্ড বন্ধ করো | close Discord
+ইউটিউব খোলো | open YouTube
+ক্রোম বন্ধ করো | close Google Chrome
+discord খোলো | open Discord
+youtube টা খোলো | open YouTube
+এই অ্যাপ টা বন্ধ করো | close this
+নতুন ট্যাব খোলো | tab new
+সব browser বন্ধ করো | close browsers
+ekhon discord kholo | open Discord
+discord ektu kholo | open Discord
+discord bondho koro na | AI
+discord ki? | AI
+discord kivabe kholbo | AI
+youtube ki kholbo | AI
+# Not orders: questions, statements, other tasks, no
+how do I close Discord | AI
+what is YouTube | AI
+write open source in Notepad | AI
+don't close Chrome | AI
+do not close discord | AI
+never open discord | AI
+how do I open youtube | AI
+what's discord | AI
+why is chrome so slow | AI
+is discord open? | ask open Discord
+is youtube down | AI
+can I close chrome? | AI
+should I close discord | AI
+tell me about youtube | AI
+explain how to close a tab | AI
+where is the close button | AI
+who made discord | AI
+when did youtube start | AI
+which browser is best | AI
+open source is great | AI
+type open youtube in the box | AI
+search youtube for cats | search YouTube cats
+search my youtube for wedding clip | search YouTube wedding clip
+search my gmail for invoice | search Gmail invoice
+search my ebay for shoes | search eBay shoes
+search my emails for wedding clip | AI
+search my mail for invoice | AI
+search my drive for invoice | AI
+search my photos on facebook | AI
+search my amazon orders for shoes | AI
+search my youtube history | AI
+google how to close discord | search Google how to close discord
+play music on youtube | AI
+send a message on discord | AI
+I opened discord yesterday | AI
+I closed chrome | AI
+you closed my discord | AI
+we should open a shop | AI
+the door is open | AI
+close the door | AI
+open the door | AI
+open your heart | AI
+open the window | AI
+shut the window | close this
+close the deal | AI
+start a timer | AI
+start writing a letter | AI
+kill the music | AI
+kill time | AI
+end the call | AI
+end the meeting | AI
+stop the music | AI
+stop it | AI
+run a test | AI
+run fast | AI
+load the dishwasher | AI
+show me how to close discord | AI
+show me the weather | AI
+open a new document in word | AI
+open the file report.docx | AI
+open report.docx | AI
+open my email from yesterday | AI
+close the gap | AI
+quit smoking | AI
+exit full screen | AI
+go to sleep | power sleep
+go to bed | AI
+switch to dark mode | AI
+switch to english | AI
+minimise the risk | AI
+restore my files | AI
+move the file to the left folder | AI
+bring me coffee | AI
+put the kettle on | AI
+close | AI
+open | AI
+quit | AI
+kill | AI
+hello there | AI
+thanks | AI
+what did you do | AI
+undo that | AI
+does chrome have a dark mode | AI
+are browsers safe | AI
+was discord open | AI
+did you close chrome | AI
+can you hear me | AI
+shut down the computer | power shutdown
+shut down my pc | power shutdown
+restart the computer | power restart
+log off | AI
+turn off the wifi | AI
+open settings and turn on dark mode | open Settings + AI
+don't open youtube | AI
+please don't close discord | AI
+never close chrome | AI
+no, close discord | AI
+discord | open Discord
+youtube | open YouTube
+chrome | open Google Chrome
+open the youtube video about cats | AI
+close all | close all
+open all | AI
+close the youtube video | AI
+open youtube and search for music | search YouTube music
+what is open source | AI
+how to open a tab | AI
+it is open | AI
+is it closed | AI
+there's a discord update | AI
+if chrome is open close it | AI
+close discord if it is open | AI
+# r33g: the brain parent's list
+close the tab that is open on top | tab close
+close the last tab | tab shut last
+close the last two tabs | tab shut end(2)
+close the last 3 tabs | tab shut end(3)
+close the two tabs on the end | tab shut end(2)
+close the top three tabs | tab shut 1,2,3
+close the first 2 tabs | tab shut 1,2
+close the last two youtube tabs | AI
+close this tab but not the window | AI
+close the tab with this page | AI
+turn off discord | close Discord
+stop discord | close Discord
+turn off all the browsers | close browsers
+quit discord completely | kill Discord
+end the task discord | kill Discord
+stop the task discord | kill Discord
+restart discord | restart Discord
+bring discord back | window Discord front
+go back to chrome | window Google Chrome front
+show me the desktop | desktop
+close the window that is open | close this
+open my light8bb profile | open Google Chrome @Chrome/Light8BB
+open chrome with the light8bb profile | open Google Chrome @Chrome/Light8BB
+open settings | open Settings
+open my downloads folder | AI
+stop it | AI
+turn off the wifi | AI
+turn off bluetooth | AI
+stop the music | AI
+is discord open | ask open Discord
+what is open | ask what
+which browsers are open | ask browsers
+how many tabs | ask tabs
+play lofi on youtube | play lofi
+look up usb cable on amazon | search Amazon usb cable
+maps to dhanmondi | search Google Maps dhanmondi
+google best pizza dhaka | search Google best pizza dhaka
+open notepad and write hello | open Notepad + AI
+open discord and message Rafi | open Discord + AI
+search cats | AI
+play minecraft with my friends tonight | AI
+open spotify and play my liked songs | open Spotify + AI
+# r33o: the parent's second probe (65), the five that failed first
+close every tab except youtube | tab close-all-but YouTube
+open youtube in the chrome i have open | open YouTube @Chrome/here
+play drake on youtube | play drake
+play lofi | play lofi
+put on some jazz | play jazz
+play the new weeknd song on spotify | play Spotify new weeknd song
+kill everything | close all
+end all tasks | close all
+close everything | close all
+shut down my pc | power shutdown
+restart the pc | power restart
+sleep | power sleep
+log out | AI
+shut down | which This PC / Space Command
+shut this thing down | AI
+go away | AI
+that's all | AI
+i told you to close discord | close Discord
+you didn't close discord | close Discord
+i said open youtube | open YouTube
+why did you close discord | AI
+don't you dare close discord | AI
+# r33o: the rest of the probe, in the same way of speaking
+close all tabs but youtube | tab close-all-but YouTube
+close all the tabs except the youtube one | tab close-all-but YouTube
+close every tab apart from gmail | tab close-all-but Gmail
+close all tabs except github | tab close-all-but GitHub
+close every tab except youtube and gmail | tab keep YouTube,Gmail
+open youtube in my open chrome | open YouTube @Chrome/here
+open youtube in this browser | open YouTube @/here
+open youtube in the one that's open | open YouTube @/here
+open youtube here | open YouTube @/here
+open gmail in this window | open Gmail @/here
+open reddit in the same window | open Reddit @/here
+open youtube in the chrome that is already running | open YouTube @Chrome/here
+open netflix in the edge i have open | open Netflix @Edge/here
+play lofi beats on youtube | play lofi beats
+play taylor swift | play taylor swift
+play arijit singh on youtube music | play YouTube Music arijit singh
+play stranger things on netflix | play Netflix stranger things
+play some drake on spotify | play Spotify drake
+play drake on soundcloud | play SoundCloud drake
+play reacher on prime video | play Prime Video reacher
+put on drake | play drake
+kill all apps | close all
+end every task | close all
+close all programs | close all
+kill discord | kill Discord
+end task steam | kill Steam
+force close chrome | kill Google Chrome
+turn off the computer | power shutdown
+reboot my laptop | power restart
+put the computer to sleep | power sleep
+sign out | AI
+shut down the computer now | power shutdown
+shut down discord | close Discord
+turn off the wifi | AI
+i told you to open spotify | open Spotify
+you still didn't close steam | close Steam
+i asked you to close the tab | tab close
+i said close all the browsers | close browsers
+why did you open youtube | AI
+don't you dare shut down my pc | AI
+close discord after i save | AI
+close the one from yesterday | AI
+close chrome except my work stuff | AI
+kill steam its frozen | kill Steam
+close the tab that is open on top | tab close
+# r33rd: talk, corrections and held-back words never close anything
+ok chat let's end the stream | AI
+stop the stream | AI
+ok let's end it here | AI
+let's end this now | AI
+close chrome, I mean edge | AI
+close discord, when I'm done | AI
+kill steam, wait | AI
+close the other tab | AI
+# r33u: the parent's calls on what the reviews left open
+log out of windows | power logout
+sign out of my pc | power logout
+log off the computer | power logout
+logout windows | power logout
+sign out of this website | AI
+turn off the camera | AI
+switch off my webcam | AI
+# r35a: private and new windows, a site in the browser though the program is installed
+open youtube in incognito | open YouTube private
+open youtube in a private window | open YouTube private
+open youtube inprivate | open YouTube private
+open youtube in incognito mode | open YouTube private
+open youtube incognito in my work profile | open YouTube @Chrome/Work private
+open a private window | AI
+open an incognito window | AI
+open chrome incognito | open Google Chrome @Chrome/ private
+open chrome incognito and go to youtube | open YouTube @Chrome/ private
+open chrome in incognito and go to youtube and gmail | open YouTube @Chrome/ private ; open Gmail @Chrome/ private
+open a new chrome window and go to youtube and gmail | open YouTube @Chrome/ window ; open Gmail @Chrome/
+open chrome work profile and go to youtube and gmail | open YouTube @Chrome/Work ; open Gmail @Chrome/Work
+open edge and go to youtube and write a nice comment | open YouTube @Edge/ + AI
+open a private window in edge | open Microsoft Edge @Edge/ private
+what is incognito mode | AI
+how do i open a private window | AI
+close the incognito window | AI
+turn off private mode | AI
+open youtube in a new window | open YouTube window
+open gmail in a new chrome window | open Gmail @Chrome/ window
+open youtube in a new tab | open YouTube
+why did youtube open in a new window | AI
+move youtube to a new window | AI
+open discord in the browser | open Discord web
+open discord in my browser | open Discord web
+open discord in chrome | open Discord web @Chrome/
+open spotify on the web | open Spotify web
+open discord | open Discord
+open notepad in the browser | AI
+open discord in the background | AI
+# r35a: tabs by place, several tabs, vague tabs
+close all tabs except the second one | tab keep 2
+close all tabs except the first two | tab keep 1,2
+close all tabs except this and the mail | tab keep this,mail
+close the tabs to the right | tab shut right
+close the tabs on the left | tab shut left
+close the tabs about cats | tab shut cats
+close tab 3 | tab shut 3
+close the third tab | tab shut 3
+go back a tab | tab previous
+open the tab i had before | tab reopen
+mute the tab | AI
+unmute this tab | AI
+close a few tabs | say
+close some of the tabs | say
+close tabs i havent used | say
+close chrome but keep my tabs | say
+how do i close tabs to the right | AI
+why are there so many tabs | AI
+keep my tabs | AI
+go back a page | AI
+close the tab | tab close
+# r35a: no dead ends
+open light8bb | open Google Chrome @Chrome/Light8BB
+play the office on netflix | play Netflix the office
+turn it off and on again discord | restart Discord
+turn discord off and on again | restart Discord
+log me out | which This PC / a website
+sleep mode | power sleep
+put the pc in sleep mode | power sleep
+quit all | close all
+boot up obs | open OBS Studio
+restart | which This PC / Space Command
+turn off and on the lights | AI
+log me in | AI
+what is sleep mode | AI
+restart the song | AI
+boot camp | AI
+close every reddit tab | tab shut Reddit
+close all the youtube tabs | tab shut YouTube
+close tabs 2 and 3 | tab shut 2,3
+# r35o: one order, so the numbers are of the same strip (a second order would close what was tab 4)
+close tab 2 and tab 3 | tab shut 2,3
+close tab 2 and the last one | tab shut 2,last
+close the first tab | tab shut 1
+close tab one | tab shut 1
+close the old tabs | say
+close the tabs i dont need | say
+close spotify but keep discord | AI
+open the discord website | open Discord web
+search youtube for lofi and open the first result | play lofi
+search youtube for cats and play the first video | play cats
+open youtube and play the first video | open YouTube ; play first
+play the first video | play first
+open the first result | play first
+search google for cats and open the first result | search Google cats + AI
+open the first folder | AI
+play the first song in my playlist | AI
+search youtube | say
+search youtube and open the first result | say
+# r35m: a private or a new window with a place: never a tab of a normal window
+open youtube here in incognito | open YouTube @/here private
+open youtube in a private window here | open YouTube @/here private
+open youtube in incognito here | open YouTube @/here private
+open youtube in this chrome in incognito | open YouTube @Chrome/here private
+open youtube in incognito in this chrome | open YouTube @Chrome/here private
+open youtube in incognito in the chrome i have open | open YouTube @Chrome/here private
+open youtube in the chrome i have open in incognito | open YouTube @Chrome/here private
+open youtube in a private window in my work profile | open YouTube @Chrome/Work private
+open youtube in incognito in my work profile | open YouTube @Chrome/Work private
+open youtube in my work profile in incognito | open YouTube @Chrome/Work private
+open youtube in a private window in edge | open YouTube @Edge/ private
+open youtube in edge in a private window | open YouTube @Edge/ private
+open youtube inprivate in edge | open YouTube @Edge/ private
+open youtube in firefox private | open YouTube @Firefox/ private
+open youtube in a new window here | open YouTube @/here window
+open youtube in a new window in this chrome | open YouTube @Chrome/here window
+open youtube in the chrome i have open in a new window | open YouTube @Chrome/here window
+open youtube in a new window in my work profile | open YouTube @Chrome/Work window
+open youtube in a new edge window | open YouTube @Edge/ window
+open youtube in edge in a new window | open YouTube @Edge/ window
+open chrome work in incognito | open Google Chrome @Chrome/Work private
+open edge in a private window and go to youtube | open YouTube @Edge/ private

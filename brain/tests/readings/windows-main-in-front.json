@@ -1,0 +1,21 @@
+{
+ "about": "our main window in front, the chat behind it. Taken out by the script, as Hands does for the app that started it: []",
+ "reply": {
+  "windows": [
+   {
+    "window": 328386,
+    "title": "Chat I | Chats - Profile 1 - Microsoft​ Edge",
+    "program": "c:\\program files (x86)\\microsoft\\edge\\application\\msedge.exe",
+    "front": false,
+    "administrator": false,
+    "area": [
+     127,
+     40,
+     1113,
+     833
+    ],
+    "ours": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+# r36r: names as speech models write them, and traps that must stay as they are. wording | expected, as in SPEC.md.
+# The first 60 name something that is there; the last 40 do not.
+open oh bee ess | open OBS Studio
+close oh bee ess | close OBS Studio
+start telly gram | open Telegram Desktop
+open telly gram desktop | open Telegram Desktop
+open get hub | open GitHub
+open the get hub site | open GitHub
+open pin interest | open Pinterest
+open you tube | open YouTube
+open note pad | open Notepad
+close note pad | close Notepad
+open disk cord | open Discord
+close disk cord | close Discord
+open spot if eye | open Spotify
+open spot a fly | open Spotify
+open fire fox | open Firefox
+close fire fox | close Firefox
+open file explore her | open File Explorer
+open task man ager | open Task Manager
+open code ex | open Codex
+open clawed | open Claude
+open after affects | open Adobe After Effects 2026
+open vis you all studio code | open Visual Studio Code
+open what's app | open WhatsApp
+open insta gram | open Instagram
+open face book | open Facebook
+open linked in | open LinkedIn
+open red it | open Reddit
+open net flicks | open Netflix
+open wiki pedia | open Wikipedia
+open chat gee pee tee | open ChatGPT
+open gee mail | open Gmail
+open sound cloud | open SoundCloud
+open tick tock | open TikTok
+open dis knee plus | open Disney Plus
+open goo gull maps | open Google Maps
+open you tube music | open YouTube Music
+open micro soft edge | open Microsoft Edge
+open pay pal | open PayPal
+open drop box | open Dropbox
+open fig ma | open Figma
+open can va | open Canva
+open no shun | open Notion
+open tell a gram | open Telegram Desktop
+open o b s | open OBS Studio
+launch oh bee ess studio | open OBS Studio
+kill oh bee ess | kill OBS Studio
+minimise note pad | window Notepad min
+switch to disk cord | window Discord front
+open spot ify | open Spotify
+fire up after effects | open Adobe After Effects 2026
+open the telly gram app | open Telegram Desktop
+open twitch tv | open Twitch
+open fire fox please | open Firefox
+search you tube for lofi | search YouTube lofi
+search get hub for rust parser | search GitHub rust parser
+open a stream | AI
+open steam please | open Steam
+close the note pad app | close Notepad
+open calcu later | open Calculator
+open set tings | open Settings
+note pad thai recipe | AI
+sea the view | AI
+i see the sea | AI
+oh be quiet | AI
+the red it was too bright | AI
+tell a gram of salt is enough | AI
+spot a fly on the wall | AI
+what is a cloud | AI
+my blue tooth hurts | AI
+the sum rises in the east | AI
+remind me tumor ow | AI
+face book shelf ideas | AI
+the code ex boyfriend | AI
+get hub caps for my car | AI
+fire fox in the forest | AI
+pin interest rates today | AI
+a disk cord for my pc | AI
+paint the wall blue | AI
+chrome plated bumper | AI
+edge of the table | AI
+slack off today | AI
+see you later | AI
+why are you slow | AI
+oh no | AI
+i owe you one | AI
+are you there | AI
+tea and biscuits | AI
+a b c d song | AI
+you are awesome | AI
+x marks the spot | AI
+en route to the office | AI
+see the light | AI
+sat a light dish | AI
+whats up | AI
+open vee ell see | AI
+note the pad number | AI
+open sea | AI
+are you sure | AI
+see sharp tutorial | AI
+the cloud is grey | AI

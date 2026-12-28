@@ -1,0 +1,15 @@
+{
+  "bundle": {
+    "resources": {
+      "../LICENSE": "LICENSE.txt",
+      "../THIRD-PARTY.md": "THIRD-PARTY.md",
+      "../THIRD-PARTY-LICENSES.txt": "THIRD-PARTY-LICENSES.txt",
+      "../target/x86_64-pc-windows-gnullvm/release/sc-hands.exe": "sc-hands.exe",
+      "../target/x86_64-pc-windows-gnullvm/release/WebView2Loader.dll": "WebView2Loader.dll",
+      "../target/x86_64-pc-windows-gnullvm/release/onnxruntime.dll": "onnxruntime.dll",
+      "../target/x86_64-pc-windows-gnullvm/release/onnxruntime_providers_shared.dll": "onnxruntime_providers_shared.dll",
+      "../target/x86_64-pc-windows-gnullvm/release/sherpa-onnx-c-api.dll": "sherpa-onnx-c-api.dll",
+      "../target/x86_64-pc-windows-gnullvm/release/sherpa-onnx-cxx-api.dll": "sherpa-onnx-cxx-api.dll"
+    }
+  }
+}

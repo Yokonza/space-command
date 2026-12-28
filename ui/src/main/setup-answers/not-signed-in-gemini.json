@@ -1,0 +1,127 @@
+{
+  "found": [
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": "claude-code:haiku",
+      "quick": "claude-code:haiku"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "kind": "account",
+      "installed": true,
+      "state": "ready",
+      "models": [
+        {
+          "id": "gemini-cli",
+          "name": "Its own default"
+        },
+        {
+          "id": "gemini-cli:flash",
+          "name": "flash"
+        },
+        {
+          "id": "gemini-cli:pro",
+          "name": "pro"
+        }
+      ],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "kimi-code",
+      "name": "Kimi Code",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "kind": "local",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "llama-cpp",
+      "name": "llama.cpp",
+      "kind": "local",
+      "installed": true,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "kind": "local",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    }
+  ],
+  "setup": {
+    "id": "gemini-cli",
+    "model": null,
+    "role": "brain"
+  },
+  "events": [
+    {
+      "ms": 0,
+      "event": {
+        "id": "gemini-cli",
+        "step": "find",
+        "say": "Looking for Gemini CLI on this PC."
+      }
+    },
+    {
+      "ms": 0,
+      "event": {
+        "id": "gemini-cli",
+        "step": "test",
+        "say": "Asking Gemini CLI one short question."
+      }
+    }
+  ],
+  "ms": 200,
+  "answer": {
+    "ok": false,
+    "state": "sign_in",
+    "say": "Setup could not be completed. Gemini CLI needs you to sign in. Do that in the window that opened, then set it up again.",
+    "can": "sign_in"
+  }
+}

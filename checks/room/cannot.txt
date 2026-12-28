@@ -1,0 +1,9 @@
+# Tests that cannot run in the test room, as "whole test name: reason. Instead ...". They are left out there and named in
+# every run. "Instead" is what the room does prove of the same path; the rest needs a real PC before each release.
+system_apps::win::real::clock_timer_and_stopwatch: Clock is a Store app, and the room has none. Instead a_running_timer_ticking_is_not_a_new_row and two_timers_in_the_state_is_a_question (lib) check its rules; its pages need a real PC
+system_apps::win::real::clock_alarm: Clock is a Store app, and the room has none. Instead settings_read_and_switch_pages (desktop) changes pages in a Store app; setting an alarm needs a real PC
+system_apps::win::real::calculator: Calculator is a Store app, and the room has none. Instead writes_saves_and_proves_it (act) presses and reads the result back; its keys need a real PC
+system_apps::win::real::notepad: Notepad is a Store app, and the room has none. Instead a_thousand_characters_arrive_exactly (act) writes into the same kind of box; the new note needs a real PC
+calculator: Calculator is a Store app, and the room has none. Instead settings_read_and_switch_pages (desktop) reads and presses in a Store app
+paint: Paint is a Store app, and the room has none. Instead a_whole_chess_game_by_mouse (chess) works on a picture; the test itself only reads Paint's buttons
+finds_and_clicks_a_painted_save_word: the room has no OCR language. Instead words_far_apart_on_one_line_are_separate_texts (lib) checks how words are joined; reading a picture needs a real PC

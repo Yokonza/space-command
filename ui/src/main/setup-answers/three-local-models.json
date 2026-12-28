@@ -1,0 +1,146 @@
+{
+  "found": [
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": "claude-code:haiku",
+      "quick": "claude-code:haiku"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "kimi-code",
+      "name": "Kimi Code",
+      "kind": "account",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "kind": "local",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "llama-cpp",
+      "name": "llama.cpp",
+      "kind": "local",
+      "installed": true,
+      "state": "stopped",
+      "models": [
+        {
+          "id": "file:C:\\Users\\you\\.lmstudio\\models\\me\\large\\large.gguf",
+          "name": "large",
+          "size": 72
+        },
+        {
+          "id": "file:C:\\Users\\you\\.lmstudio\\models\\me\\middle\\middle.gguf",
+          "name": "middle",
+          "size": 72
+        },
+        {
+          "id": "file:C:\\Users\\you\\.lmstudio\\models\\me\\small\\small.gguf",
+          "name": "small",
+          "size": 72
+        }
+      ],
+      "model": null,
+      "quick": null
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "kind": "local",
+      "installed": false,
+      "state": "missing",
+      "models": [],
+      "model": null,
+      "quick": null
+    }
+  ],
+  "setup": {
+    "id": "llama-cpp",
+    "model": null,
+    "role": "brain"
+  },
+  "events": [
+    {
+      "ms": 0,
+      "event": {
+        "id": "llama-cpp",
+        "step": "find",
+        "say": "Looking for llama.cpp on this PC."
+      }
+    },
+    {
+      "ms": 1019,
+      "event": {
+        "id": "llama-cpp",
+        "step": "start",
+        "say": "Starting small. The first time takes a minute."
+      }
+    },
+    {
+      "ms": 1019,
+      "event": {
+        "id": "llama-cpp",
+        "step": "test",
+        "say": "Asking llama.cpp one short question."
+      }
+    },
+    {
+      "ms": 1552,
+      "event": {
+        "id": "llama-cpp",
+        "step": "done",
+        "say": "llama.cpp thinks for you now, with small."
+      }
+    }
+  ],
+  "ms": 1552,
+  "answer": {
+    "ok": true,
+    "state": "running",
+    "say": "llama.cpp thinks for you now, with small.",
+    "can": ""
+  }
+}

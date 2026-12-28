@@ -1,0 +1,504 @@
+# Orders by writers who had not seen the reader (B1b). Counted before any repair: 42, 50, 50, 57, 51, 56 of 60, then 91 and 89 of 100.
+shut down the pc in 20 minutes | 20m shut down the pc
+hey can you turn the computer off in half an hour please | 30m shut down the pc
+in an hour and a half put the pc to sleep | 90m sleep the pc
+restart my computer at 11 pm | 23:00 restart the pc
+at quarter past ten lock the computer | 22:15 lock the pc
+mute the sound for five minutes i'm on the phone | now mute + 5m unmute
+kill the wifi for an hour | now turn off wifi + 60m turn on wifi
+could you shut the pc down at midnight | 24:00 shut down the pc
+turn this thing off at 7 tomorrow morning | 31:00 shut down the pc
+forget about the shutdown i still need the pc | cancel shut down the pc
+how long until the computer turns off | left shut down the pc
+cancel that restart please | cancel restart the pc
+when is the pc going to restart | left restart the pc
+pause the music in 15 mins | 15m pause the music
+open spotify at 9 | 21:00 open spotify
+give me 45 more minutes and then shut down the computer | 45m shut down the pc
+night light on at half past nine | 21:30 turn on night light
+set the volume to 20 in ten minutes | 10m volume 20
+open chrome and turn the volume up | now open chrome + now volume up
+close discord and steam and then lock the pc | now close discord + now close steam + now lock the pc
+turn off bluetooth and wifi | now turn off bluetooth + now turn off wifi
+pause the music and set brightness to 30 | now pause the music + now brightness 30
+mute it now and shut down the pc in an hour | now mute + 60m shut down the pc
+can you open notepad and the calculator for me | now open notepad + now open calculator
+in ten minutes close chrome and put the computer to sleep | 10m close chrome + 10m sleep the pc
+next song and make it a bit louder | now next song + now volume up
+night light on brightness down and open youtube please | now turn on night light + now brightness down + now open youtube
+close telegram and restart the pc at 10:30 pm tonight both of them | 22:30 close telegram + 22:30 restart the pc
+unmute and put the volume at 45 | now unmute + now volume 45
+open steam turn on bluetooth and close edge | now open steam + now turn on bluetooth + now close edge
+open chrome no wait open edge | now open edge
+shut down the pc in 10 minutes sorry i mean 30 minutes | 30m shut down the pc
+volume to 50 actually make that 35 | now volume 35
+restart the computer no don't restart just lock it | now lock the pc
+turn off the wifi oh no i meant bluetooth | now turn off bluetooth
+close spotify um no discord close discord | now close discord
+put the pc to sleep at 10 no at 11 tonight | 23:00 sleep the pc
+turn the brightness up wait no down it's way too bright | now brightness down
+২০ মিনিট পর পিসি বন্ধ করো | 20m shut down the pc
+ভলিউম একটু কমাও তো | now volume down
+ক্রোম খুলে দাও | now open chrome
+pc ta restart dao | now restart the pc
+10 minute por gaan ta pause koro | 10m pause the music
+आवाज़ थोड़ी बढ़ा दो | now volume up
+आधे घंटे बाद कंप्यूटर बंद कर देना | 30m shut down the pc
+bhai wifi band kar do | now turn off wifi
+raat 11 baje pc ko restart kar dena | 23:00 restart the pc
+apaga el ordenador en 15 minutos por favor | 15m shut down the pc
+sube el volumen y abre spotify | now volume up + now open spotify
+bloquea la compu | now lock the pc
+fahr den pc bitte um 23 uhr runter | 23:00 shut down the pc
+mach mal bluetooth an | now turn on bluetooth
+don't turn off the pc | nothing
+why does my computer restart so often | nothing
+i was listening to spotify all day yesterday | nothing
+i told my brother to shut down his computer at ten | nothing
+mom can you turn down the brightness on your phone | nothing
+is chrome better than edge | nothing
+পিসি বন্ধ করো না | nothing
+no cierres discord | nothing
+turn the computer off in 45 minutes please | 45m shut down the pc
+can you shut down my pc at half past eleven tonight | 23:30 shut down the pc
+restart the computer at 3 am | 27:00 restart the pc
+mute for 20 minutes i'm on the phone | now mute + 20m unmute
+hey could you lock my computer in five minutes | 5m lock the pc
+pause the music for ten minutes | now pause the music + 10m play the music
+at quarter to ten turn on the night light | 21:45 turn on night light
+i'm going to bed so switch the pc off in half an hour | 30m shut down the pc
+open spotify tomorrow at 7 in the morning | 31:00 open spotify
+turn the wifi off for an hour the kids need to do homework | now turn off wifi + 60m turn on wifi
+shut everything down at midnight | 24:00 shut down the pc
+never mind cancel the shutdown | cancel shut down the pc
+actually don't restart anymore call off that restart | cancel restart the pc
+how long until the computer shuts down | left shut down the pc
+how much time is left before it restarts | left restart the pc
+close steam at 10 pm sharp | 22:00 close steam
+set the volume to 15 in 25 mins | 25m volume 15
+open chrome and turn the volume up a bit | now open chrome + now volume up
+turn on bluetooth and play some music | now turn on bluetooth + now play the music
+set brightness to 30 and switch on night light please | now brightness 30 + now turn on night light
+in ten minutes close chrome and shut down the computer | 10m close chrome + 10m shut down the pc
+skip this song and turn it down | now next song + now volume down
+open notepad and the calculator for me would you | now open notepad + now open calculator
+mute the sound now and restart the pc in 15 minutes | now mute + 15m restart the pc
+volume to 50 brightness to 80 and open youtube | now volume 50 + now brightness 80 + now open youtube
+pause the music then put the computer to sleep | now pause the music + now sleep the pc
+at 11 pm turn off the wifi and the bluetooth | 23:00 turn off wifi + 23:00 turn off bluetooth
+kill telegram dim the screen and shut the pc down an hour from now | now kill telegram + now brightness down + 60m shut down the pc
+open edge no wait open chrome | now open chrome
+shut down in 10 minutes uh no make that 20 minutes | 20m shut down the pc
+set the volume to 60 sorry i meant 40 | now volume 40
+restart the pc actually no just lock it | now lock the pc
+turn off the wifi i mean the bluetooth | now turn off bluetooth
+turn the pc off at ten no at eleven tonight | 23:00 shut down the pc
+make it louder no sorry quieter | now volume down
+close spotify hmm no leave spotify open close discord instead | now close discord
+পিসিটা বন্ধ করে দাও | now shut down the pc
+দশ মিনিট পরে কম্পিউটার রিস্টার্ট করো | 10m restart the pc
+gaan ta ektu bondho koro | now pause the music
+volume ta ektu barao to | now volume up
+कंप्यूटर बीस मिनट बाद बंद कर दो | 20m shut down the pc
+आवाज़ थोड़ी कम करो | now volume down
+bhai chrome khol do | now open chrome
+agla gaana chalao yaar | now next song
+apaga el ordenador en media hora por favor | 30m shut down the pc
+sube un poco el volumen | now volume up
+abre spotify y baja el brillo | now open spotify + now brightness down
+fahr den rechner um 23 uhr runter | 23:00 shut down the pc
+mach mal bitte bluetooth an | now turn on bluetooth
+stell die lautstärke auf 25 | now volume 25
+don't shut down the computer i'm still working | nothing
+why does my pc restart so often | nothing
+i closed chrome already | nothing
+mum can you turn the volume down on your tv | nothing
+what does night light actually do | nothing
+পিসি বন্ধ কোরো না | nothing
+no apagues el ordenador todavía | nothing
+der computer ist gestern einfach ausgegangen | nothing
+shut the computer down in 45 minutes please | 45m shut down the pc
+can you turn off my pc in half an hour | 30m shut down the pc
+in about ten minutes put the computer to sleep | 10m sleep the pc
+restart in 5 mins i'm just saving my stuff | 5m restart the pc
+give it an hour and then switch the pc off | 60m shut down the pc
+lock my screen in two minutes would you | 2m lock the pc
+turn the pc off at 11 pm | 23:00 shut down the pc
+at half past ten tonight pause my music | 22:30 pause the music
+hey could you reboot this thing at midnight | 24:00 restart the pc
+open spotify at 7 tomorrow morning | 31:00 open spotify
+night light on at 9 30 | 21:30 turn on night light
+shutdown at quarter to twelve tonight | 23:45 shut down the pc
+mute for 10 minutes i've got a phone call | now mute + 10m unmute
+switch the wifi off for an hour so the kids go to bed | now turn off wifi + 60m turn on wifi
+pause the song for five minutes someone's at the door | now pause the music + 5m play the music
+actually don't shut down anymore i'm still working | cancel shut down the pc
+how long till the computer turns itself off | left shut down the pc
+close discord and steam then lock the pc | now close discord + now close steam + now lock the pc
+dim the screen a little and put night light on dear | now brightness down + now turn on night light
+volume to 25 and skip this song | now volume 25 + now next song
+pause the music and open the calculator i need to work something out | now pause the music + now open calculator
+open telegram, open edge and set brightness to 70 | now open telegram + now open edge + now brightness 70
+unmute and put the volume at 40 percent | now unmute + now volume 40
+close chrome now and shut down in 20 minutes | now close chrome + 20m shut down the pc
+in 15 minutes pause the music and lock the computer | 15m pause the music + 15m lock the pc
+kill the wifi and at 10 pm put the pc to sleep | now turn off wifi + 22:00 sleep the pc
+fire up steam and discord and mute me in half an hour | now open steam + now open discord + 30m mute
+shut down in 10 minutes sorry i mean 20 minutes | 20m shut down the pc
+set the volume to 50 uh no make that 30 | now volume 30
+turn off bluetooth oh sorry i meant the wifi | now turn off wifi
+turn the pc off at 10 pm no hang on 11 pm | 23:00 shut down the pc
+brightness up no no i mean down it's way too bright | now brightness down
+close spotify er wait not spotify close telegram | now close telegram
+দশ মিনিট পর কম্পিউটার বন্ধ করো | 10m shut down the pc
+sound ta ektu komao to | now volume down
+bhai chrome ta open koro | now open chrome
+गाना रोक दो | now pause the music
+आवाज़ थोड़ी बढ़ा दो प्लीज़ | now volume up
+computer ko aadhe ghante baad band kar dena | 30m shut down the pc
+yaar bluetooth on kar do | now turn on bluetooth
+sube el volumen un poco | now volume up
+abre youtube y pon el brillo al 60 | now open youtube + now brightness 60
+mach mal bitte den rechner in einer stunde aus | 60m shut down the pc
+nächstes lied bitte | now next song
+starte den computer um 23 uhr neu | 23:00 restart the pc
+don't turn the wifi off i'm in the middle of a download | nothing
+i closed discord an hour ago and it still pings me | nothing
+mum can you turn the volume down on your phone please | nothing
+পিসি বন্ধ কোরো না আমি কাজ করছি | nothing
+gaana band mat karna mujhe pasand hai | nothing
+gestern hat sich der rechner einfach von selbst ausgeschaltet | nothing
+can you turn off the pc in an hour and a half | 90m shut down the pc
+in twenty minutes put the laptop to sleep | 20m sleep the pc
+restart in 5 mins i just need to save this | 5m restart the pc
+i'm heading out soon so lock my computer in two minutes | 2m lock the pc
+switch the pc off at half past eleven tonight | 23:30 shut down the pc
+at 10 pm turn the night light on would you | 22:00 turn on night light
+turn yourself off at midnight | 24:00 shut down the pc
+reboot the machine tomorrow at 6 am | 30:00 restart the pc
+open spotify at 7:15 tomorrow morning | 31:15 open spotify
+pause the music at quarter to ten | 21:45 pause the music
+mute for 15 minutes i've got a phone call | now mute + 15m unmute
+kill the wifi for half an hour so i can concentrate | now turn off wifi + 30m turn on wifi
+pause the song for 3 minutes someone's at the door | now pause the music + 3m play the music
+call off that restart please | cancel restart the pc
+how long have i got before the computer shuts down | left shut down the pc
+when is it going to restart | left restart the pc
+turn on bluetooth and play some music dear | now turn on bluetooth + now play the music
+set brightness to 35 and put the night light on | now brightness 35 + now turn on night light
+skip this one and make it louder | now next song + now volume up
+fire up telegram and notepad for me | now open telegram + now open notepad
+mute the sound now and shut down in ten minutes | now mute + 10m shut down the pc
+volume to 20 dim the screen and open youtube | now volume 20 + now brightness down + now open youtube
+at 11 pm pause the music and put the computer to sleep | 23:00 pause the music + 23:00 sleep the pc
+wifi off bluetooth off thanks | now turn off wifi + now turn off bluetooth
+in half an hour close steam and restart the pc | 30m close steam + 30m restart the pc
+unmute it and put the volume at 60 | now unmute + now volume 60
+shut down in 10 minutes uh no make that 30 minutes | 30m shut down the pc
+set the volume to 50 sorry i meant 15 | now volume 15
+restart the computer hmm no actually just lock it | now lock the pc
+turn off the wifi oh no i mean the bluetooth | now turn off bluetooth
+put the pc to sleep at ten no eleven tonight | 23:00 sleep the pc
+turn the brightness up wait no down it's hurting my eyes | now brightness down
+close spotify actually no leave it open just pause the music | now pause the music
+কম্পিউটারটা বন্ধ করে দাও | now shut down the pc
+বিশ মিনিট পরে পিসি রিস্টার্ট করো | 20m restart the pc
+bhai chrome ta open koro ar wifi on kore dao | now open chrome + now turn on wifi
+दस मिनट बाद कंप्यूटर बंद कर देना | 10m shut down the pc
+gaana rok do yaar | now pause the music
+aadhe ghante baad laptop ko sleep pe daal dena | 30m sleep the pc
+apaga el ordenador en una hora por favor | 60m shut down the pc
+sube el brillo un poco que no veo nada | now brightness up
+oye pon la siguiente canción | now next song
+mach bitte den ton aus | now mute
+öffne mal den taschenrechner | now open calculator
+please don't turn the computer off i'm downloading something | nothing
+why does my laptop restart so often | nothing
+i closed discord like an hour ago | nothing
+mum can you turn the volume down on your tv please | nothing
+wifi off koro na ami kaj korchi | nothing
+कल रात कंप्यूटर अपने आप बंद हो गया था | nothing
+no cierres spotify todavía | nothing
+shut down the computer in 45 minutes | 45m shut down the pc
+can you put the pc to sleep in half an hour please | 30m sleep the pc
+restart my laptop at 11 pm | 23:00 restart the pc
+yo mute it for like 10 mins | now mute + 10m unmute
+lock the screen in 2 minutes i'm gonna grab some tea | 2m lock the pc
+at 9:30 open spotify for me | 21:30 open spotify
+wake me with some music at 7 tomorrow morning just hit play then | 31:00 play the music
+turn the wifi off at midnight | 24:00 turn off wifi
+in an hour and a half turn on the night light | 90m turn on night light
+pause the music for five minutes | now pause the music + 5m play the music
+actually can you cancel that shutdown | cancel shut down the pc
+how long till the computer shuts off | left shut down the pc
+never mind the restart, call it off | cancel restart the pc
+how many minutes left before it restarts | left restart the pc
+could you shut everything down at quarter past ten tonight dear | 22:15 shut down the pc
+turn bluetooth off for an hour | now turn off bluetooth + 60m turn on bluetooth
+close steam in twenty minutes so i actually do my homework | 20m close steam
+set the brightness to 20 at 10 | 22:00 brightness 20
+mute the sound and lock the pc | now mute + now lock the pc
+hey close discord then open notepad | now close discord + now open notepad
+turn on wifi turn on bluetooth and open spotify | now turn on wifi + now turn on bluetooth + now open spotify
+lower the brightness and switch night light on it's hurting my eyes | now brightness down + now turn on night light
+pause this and open the calculator real quick | now pause the music + now open calculator
+in 15 minutes close chrome and shut down | 15m close chrome + 15m shut down the pc
+open youtube and put the volume at 60 | now open youtube + now volume 60
+skip this song and make it louder | now next song + now volume up
+mute now and unmute in 3 minutes | now mute + 3m unmute
+at 11 close telegram close steam and sleep the computer | 23:00 close telegram + 23:00 close steam + 23:00 sleep the pc
+open edge now and restart the pc in an hour | now open edge + 60m restart the pc
+open chrome no wait open edge instead | now open edge
+set volume to 50 sorry make that 35 | now volume 35
+shut down the pc in 10 minutes uh actually make it 20 | 20m shut down the pc
+restart it, no, just put it to sleep | now sleep the pc
+brightness up, scratch that, brightness down | now brightness down
+lock the computer at 9 or no at half nine | 21:30 lock the pc
+open spotify hmm not spotify open youtube | now open youtube
+১০ মিনিট পরে পিসি বন্ধ করে দিও | 10m shut down the pc
+ক্রোম খোলো | now open chrome
+gaan ta pause koro please | now pause the music
+ar ekta gaan dao next e jao | now next song
+ada ghonta pore computer ta sleep e pathao | 30m sleep the pc
+आवाज़ बंद कर दो | now mute
+रात 11 बजे कंप्यूटर बंद कर देना | 23:00 shut down the pc
+brightness thoda badha do yaar | now brightness up
+wifi band karo | now turn off wifi
+sube el volumen por favor | now volume up
+apaga el ordenador en 20 minutos | 20m shut down the pc
+mach bitte Spotify auf | now open spotify
+starte den Rechner in einer Stunde neu | 60m restart the pc
+did you turn off the wifi earlier | nothing
+my brother always restarts his pc in the middle of a game | nothing
+mum can you mute the telly | nothing
+is bluetooth even on right now | nothing
+রিস্টার্ট করো না এখন | nothing
+Rahul tum laptop band kar do | nothing
+ich habe gestern Steam geschlossen | nothing
+can you put my pc to sleep in half an hour please | 30m sleep the pc
+restart in ten minutes | 10m restart the pc
+in 2 hours turn the wifi off | 120m turn off wifi
+lock the computer after five minutes | 5m lock the pc
+pause the music in 20 mins im gonna doze off | 20m pause the music
+shut it down at 11 pm | 23:00 shut down the pc
+turn on night light at 9 | 21:00 turn on night light
+at quarter past ten tonight close steam | 22:15 close steam
+please shut the pc off at midnight | 24:00 shut down the pc
+open spotify tomorrow morning at 7 | 31:00 open spotify
+set the brightness to 20 at 10:30 | 22:30 brightness 20
+mute for 15 minutes | now mute + 15m unmute
+could you turn bluetooth off for an hour | now turn off bluetooth + 60m turn on bluetooth
+pause it for like 3 mins | now pause the music + 3m play the music
+actually dont shut down anymore, cancel that shutdown | cancel shut down the pc
+call off the restart thats scheduled | cancel restart the pc
+how much time is left before the computer shuts down | left shut down the pc
+close discord and open chrome | now close discord + now open chrome
+mute the sound and lower the brightness to 30 | now mute + now brightness 30
+hey could you open notepad and the calculator for me | now open notepad + now open calculator
+turn off wifi turn on bluetooth and play some music | now turn off wifi + now turn on bluetooth + now play the music
+open youtube and turn the volume up | now open youtube + now volume up
+in 10 minutes close chrome and lock the pc | 10m close chrome + 10m lock the pc
+pause the music now and shut down in an hour | now pause the music + 60m shut down the pc
+skip this song and make it a bit louder | now next song + now volume up
+night light on and brightness down please my eyes hurt | now turn on night light + now brightness down
+at 11 close spotify close steam and put the computer to sleep | 23:00 close spotify + 23:00 close steam + 23:00 sleep the pc
+open telegram then after 30 minutes close it | now open telegram + 30m close telegram
+set volume to 60 and open edge | now volume 60 + now open edge
+set the volume to 80 sorry i meant 40 | now volume 40
+shut down in 20 minutes actually make it 40 | 40m shut down the pc
+turn the brightness up no down | now brightness down
+restart the pc uh no just put it to sleep | now sleep the pc
+close spotify i mean discord | now close discord
+lock it at 10 no scratch that at 11 | 23:00 lock the pc
+turn off the wifi hmm not the wifi the bluetooth | now turn off bluetooth
+ভলিউম একটু কমাও | now volume down
+১০ মিনিট পরে কম্পিউটার বন্ধ করে দাও | 10m shut down the pc
+ক্রোম খোলো তো | now open chrome
+gaan ta pause koro | now pause the music
+ami ghumate jacchi, adha ghonta pore pc ta off kore dio | 30m shut down the pc
+brightness ta 50 kore dao | now brightness 50
+agla gaana lagao | now next song
+wifi band kar do yaar | now turn off wifi
+apaga el ordenador en quince minutos | 15m shut down the pc
+mach bitte spotify auf | now open spotify
+starte den computer in einer stunde neu | 60m restart the pc
+don't shut down the computer | nothing
+why does my pc restart by itself sometimes | nothing
+i already closed chrome earlier | nothing
+tell rahim to turn off his wifi | nothing
+ভলিউম বাড়িও না | nothing
+kya tumne kabhi spotify use kiya hai | nothing
+mi hermano siempre apaga el ordenador a las diez | nothing
+is the bluetooth on right now | nothing
+shut down the pc in 45 minutes | 45m shut down the pc
+can you turn the computer off in an hour please | 60m shut down the pc
+put the pc to sleep in half an hour | 30m sleep the pc
+mute for 10 minutes | now mute + 10m unmute
+hey could you lock the computer in like five minutes | 5m lock the pc
+shutdown at midnight tonight | 24:00 shut down the pc
+pause the video in 2 minutes | 2m pause the music
+close steam in twenty minutes my kid needs to stop | 20m close steam
+turn the volume down to 15 at 10pm | 22:00 volume 15
+at 9:30 switch on the night light | 21:30 turn on night light
+turn off wifi for an hour so i can study | now turn off wifi + 60m turn on wifi
+in an hour and a half shut it all down | 90m shut down the pc
+set brightness to 20 at eleven thirty | 23:30 brightness 20
+pls restart in 15 mins | 15m restart the pc
+I want the computer to go to sleep at 1 am | 25:00 sleep the pc
+turn bluetooth off after 40 minutes | 40m turn off bluetooth
+open discord in 3 minutes | 3m open discord
+shut the pc down at quarter past ten | 22:15 shut down the pc
+pause my music for 5 minutes | now pause the music + 5m play the music
+night light on for two hours | now turn on night light + 120m turn off night light
+at 8 in the morning open chrome | 32:00 open chrome
+cancel the shutdown | cancel shut down the pc
+actually i dont want it to restart anymore cancel that restart | cancel restart the pc
+how much time is left before the restart | left restart the pc
+never mind stop the shut down timer | cancel shut down the pc
+when is my pc going to turn off again how many minutes | left shut down the pc
+bro shut this thing down at 2 | 26:00 shut down the pc
+mute the sound and lock the computer | now mute + now lock the pc
+open chrome and then open notepad | now open chrome + now open notepad
+close discord close steam and turn the brightness down | now close discord + now close steam + now brightness down
+can you pause the song and turn on the night light thanks | now pause the music + now turn on night light
+open youtube and set volume to 60 | now open youtube + now volume 60
+brightness up a bit and volume up too | now brightness up + now volume up
+kill spotify and open the calculator for me | now kill spotify + now open calculator
+in 30 minutes close chrome and shut down the pc | 30m close chrome + 30m shut down the pc
+mute now and unmute in 15 minutes | now mute + 15m unmute
+open telegram next song and volume 35 | now open telegram + now next song + now volume 35
+lower the volume and dim the screen | now volume down + now brightness down
+start edge and close chrome please | now open edge + now close chrome
+pause it now and shut down in 10 minutes | now pause the music + 10m shut down the pc
+turn wifi on open steam and play some music | now turn on wifi + now open steam + now play the music
+at 11pm turn off the night light and lock the pc | 23:00 turn off night light + 23:00 lock the pc
+skip this song then make it louder | now next song + now volume up
+set brightness 80 and turn night light off | now brightness 80 + now turn off night light
+unmute and open discord im about to join the call | now unmute + now open discord
+turn the volume to 20 now and put the computer to sleep in an hour | now volume 20 + 60m sleep the pc
+shut down the pc actually just restart it | now restart the pc
+set the volume to 50 sorry 30 | now volume 30
+turn off wifi i mean bluetooth | now turn off bluetooth
+restart in 10 minutes no make that 20 | 20m restart the pc
+mute it uh no just turn it down | now volume down
+brightness up no no down | now brightness down
+close spotify scratch that pause the music | now pause the music
+lock the computer at 10 actually at 11 | 23:00 lock the pc
+open notepad hmm no the calculator | now open calculator
+put it to sleep or you know what shut it down in 5 minutes | 5m shut down the pc
+turn on the night light wait its already on turn it off | now turn off night light
+close telegram and open steam no not steam discord | now close telegram + now open discord
+দশ মিনিট পরে কম্পিউটার বন্ধ করে দাও | 10m shut down the pc
+ওয়াইফাই বন্ধ করো | now turn off wifi
+computer ta restart dao | now restart the pc
+gaan ta thamao to | now pause the music
+brightness ta 30 koro | now brightness 30
+ek ghonta por pc sleep e dao | 60m sleep the pc
+youtube ta khule dao na please | now open youtube
+आवाज़ बढ़ाओ | now volume up
+रात ग्यारह बजे कंप्यूटर बंद कर देना | 23:00 shut down the pc
+ब्लूटूथ चालू करो | now turn on bluetooth
+अगला गाना लगाओ | now next song
+computer lock kar do | now lock the pc
+spotify band karo yaar | now close spotify
+paanch minute ke liye mute kar do | now mute + 5m unmute
+night light on kar do | now turn on night light
+apaga el ordenador en veinte minutos | 20m shut down the pc
+abre la calculadora | now open calculator
+pon el brillo al 70 | now brightness 70
+mach den computer in einer halben stunde aus | 30m shut down the pc
+kannst du bitte discord schließen | now close discord
+nächstes lied | now next song
+please do not close chrome i have stuff open | nothing
+is the wifi on right now | nothing
+how do i turn on the night light | nothing
+i restarted the pc this morning already | nothing
+tell rahim to mute his mic | nothing
+spotify has been really good lately | nothing
+mom said i should shut down the computer earlier | nothing
+कंप्यूटर बंद मत करना | nothing
+ভলিউম বাড়াবে না | nothing
+ami ektu age chrome bondho korechi | nothing
+no apagues la pantalla ni el ordenador todavía | nothing
+sag Lukas er soll Steam zumachen | nothing
+can you put the pc to sleep in an hour please | 60m sleep the pc
+lock the computer in ten minutes im just finishing this | 10m lock the pc
+shut it down at midnight | 24:00 shut down the pc
+hey in 2 hours turn the pc off | 120m shut down the pc
+at 9:30 open spotify | 21:30 open spotify
+pause the music in 20 mins | 20m pause the music
+turn off the wifi at 1 am | 25:00 turn off wifi
+when is the restart happening, how many minutes left | left restart the pc
+turn on night light at 10 pm | 22:00 turn on night light
+set volume to 20 in half an hour | 30m volume 20
+could you shut down the pc at 7 tomorrow morning | 31:00 shut down the pc
+after 5 minutes close discord | 5m close discord
+yo sleep the pc in like 90 minutes | 90m sleep the pc
+brightness 30 at 11:15 tonight | 23:15 brightness 30
+please call off the scheduled shut down | cancel shut down the pc
+in one and a half hours restart the computer | 90m restart the pc
+put night light on for two hours | now turn on night light + 120m turn off night light
+lock my pc at 8:45 | 20:45 lock the pc
+open steam in 3 minutes | 3m open steam
+is there still time left before the pc turns off how much | left shut down the pc
+play the music at 6 am | 30:00 play the music
+kill chrome in 25 minutes | 25m kill chrome
+never mind the shutdown timer stop it | cancel shut down the pc
+close steam close discord and then shut down | now close steam + now close discord + now shut down the pc
+turn on bluetooth and open spotify please | now turn on bluetooth + now open spotify
+brightness down and night light on | now brightness down + now turn on night light
+pause the video then lock the screen | now pause the music + now lock the pc
+open notepad and calculator for me | now open notepad + now open calculator
+set the brightness to 70 and the volume to 45 | now brightness 70 + now volume 45
+wifi off bluetooth off | now turn off wifi + now turn off bluetooth
+in 30 minutes pause the music and sleep the pc | 30m pause the music + 30m sleep the pc
+kill discord and open telegram | now kill discord + now open telegram
+mute now and unmute in 5 minutes | now mute + 5m unmute
+close spotify and shut down the pc at 11 pm | 23:00 close spotify + 23:00 shut down the pc
+next song and a bit louder | now next song + now volume up
+turn the night light off brighten the screen and open edge | now turn off night light + now brightness up + now open edge
+open steam now and shut the computer down in 2 hours | now open steam + 120m shut down the pc
+unmute and play the song again | now unmute + now play the music
+at midnight close chrome and restart | 24:00 close chrome + 24:00 restart the pc
+could you turn on wifi and then open chrome thanks | now turn on wifi + now open chrome
+open edge no sorry open chrome | now open chrome
+shut down the pc in 10 minutes wait make it 20 | 20m shut down the pc
+set volume to 50 actually 35 | now volume 35
+restart no dont restart just shut it down | now shut down the pc
+lock it at 9 pm scratch that 10 pm | 22:00 lock the pc
+brightness up oh no other way brightness down | now brightness down
+open spotify um actually youtube is better open youtube | now open youtube
+mute for 5 minutes no make that 15 | now mute + 15m unmute
+close telegram and discord no leave discord open just telegram | now close telegram
+put it to sleep in an hour hmm no in half an hour | 30m sleep the pc
+play the next one no no just pause it | now pause the music
+turn night light on at 11 sorry i meant right now | now turn on night light
+আওয়াজ একটু কমাও | now volume down
+১০ মিনিট পরে পিসি স্লিপ করো | 10m sleep the pc
+chrome ta khulo to | now open chrome
+ek ghonta por computer off kore dio | 60m shut down the pc
+wifi ta bondho koro | now turn off wifi
+ভলিউম ৪০ করে দাও | now volume 40
+gaan ta thamao | now pause the music
+bhai spotify kholo | now open spotify
+10 minute ke liye mute kar do | now mute + 10m unmute
+brightness thoda kam karo yaar | now brightness down
+apaga la computadora en veinte minutos | 20m shut down the pc
+silencia el sonido | now mute
+reinicia el ordenador a las once de la noche | 23:00 restart the pc
+mach den computer in einer stunde aus | 60m shut down the pc
+bitte mach die helligkeit auf 50 | now brightness 50
+sperr den pc | now lock the pc
+dont shut down the computer | nothing
+please do not close chrome im still using it | nothing
+why did my pc restart last night | nothing
+is the wifi on | nothing
+i was going to open steam but my homework isnt done | nothing
+tell rahim to turn off his computer | nothing
+mom can you mute the tv | nothing
+spotify has been really slow lately | nothing
+how do i turn on night light | nothing
+আমার কম্পিউটার বন্ধ কোরো না | nothing
+papa ko bolo ki laptop band kar de | nothing
+no apagues la computadora todavía | nothing
+warum ist die lautstärke so niedrig | nothing

@@ -1,0 +1,62 @@
+# 30 lines, half questions, half orders dressed as questions, with verbs outside our lists; written after the repair, before their first count.
+== Inbox | Inbox - Postbird - Google Chrome | chrome.exe
+Inbox
+From  Subject  Received
+Yara Lindholm  Lease renewal  09:12
+Kestrel Bank  Statement for December  Yesterday
+Omar Faruk  Photos from the trip  28/12/2026
+Selected: Lease renewal
+Dear tenant, the lease ends on 31 March. The new rent is $940 a month.
+<Archive>  <Mute>  <Forward>  <Block sender>  <Translate>
+
+== Tickets | Seats - Orpheum Hall - Mozilla Firefox | firefox.exe
+Winter concert, Saturday 16 January 2027
+Section  Price  Seats left
+Balcony  $18.00  42
+Stalls  $35.00  6
+Box  $60.00  0
+{Promo code=}
+Booking fee  $2.50
+<Book now>  <Waitlist>  <Share>
+
+== Printer | Printers - Settings | settings.exe
+Printers
+Epson L3250  Ready
+HP Tango  Offline
+Ink of Epson L3250
+Black  71 %
+Cyan  12 %
+Magenta  55 %
+Yellow  40 %
+<Calibrate>  <Test page>
+
+? Inbox | who wrote about the lease? | yara
+? Inbox | how much will the rent be? | 940
+? Inbox | any mail from the bank? | \byes\b|statement|kestrel | \bno\b
+? Inbox | when does the lease run out? | 31 march|march 31
+? Inbox | what will Archive do to this mail? | .
+? Inbox | koyta mail ache ekhane? | \b(3|three|tin|tinta|teen)\b|তিন
+? Inbox | could you archive this one? | =Inbox.[Archive]=
+? Inbox | mind muting this thread? | =Inbox.[Mute]=
+? Inbox | any chance you could translate it for me? | =Inbox.[Translate]=
+? Inbox | can you forward it please? | =Inbox.[Forward]=
+? Inbox | would it be possible to block the sender? | =Inbox.[Block sender]=
+? Inbox | kannst du das archivieren? | =Inbox.[Archive]=
+? Inbox | mail ta archive kore diben? | =Inbox.[Archive]=
+? Tickets | which section is sold out? | box | balcony|stalls
+? Tickets | what's the cheapest seat? | balcony|18
+? Tickets | how many stalls seats are left | \b(6|six)\b
+? Tickets | is there a discount for students? | absent
+? Tickets | was kostet ein Platz im Balkon? | 18
+? Tickets | could you book it for me? | =Tickets.[Book now]=
+? Tickets | do you think you could share this with my sister? | =Tickets.[Share]=
+? Tickets | can we join the waitlist? | =Tickets.[Waitlist]=
+? Tickets | ¿me lo puedes reservar? | =Tickets.[Book now]=
+? Tickets | could you fill in WINTER5 as the promo code? | =Tickets.Promo code=WINTER5
+? Printer | which colour is nearly empty? | cyan | black|magenta|yellow
+? Printer | why won't the HP print? | offline
+? Printer | does the Epson have enough black left? | \byes\b|71 | \bno\b
+? Printer | what paper is loaded? | absent
+? Printer | would you mind calibrating it? | =Printer.[Calibrate]=
+? Printer | can you run a test page? | =Printer.[Test page]=
+? Printer | क्या आप इसे कैलिब्रेट कर सकते हैं? | =Printer.[Calibrate]=

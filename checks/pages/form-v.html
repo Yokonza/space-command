@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><title>Form</title>
+<style>body{font:15px system-ui;margin:20px 20px 20px 260px}label{display:block;margin:12px 0}</style>
+<!-- Variant of form.html for the generalization board: other labels, another order. Same title logic. -->
+<h1>Sign-up sheet</h1>
+<label>Comments <textarea id="notes" rows="3"></textarea></label>
+<fieldset><legend>Pick a size</legend><label><input type="radio" name="size" value="L"> Big</label><label><input type="radio" name="size" value="S"> Little</label></fieldset>
+<label>Land <select id="country"><option>Spain</option><option>Bangladesh</option><option>Japan</option></select></label>
+<label><input id="terms" type="checkbox"> Accept</label>
+<label>Date of birth <input id="day" type="date"></label>
+<label>Your name <input id="name" type="text"></label>
+<label>Years <input id="age" type="number"></label>
+<label><input id="news" type="checkbox"> Newsletter</label>
+<label>Picture <input id="photo" type="file"></label>
+<label>Handle <input id="nick" type="text"></label>
+<div style="height:1400px"></div>
+<button id="save">Submit sheet</button>
+<script>
+const nick = document.getElementById('nick'); let state = '';
+nick.addEventListener('input', () => state = nick.value);
+setInterval(() => { if (nick.value !== state) nick.value = state; }, 100);
+const seen = {};
+for (const el of document.querySelectorAll('input,select,textarea'))
+  for (const ev of ['input', 'change']) el.addEventListener(ev, () => { seen[el.id || el.name] = ev; show(); });
+document.getElementById('save').onclick = () => { seen.saved = 1; show(); };
+function show() { document.title = 'Form | nick=' + state + ' | events ' + Object.keys(seen).sort().join(','); }
+</script>

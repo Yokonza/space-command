@@ -1,0 +1,35 @@
+[package]
+name = "sc-hands"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+# No internet crate may ever be added here (plan, A5).
+[dependencies]
+sc-core = { path = "../core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dependencies.windows]
+version = "0.101"
+features = [
+    "Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Security", "Win32_System_Com", "Win32_System_LibraryLoader",
+    "Win32_System_Ole", "Win32_System_Threading", "Win32_System_JobObjects", "Win32_System_Variant", "Win32_UI_Accessibility", "Win32_UI_HiDpi",
+    "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_System_Pipes", "Win32_Storage_FileSystem",
+    "Win32_System_IO", "Win32_Security_Authorization", "Win32_Graphics_Dwm", "Win32_Graphics_GdiPlus",
+    "Win32_Graphics_Imaging", "Win32_System_DataExchange", "Win32_System_Memory", "Win32_UI_Shell",
+    "Win32_System_Diagnostics_ToolHelp", "Win32_Security_Cryptography", "Win32_System_Com_StructuredStorage",
+    "Win32_System_SystemServices", "Win32_UI_Shell_PropertiesSystem",
+    "Win32_Media_Audio", "Win32_UI_Controls", "Win32_Media_Audio_Endpoints", "Win32_Storage_Xps", "Win32_System_RemoteDesktop",
+    "Win32_System_Registry", "Win32_System_StationsAndDesktops", "Win32_System_Power", "Win32_System_Shutdown", "Wdk_System_Threading",
+    "Graphics_Capture", "Graphics_DirectX_Direct3D11", "Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D11", "Win32_Graphics_Dxgi_Common",
+    "Win32_Media_MediaFoundation", "Win32_System_WinRT_Direct3D11", "Win32_System_WinRT_Graphics_Capture", "Win32_System_SystemInformation",
+    "ApplicationModel_DataTransfer", "Devices_Radios", "Foundation_Collections", "Foundation", "Graphics_Imaging", "Media_Ocr", "Storage_Streams"
+]
+
+[lints]
+workspace = true
+
+[features]
+# r33q: a test build whose PC orders reach only the processes a check started (never in a release).
+own-only = []

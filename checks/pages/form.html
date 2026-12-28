@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><title>Form</title>
+<style>body{font:15px system-ui;margin:20px}label{display:block;margin:10px 0}</style>
+<h1>Long form</h1>
+<label>Full name <input id="name" type="text"></label>
+<label>Age <input id="age" type="number"></label>
+<label>Birthday <input id="day" type="date"></label>
+<label>Country <select id="country"><option>Bangladesh</option><option>Japan</option><option>Spain</option></select></label>
+<label><input id="news" type="checkbox"> Send me news</label>
+<label><input id="terms" type="checkbox"> I agree</label>
+<fieldset><legend>Size</legend><label><input type="radio" name="size" value="S"> Small</label><label><input type="radio" name="size" value="L"> Large</label></fieldset>
+<label>Notes <textarea id="notes" rows="3"></textarea></label>
+<label>Photo <input id="photo" type="file"></label>
+<!-- Like a React field: it keeps its own copy, learns only from input events and puts its copy back. -->
+<label>Nickname <input id="nick" type="text"></label>
+<div style="height:1400px"></div>
+<label>Far away field <input id="far" type="text"></label>
+<button id="save">Save form</button>
+<script>
+const nick = document.getElementById('nick'); let state = '';
+nick.addEventListener('input', () => state = nick.value);
+setInterval(() => { if (nick.value !== state) nick.value = state; }, 100);
+const seen = {};
+for (const el of document.querySelectorAll('input,select,textarea'))
+  for (const ev of ['input', 'change']) el.addEventListener(ev, () => { seen[el.id || el.name] = ev; show(); });
+document.getElementById('save').onclick = () => { seen.saved = 1; show(); };
+function show() { document.title = 'Form | nick=' + state + ' | events ' + Object.keys(seen).sort().join(','); }
+</script>

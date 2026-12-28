@@ -1,0 +1,126 @@
+# 40 questions by cause (ties, sums, ticked and not ticked, one of several, open wording, near things that are not there), written before the second repair of B6.
+== Gym | Class timetable - Pulse Gym - Google Chrome | chrome.exe
+Class timetable
+Week of 11 January 2027
+Class  Trainer  Day  Starts  Length  Free places
+Spin  Mara Holt  Monday  07:00  45 min  3
+Yoga Flow  Deniz Acar  Monday  18:30  60 min  0
+Boxing  Theo Lind  Tuesday  19:00  50 min  6
+Pilates  Mara Holt  Wednesday  12:15  45 min  6
+Night Swim  Ivo Petek  Friday  21:00  90 min  2
+Bring your own mat to Yoga Flow and Pilates.
+<Book a class>  <Cancel booking>-
+
+== Pack | Packing list - Listwell | listwell.exe
+Packing list
+[x] Passport
+[x] Phone charger
+[ ] Toothbrush
+[ ] Raincoat
+[x] Socks
+[ ] Camera
+[ ] Sunscreen
+{Add an item=}
+
+== Wallet | Wallet - Pennybird | pennybird.exe
+Wallet
+Balance  €312.40
+Date  From or to  Amount
+09/01/2027  Ticket refund Railio  +€42.00
+08/01/2027  Marlow Bakery  -€6.80
+07/01/2027  Pedro Lima  +€25.00
+06/01/2027  Streamly  -€11.99
+05/01/2027  Marlow Bakery  -€4.20
+04/01/2027  Elm Dental  -€85.00
+<Top up>  <Send>
+
+== Team | Team - Harborline | harborline.exe
+Team
+Name  Role  Office  Holiday left  Status
+Oona Rask  Designer  Tampere  12 days  Online
+Milan Vuk  Developer  Zagreb  4 days  Away
+Grace Bello  Developer  Abuja  12 days  Online
+Per Holm  Manager  Oslo  0 days  Offline
+Sana Iqbal  Tester  Lahore  9 days  Online
+<Add person>
+
+== Order | Order 7741 - Brightside Lamps - Microsoft Edge | msedge.exe
+Order 7741
+Placed on 2 January 2027
+Status: Shipped on 5 January
+Expected 12 January
+Item  Quantity  Price
+Desk lamp Arc  1  $64.00
+Bulb E27 warm  3  $13.50
+Cable 2 m  1  $8.25
+Total  $85.75
+Ship to: Lena Fischer, Hafenweg 9, Kiel
+Returns are free until 11 February.
+<Track parcel>  <Return an item>  <Cancel order>-
+
+== Update | Software update | settings.exe
+Software update
+Version 14.2 is ready to install
+Size  1.8 GB
+Last checked today at 08:12
+[ ] Install updates by itself
+[x] Tell me about new versions
+Your PC restarts once during the update. It takes about 20 minutes.
+Battery  38 %
+Plug in your PC to install.
+<Install now>-  <Later>
+
+== Match | Hillcrest League - table - Mozilla Firefox | firefox.exe
+Hillcrest League
+Team  Played  Won  Lost  Points
+Otters  10  8  2  24
+Falcons  10  6  4  18
+Badgers  10  6  4  18
+Herons  10  3  7  9
+Moles  10  2  8  6
+Next match: Badgers against Otters, Saturday 15:00
+
+== Pad | Notes - Jotter | jotter.exe
+{Page=}
+<Save>
+
+? Gym | which class is the longest? | night swim
+? Gym | which classes does Mara teach? | spin ; pilates | yoga|boxing|swim
+? Gym | which class has the most free places? | boxing ; pilates
+? Gym | is there still room in yoga? | \bno\b|not|full|0 | \byes\b
+? Gym | how much is a class? | absent
+? Gym | what do i need to bring for Pilates | mat
+? Pack | what have i already packed? | passport ; charger ; socks | toothbrush|raincoat|camera|sunscreen
+? Pack | what's missing from my bag? | toothbrush ; raincoat ; camera ; sunscreen | passport|charger|socks
+? Pack | koyta jinish baki ache? | \b(4|four|char|charta)\b|চার
+? Pack | did i pack the camera? | \bno\b|not | \byes\b
+? Pack | ¿cuántas cosas ya están listas? | \b(3|tres)\b
+? Wallet | what was my last payment? | bakery|6[.,]80
+? Wallet | how much did i spend at the bakery? | 11[.,]00|\b11\b
+? Wallet | who sent me money? | pedro|railio
+? Wallet | what's my biggest expense? | dental|85
+? Wallet | how much did the dentist cost me? | 85
+? Wallet | when do i get my salary? | absent
+? Team | who has the most holiday left? | oona ; grace
+? Team | who has no holiday left? | per | oona|milan|grace|sana
+? Team | how many developers are there? | \b(2|two)\b
+? Team | কে এখন অনলাইনে আছে? | oona|ওনা|উনা|ঊনা ; grace|গ্রেস
+? Team | what is Milan's phone number? | absent
+? Team | wer arbeitet in Oslo? | per
+? Order | has it been shipped yet? | \byes\b|shipped | \bno\b|not
+? Order | when does it get here? | 12 jan|january 12|jan 12
+? Order | until when can i send it back? | 11 feb|february 11|feb 11
+? Order | what's the cheapest thing i ordered? | cable
+? Order | can i still cancel? | \bno\b|not|n't|grey | \byes\b
+? Order | what card did i pay with? | absent
+? Update | why can't i install it? | plug|power
+? Update | will it install on its own? | \bno\b|not|n't | \byes\b
+? Update | how long will it take | 20
+? Update | कितनी बैटरी बची है? | 38
+? Update | what's new in version 14.2? | absent
+? Match | who's in second place? | falcons ; badgers
+? Match | who do the Badgers play next? | otters
+? Match | which team lost the most games? | moles
+? Match | how many points separate first and last? | \b18\b
+? Match | who scored the most goals? | absent
+? Match+Pad | how many points do the Otters have, and put it in the page of Notes | =Pad.Page=24

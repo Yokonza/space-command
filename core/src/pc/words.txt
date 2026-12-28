@@ -1,0 +1,653 @@
+# The words of PC orders (r33g). Sections in [brackets]. In [verbs] and [after]: "phrase = act", acts: open go close
+# kill stop win:min win:max win:restore move reopen restart search play front. Other sections: one phrase per line.
+
+[verbs]
+reboot = restart
+lemme see = open
+let me see = open
+put on = play
+undo close = reopen
+make fullscreen = win:max
+# r36c: "full size" alone or before the name. "full screen" alone stays with the AI ("exit full screen").
+full size = win:max
+opening = open
+bringing up = open
+closing = close
+clothes = close
+a pen = open
+hopen = open
+make maximize = win:max
+make minimize = win:min
+max = win:max
+# r35k: every other tab closes ("keep only the netflix tab"); only for tabs.
+keep only = keep
+only keep = keep
+leave only = keep
+only leave = keep
+# r35k: slang for making a window small.
+min = win:min
+shrink down = win:min
+shrink = win:min
+watch = open
+get back = reopen
+force close = kill
+force quit = kill
+force stop = kill
+end the task of = kill
+end the task for = kill
+end the task = kill
+end task on = kill
+end task for = kill
+end task of = kill
+end task = kill
+# A small speech model hears "end task" as "in task".
+in task = kill
+stop the task of = kill
+stop the task = kill
+kill off = kill
+# r35p: slang for ending a program.
+axe = kill
+ditch = close
+yeet = close
+kill = kill
+terminate = kill
+end = kill
+close and reopen = restart
+close and open = restart
+restart = restart
+relaunch = restart
+reload = restart
+close out of = close
+close out = close
+close down = close
+close = close
+shut down = close
+shut = close
+exit out of = close
+exit = close
+quit out of = close
+quit = close
+get rid of = close
+turn off = stop
+switch off = stop
+stop = stop
+reopen = reopen
+re-open = reopen
+bring back = reopen
+open up = open
+opening = open
+closing = close
+launching = open
+minimizing = win:min
+minimising = win:min
+open = open
+opn = open
+launch = open
+start up = open
+boot up = open
+start = open
+run = open
+bring up = open
+pull up = open
+fire up = open
+load up = open
+show me = open
+show = open
+visit = open
+browse to = open
+get me to = open
+get me = open
+i need my = open
+i need = open
+i wanna listen to = open
+i want to listen to = open
+i wanna = open
+take me to = go
+go back to = go
+go to = go
+goto = go
+switch back to = front
+switch over to = front
+switch to = front
+jump to = go
+focus on = front
+focus = front
+minimise = win:min
+minimize = win:min
+hide = win:min
+maximise = win:max
+maximize = win:max
+restore = win:restore
+enlarge = win:max
+unminimise = win:restore
+unminimize = win:restore
+bring = move
+snap = move
+move = move
+put = move
+search for = search
+search = search
+look up = search
+lookup = search
+google search = google
+google = google
+bing = google
+find = search
+play = play
+maps to = maps
+directions to = maps
+navigate to = maps
+
+# Verbs with their last word after the name: "turn discord off", "bring discord back".
+[split]
+get back = reopen
+turn off = stop
+switch off = stop
+shut off = stop
+shut down = close
+close down = close
+close out = close
+bring back = go
+bring up = open
+pull up = open
+open up = open
+fire up = open
+kill off = kill
+# r33y: "make sc notes small".
+make small = win:min
+make smaller = win:min
+make full size = win:max
+make full screen = win:max
+make big = win:max
+make large = win:max
+make larger = win:max
+put full screen = win:max
+put full size = win:max
+
+# Bangla and Banglish verbs come after the name.
+[after]
+# r36c: "chrome full size".
+full size = win:max
+full screen = win:max
+band karo = close
+band kar do = close
+band kar de = close
+band kar = close
+khol do = open
+khol de = open
+kholo = open
+chalu karo = open
+laga do = open
+laga de = open
+off kore dao = close
+off koro = close
+restart dao = restart
+kholo to = open
+restart de = restart
+restart koro = restart
+fullscreen = win:max
+bondho kor = close
+kill kor = kill
+khul = open
+khulte chai = open
+khoj = search
+play koro = play
+open ache = open
+e search koro = search
+search koro = search
+search = search
+bondho kore dao = close
+bondho koro = close
+bondo koro = close
+bondho = close
+bondo = close
+band karo = close
+kete dao = close
+kill kore dao = kill
+kill koro = kill
+open koro = open
+chalu koro = open
+chalu = open
+khule dao = open
+kholo = open
+khulo = open
+khol = open
+kholen = open
+khulun = open
+search koro = search
+khujo = search
+khojo = search
+khuje dao = search
+dekhao = open
+
+# Bangla letters and Banglish as the words above ("-" drops the word).
+[same]
+mein = in
+main = in
+ye = this
+yeh = this
+dis = this
+wat = what
+kon = ki
+compooter = computer
+dot com = .com
+naya = new
+ek = a
+ব্রাউজার = browsers
+কিল = kill
+সার্চ = search
+পেইন্ট = paint
+প্রোগ্রাম = program
+কোন = ki
+স্পটিফাই = spotify
+tap = tab
+side = -
+ashole = -
+bolo = -
+না = na
+খোলো = kholo
+খুলো = khulo
+খোল = khol
+খুলুন = khulun
+খুলে = khule
+বন্ধ = bondho
+করো = koro
+কর = koro
+করুন = koro
+করে = kore
+দাও = dao
+চালু = chalu
+দেখাও = dekhao
+খোঁজো = khujo
+টা = -
+টি = -
+এই = this
+সব = all
+নতুন = new
+ট্যাব = tab
+অ্যাপ = app
+উইন্ডো = window
+আমার = my
+প্লিজ = please
+ইউটিউব = youtube
+ডিসকর্ড = discord
+ক্রোম = chrome
+ফেসবুক = facebook
+টেলিগ্রাম = telegram
+ডেস্কটপ = desktop
+কী = ki
+কি = ki
+খোলা = khola
+আছে = ache
+পিসি = pc
+কম্পিউটার = computer
+ল্যাপটপ = laptop
+রিস্টার্ট = restart
+শাটডাউন = shutdown
+অফ = off
+কোরো = koro
+করেন = koren
+দিন = din
+এখন = -
+এখনই = -
+এখনি = -
+একটু = -
+ভাই = bhai
+স্লিপ = sleep
+মোড = mode
+ঘুম = ghum
+পাড়াও = parao
+পাড়াও = parao
+পাড়িয়ে = pariye
+পাড়িয়ে = pariye
+থেকে = theke
+লগ = log
+সাইন = sign
+আউট = out
+লগআউট = logout
+উইন্ডোজ = windows
+स्लीप = sleep
+मोड = mode
+में = in
+सुला = sula
+सुलाओ = sulao
+डालो = dalo
+डाल = dal
+से = se
+लॉग = log
+साइन = sign
+आउट = out
+लॉगआउट = logout
+विंडोज = windows
+विंडोज़ = windows
+है = hai
+पीसी = pc
+कंप्यूटर = computer
+कम्प्यूटर = computer
+लैपटॉप = laptop
+रीस्टार्ट = restart
+रिस्टार्ट = restart
+शटडाउन = shutdown
+ऑफ = off
+ऑफ़ = off
+बंद = band
+बन्द = band
+करो = karo
+कर = kar
+करना = karna
+करें = karo
+कीजिए = kijiye
+कीजिये = kijiye
+दो = do
+देना = dena
+दीजिए = dijiye
+दीजिये = dijiye
+को = ko
+मेरा = my
+मेरे = my
+अभी = abhi
+जल्दी = jaldi
+भाई = bhai
+प्लीज = please
+प्लीज़ = please
+मत = mat
+नहीं = nahi
+नही = nahi
+न = na
+ना = na
+ei = this
+sob = all
+shob = all
+sab = all
+notun = new
+ekta = a
+amar = my
+amr = my
+amake = -
+ta = -
+ti = -
+ektu = -
+ekhon = -
+ar = and
+o = -
+
+
+# Words that say no: never an order.
+[no]
+don't dont not never no nope cannot can't cant won't wont shouldn't didn't doesn't isn't wasn't aren't without
+korbo korbe keno kivabe kemne na ki
+
+# The first word of a question or a statement: never an order.
+[asks]
+how what what's whats why when where who whom whose which whether is are was were am does did do should shall may
+might must can could would will explain describe define tell if i i'm we you they he she it it's its there there's
+that's
+
+# Polite and spoken words at the start.
+[lead]
+be so kind as to
+please be so kind as to
+excuse me
+hello
+por favor
+please you
+let me
+lets
+let's
+gonna
+im gonna
+i'm gonna
+i am going to
+i want go to
+i want to
+i want
+alright
+and we're back
+we're back
+gimme a second
+gimme a sec
+give me a sec
+give me a second
+one sec
+hold on guys
+guys
+chat
+come on
+hey
+hi
+yo
+bro
+ok
+okay
+yes
+yeah
+yep
+sure
+so
+alright
+well
+uh
+um
+umm
+hmm
+please
+hold on
+can you
+could you
+would you
+will you
+can u
+could u
+would u
+you can
+would you kindly
+could you kindly
+would you be so kind as to
+if you would be so kind
+if you would be so kind please
+if it is not too much trouble would you
+if it's not too much trouble would you
+would you mind
+would you mind terribly
+i want you to
+i need you to
+i'd like you to
+i would like you to
+i want to
+i need to
+i'd like to
+i would like to
+let's
+lets
+go ahead and
+help me
+try to
+space command
+jarvis
+after that
+# r35k: Bangla "I" before an order: "ami discord open korte chai".
+ami
+computer
+
+# Words that add nothing, wherever they are.
+[fill]
+# r36c: "add one more tab".
+one more
+like
+or whatever
+i guess
+yaar
+bhai
+jaldi
+ko
+mera
+meri
+quick
+please thank you
+thank you
+uh
+um
+umm
+uhh
+hmm
+er
+erm
+damn it
+god damn it
+damn
+goddamn
+fucking
+fuckin
+fuck
+shit
+crap
+ugh
+the hell
+hell
+freaking
+freakin
+bloody
+stupid
+useless
+already
+finally
+for me
+real quick
+thank you very much
+thank you so much
+thank you
+thanks a lot
+thanks
+duto-i
+duto
+duitai
+both
+do the needful and
+do the needful
+be so good as to
+be a dear and
+young man
+dear
+buddy
+mate
+sir
+madam
+my friend
+ekbar
+naki
+anymore
+please
+pls
+plz
+kindly
+just
+quickly
+quick
+right now
+rn
+now
+for me
+asap
+real quick
+thanks
+thank you
+if you would
+if you don't mind
+if you dont mind
+if that's ok
+if thats ok
+if that's okay
+if thats okay
+if that's alright
+if possible
+pleas
+doya kore
+at the moment
+
+# Words that end a close as "end task": "quit discord completely".
+[force]
+completely
+fully
+entirely
+for good
+forcefully
+by force
+hard
+
+# Words for the one in front: "this", "the tab I am on", "the window that is open".
+[front]
+this that the it one top current active front open opened here i am was on is in now which i'm
+last just tab window app program
+
+# Words that never name a tab: "close the other tab", "close the wrong tab".
+[plain]
+other others wrong right left first second new old next previous same empty blank extra bottom both all every
+some any those these my your his her their our a an of with for to from
+
+# Programs used until Hands has said what is installed.
+# Programs that are not on this PC are never heard as a near name ("open excel" is not Vercel).
+[never]
+excel word powerpoint outlook onenote access teams zoom skype photoshop illustrator premiere lightroom blender unity
+unreal audacity vlc winrar 7zip itunes
+# r33rd: common words a letter or a sound from a name: "end the stream" is not Steam, "close the game" not Camera.
+stream streams game games video videos canvas
+
+[programs]
+Discord
+Google Chrome
+Microsoft Edge
+Firefox
+Brave
+Opera
+Vivaldi
+Spotify
+Steam
+Telegram
+WhatsApp
+Slack
+Zoom
+Microsoft Teams
+Notepad
+Paint
+Calculator
+File Explorer
+Settings
+Task Manager
+Command Prompt
+Terminal
+Visual Studio Code
+Word
+Excel
+PowerPoint
+Outlook
+OBS Studio
+VLC media player
+Adobe Photoshop
+Adobe After Effects
+Adobe Premiere Pro
+Codex
+Claude
+ChatGPT
+Snipping Tool
+Clock
+Camera
+Photos
+
+# Short names people use: "said = a part of the program's name".
+[said]
+vs code = visual studio code
+vscode = visual studio code
+code = visual studio code
+calc = calculator
+charmap = character map
+char map = character map
+explorer = file explorer
+file manager = file explorer
+cmd = command prompt
+obs = obs studio
+vlc = vlc media player
+ae = after effects
+premiere = premiere pro
+teams = microsoft teams
+chrome = google chrome
+edge = microsoft edge
